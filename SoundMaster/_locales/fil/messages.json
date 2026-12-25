@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Error sa pag-parse ng file."
+  },
+  "autoApplyLabel": {
+    "message": "Awtomatikong ilapat dito"
+  },
+  "autoApplyTitle": {
+    "message": "Awtomatikong ilapat ang naka-save na setting sa domain na ito"
+  },
+  "clearSitesBtn": {
+    "message": "I-clear ang naka-save na site"
+  },
+  "clearSitesDone": {
+    "message": "Na-clear!"
+  },
+  "confirmClearSites": {
+    "message": "I-clear ang lahat ng naka-save na setting ng site?"
+  },
+  "bannerRestricted": {
+    "message": "Hindi magagamit ang kontrol ng audio sa mga system page."
+  },
+  "bannerReload": {
+    "message": "I-reload ang tab na ito upang ma-activate ang audio control."
+  },
+  "bannerReloadBtn": {
+    "message": "I-reload"
+  },
+  "bannerCors": {
+    "message": "Na-block ng CORS ang audio sa pahinang ito."
+  },
+  "bannerConflict": {
+    "message": "May isa pang audio extension na kumokontrol sa media na ito."
+  },
+  "quickPresetAria": {
+    "message": "Itakda ang volume sa"
+  },
+  "volumeSliderAria": {
+    "message": "Antas ng volume"
+  },
+  "cmdVolUpDesc": {
+    "message": "Taasan ang volume ng 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Babaan ang volume ng 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "I-mute ang ibang maingay na tab"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "I-toggle ang Boost"
+  },
+  "resetVolumeTitle": {
+    "message": "I-reset ang Volume"
+  },
+  "resetBassTitle": {
+    "message": "I-reset ang Bass"
+  },
+  "resetBalanceTitle": {
+    "message": "I-reset ang Balance"
+  },
+  "resetPitchTitle": {
+    "message": "I-reset ang Pitch"
+  },
+  "resetReverbTitle": {
+    "message": "I-reset ang Reverb"
+  },
+  "toggleBassTitle": {
+    "message": "I-toggle ang Bass"
+  },
+  "toggleEqTitle": {
+    "message": "I-toggle ang Equalizer"
+  },
+  "toggleBalanceTitle": {
+    "message": "I-toggle ang Balance"
+  },
+  "toggleSpeedTitle": {
+    "message": "I-toggle ang Speed"
+  },
+  "togglePitchTitle": {
+    "message": "I-toggle ang Pitch"
+  },
+  "toggleReverbTitle": {
+    "message": "I-toggle ang Reverb"
+  },
+  "toggleMonoTitle": {
+    "message": "I-toggle ang Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "I-toggle ang Anti-Distortion"
+  },
+  "toggleShortcutTitle": {
+    "message": "I-toggle ang shortcut na ito"
+  },
+  "shortcutNotSet": {
+    "message": "Hindi nakatakda"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Sa Firefox, buksan ang about:addons, i-click ang gear icon, at piliin ang Manage Extension Shortcuts."
+  },
+  "chromeShortcutsNote": {
+    "message": "Buksan ang chrome://extensions/shortcuts sa iyong browser."
+  },
+  "speedMuteWarning": {
+    "message": "Pinapatay ng browser ang audio sa bilis na lampas 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Walang ibang tab na may tunog"
+  },
+  "reverbMixLabel": {
+    "message": "Halo ng Concert Hall"
+  },
+  "importEqPrompt": {
+    "message": "I-paste ang 10-band EQ JSON array o pumili ng .json file:"
+  },
+  "chooseFileBtn": {
+    "message": "Pumili ng .json file"
+  },
+  "errorPresetEmpty": {
+    "message": "Maglagay ng wastong pangalan (max 40 karakter)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Mayroon nang preset na ganito ang pangalan. Palitan?"
+  },
+  "eqBandAria": {
+    "message": "Banda ng Equalizer (dB)"
   }
 }

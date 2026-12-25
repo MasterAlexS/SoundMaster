@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "解析文件时出错。"
+  },
+  "autoApplyLabel": {
+    "message": "在此网站自动应用"
+  },
+  "autoApplyTitle": {
+    "message": "打开此域名页面时自动应用已保存的设置"
+  },
+  "clearSitesBtn": {
+    "message": "清除已保存网站"
+  },
+  "clearSitesDone": {
+    "message": "已清除！"
+  },
+  "confirmClearSites": {
+    "message": "确定要清除所有已保存的网站设置吗？"
+  },
+  "bannerRestricted": {
+    "message": "浏览器系统页面无法使用音频控制。"
+  },
+  "bannerReload": {
+    "message": "请重新加载此标签页以激活音频控制。"
+  },
+  "bannerReloadBtn": {
+    "message": "刷新"
+  },
+  "bannerCors": {
+    "message": "此页面的音频受跨域 (CORS) 限制无法处理。"
+  },
+  "bannerConflict": {
+    "message": "另一个音频扩展程序正在控制此媒体。"
+  },
+  "quickPresetAria": {
+    "message": "将音量设为"
+  },
+  "volumeSliderAria": {
+    "message": "音量大小"
+  },
+  "cmdVolUpDesc": {
+    "message": "音量增加 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "音量减少 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "静音其他所有发声标签页"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "开关增强"
+  },
+  "resetVolumeTitle": {
+    "message": "重置音量"
+  },
+  "resetBassTitle": {
+    "message": "重置低音"
+  },
+  "resetBalanceTitle": {
+    "message": "重置声道平衡"
+  },
+  "resetPitchTitle": {
+    "message": "重置音调"
+  },
+  "resetReverbTitle": {
+    "message": "重置混响"
+  },
+  "toggleBassTitle": {
+    "message": "开关低音增强"
+  },
+  "toggleEqTitle": {
+    "message": "开关均衡器"
+  },
+  "toggleBalanceTitle": {
+    "message": "开关声道平衡"
+  },
+  "toggleSpeedTitle": {
+    "message": "开关播放速度"
+  },
+  "togglePitchTitle": {
+    "message": "开关变调"
+  },
+  "toggleReverbTitle": {
+    "message": "开关音乐厅混响"
+  },
+  "toggleMonoTitle": {
+    "message": "开关单声道模式"
+  },
+  "toggleCompressorTitle": {
+    "message": "开关防失真"
+  },
+  "toggleShortcutTitle": {
+    "message": "开关此快捷键"
+  },
+  "shortcutNotSet": {
+    "message": "未设置"
+  },
+  "firefoxShortcutsNote": {
+    "message": "在 Firefox 中打开 about:addons，点击齿轮图标并选择“管理扩展快捷键”。"
+  },
+  "chromeShortcutsNote": {
+    "message": "请在浏览器中打开 chrome://extensions/shortcuts 管理快捷键。"
+  },
+  "speedMuteWarning": {
+    "message": "超过 4.0x 倍速时浏览器会自动静音。"
+  },
+  "noNoisyTabs": {
+    "message": "没有其他发声标签页"
+  },
+  "reverbMixLabel": {
+    "message": "音乐厅混响比例"
+  },
+  "importEqPrompt": {
+    "message": "粘贴 10 段均衡器 JSON 数组（如 [0,0,...]）或选择 .json 文件："
+  },
+  "chooseFileBtn": {
+    "message": "选择 .json 文件"
+  },
+  "errorPresetEmpty": {
+    "message": "请输入有效名称（最多 40 个字符）。"
+  },
+  "confirmOverwritePreset": {
+    "message": "已存在同名预设，是否覆盖？"
+  },
+  "eqBandAria": {
+    "message": "均衡器频段 (dB)"
   }
 }

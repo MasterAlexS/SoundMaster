@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "خطا در تجزیه فایل."
+  },
+  "autoApplyLabel": {
+    "message": "اعمال خودکار در این سایت"
+  },
+  "autoApplyTitle": {
+    "message": "اعمال خودکار تنظیمات ذخیره‌شده در این دامنه"
+  },
+  "clearSitesBtn": {
+    "message": "پاک کردن سایت‌های ذخیره شده"
+  },
+  "clearSitesDone": {
+    "message": "پاک شد!"
+  },
+  "confirmClearSites": {
+    "message": "همه تنظیمات سایت‌های ذخیره شده پاک شود؟"
+  },
+  "bannerRestricted": {
+    "message": "کنترل صدا در صفحات سیستمی در دسترس نیست."
+  },
+  "bannerReload": {
+    "message": "برای فعال‌سازی کنترل صدا این زبانه را بارگیری مجدد کنید."
+  },
+  "bannerReloadBtn": {
+    "message": "بارگیری مجدد"
+  },
+  "bannerCors": {
+    "message": "صدا به دلیل محدودیت CORS مسدود شده است."
+  },
+  "bannerConflict": {
+    "message": "افزونه صوتی دیگری در حال کنترل این رسانه است."
+  },
+  "quickPresetAria": {
+    "message": "تنظیم صدا روی"
+  },
+  "volumeSliderAria": {
+    "message": "سطح صدا"
+  },
+  "cmdVolUpDesc": {
+    "message": "افزایش صدا ۱۰٪"
+  },
+  "cmdVolDownDesc": {
+    "message": "کاهش صدا ۱۰٪"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "بی‌صدا کردن زبانه‌های دیگر"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "تغییر وضعیت تقویت"
+  },
+  "resetVolumeTitle": {
+    "message": "بازنشانی صدا"
+  },
+  "resetBassTitle": {
+    "message": "بازنشانی باس"
+  },
+  "resetBalanceTitle": {
+    "message": "بازنشانی تعادل"
+  },
+  "resetPitchTitle": {
+    "message": "بازنشانی گام صدا"
+  },
+  "resetReverbTitle": {
+    "message": "بازنشانی ریورب"
+  },
+  "toggleBassTitle": {
+    "message": "تغییر وضعیت باس"
+  },
+  "toggleEqTitle": {
+    "message": "تغییر وضعیت اکولایزر"
+  },
+  "toggleBalanceTitle": {
+    "message": "تغییر وضعیت تعادل"
+  },
+  "toggleSpeedTitle": {
+    "message": "تغییر وضعیت سرعت"
+  },
+  "togglePitchTitle": {
+    "message": "تغییر وضعیت گام"
+  },
+  "toggleReverbTitle": {
+    "message": "تغییر وضعیت ریورب"
+  },
+  "toggleMonoTitle": {
+    "message": "تغییر وضعیت مونو"
+  },
+  "toggleCompressorTitle": {
+    "message": "تغییر وضعیت ضد اعوجاج"
+  },
+  "toggleShortcutTitle": {
+    "message": "تغییر وضعیت میانبر"
+  },
+  "shortcutNotSet": {
+    "message": "تنظیم نشده"
+  },
+  "firefoxShortcutsNote": {
+    "message": "در فایرفاکس about:addons را باز کنید و مدیریت میانبرها را بزنید."
+  },
+  "chromeShortcutsNote": {
+    "message": "chrome://extensions/shortcuts را در مرورگر باز کنید."
+  },
+  "speedMuteWarning": {
+    "message": "مرورگرها صدای بالای سرعت 4.0x را قطع می‌کنند."
+  },
+  "noNoisyTabs": {
+    "message": "زبانه صدادار دیگری نیست"
+  },
+  "reverbMixLabel": {
+    "message": "میکس تالار کنسرت"
+  },
+  "importEqPrompt": {
+    "message": "آرایه JSON ده بانده را بچسبانید یا فایل .json انتخاب کنید:"
+  },
+  "chooseFileBtn": {
+    "message": "انتخاب فایل .json"
+  },
+  "errorPresetEmpty": {
+    "message": "نام معتبر وارد کنید (حداکثر ۴۰ کاراکتر)."
+  },
+  "confirmOverwritePreset": {
+    "message": "پریست با این نام وجود دارد. جایگزین شود؟"
+  },
+  "eqBandAria": {
+    "message": "باند اکولایزر (dB)"
   }
 }

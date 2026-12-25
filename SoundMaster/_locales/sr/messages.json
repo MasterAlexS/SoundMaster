@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Грешка при анализирању датотеке."
+  },
+  "autoApplyLabel": {
+    "message": "Аутоматски примени овде"
+  },
+  "autoApplyTitle": {
+    "message": "Аутоматски примени сачувана подешавања на овом домену"
+  },
+  "clearSitesBtn": {
+    "message": "Обриши сачуване сајтове"
+  },
+  "clearSitesDone": {
+    "message": "Обрисано!"
+  },
+  "confirmClearSites": {
+    "message": "Обрисати сва сачувана подешавања сајтова?"
+  },
+  "bannerRestricted": {
+    "message": "Контрола звука није доступна на системским страницама."
+  },
+  "bannerReload": {
+    "message": "Освежите ову картицу да бисте активирали контролу звука."
+  },
+  "bannerReloadBtn": {
+    "message": "Освежи"
+  },
+  "bannerCors": {
+    "message": "Звук је блокиран због CORS ограничења."
+  },
+  "bannerConflict": {
+    "message": "Други додатак већ контролише овај медиј."
+  },
+  "quickPresetAria": {
+    "message": "Постави јачину на"
+  },
+  "volumeSliderAria": {
+    "message": "Ниво јачине"
+  },
+  "cmdVolUpDesc": {
+    "message": "Појачај звук за 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Смањи звук за 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Утишај остале гласне картице"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Укључи/искључи појачање"
+  },
+  "resetVolumeTitle": {
+    "message": "Ресетуј јачину"
+  },
+  "resetBassTitle": {
+    "message": "Ресетуј бас"
+  },
+  "resetBalanceTitle": {
+    "message": "Ресетуј баланс"
+  },
+  "resetPitchTitle": {
+    "message": "Ресетуј тон"
+  },
+  "resetReverbTitle": {
+    "message": "Ресетуј реверб"
+  },
+  "toggleBassTitle": {
+    "message": "Укључи/искључи бас"
+  },
+  "toggleEqTitle": {
+    "message": "Укључи/искључи еквилајзер"
+  },
+  "toggleBalanceTitle": {
+    "message": "Укључи/искључи баланс"
+  },
+  "toggleSpeedTitle": {
+    "message": "Укључи/искључи брзину"
+  },
+  "togglePitchTitle": {
+    "message": "Укључи/искључи тон"
+  },
+  "toggleReverbTitle": {
+    "message": "Укључи/искључи реверб"
+  },
+  "toggleMonoTitle": {
+    "message": "Укључи/искључи Моно"
+  },
+  "toggleCompressorTitle": {
+    "message": "Укључи/искључи заштиту од изобличења"
+  },
+  "toggleShortcutTitle": {
+    "message": "Укључи/искључи пречицу"
+  },
+  "shortcutNotSet": {
+    "message": "Није постављено"
+  },
+  "firefoxShortcutsNote": {
+    "message": "У Firefox-у отворите about:addons, кликните на зупчаник и изаберите Управљање пречицама."
+  },
+  "chromeShortcutsNote": {
+    "message": "Отворите chrome://extensions/shortcuts у прегледачу."
+  },
+  "speedMuteWarning": {
+    "message": "Прегледачи утишавају звук изнад 4.0x брзине."
+  },
+  "noNoisyTabs": {
+    "message": "Нема других картица са звуком"
+  },
+  "reverbMixLabel": {
+    "message": "Микс Концертне дворане"
+  },
+  "importEqPrompt": {
+    "message": "Налепите 10-појасни EQ JSON низ или изаберите .json датотеку:"
+  },
+  "chooseFileBtn": {
+    "message": "Изабери .json датотеку"
+  },
+  "errorPresetEmpty": {
+    "message": "Унесите важеће име (макс. 40 знакова)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Предефинисање са овим именом већ постоји. Преписати?"
+  },
+  "eqBandAria": {
+    "message": "Појас еквилајзера (dB)"
   }
 }

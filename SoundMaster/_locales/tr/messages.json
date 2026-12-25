@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Dosya ayrıştırma hatası."
+  },
+  "autoApplyLabel": {
+    "message": "Bu sitede otomatik uygula"
+  },
+  "autoApplyTitle": {
+    "message": "Bu alan adında kayıtlı ayarları otomatik uygula"
+  },
+  "clearSitesBtn": {
+    "message": "Kayıtlı siteleri temizle"
+  },
+  "clearSitesDone": {
+    "message": "Temizlendi!"
+  },
+  "confirmClearSites": {
+    "message": "Tüm kayıtlı site ayarları silinsin mi?"
+  },
+  "bannerRestricted": {
+    "message": "Sistem sayfalarında ses kontrolü kullanılamaz."
+  },
+  "bannerReload": {
+    "message": "Ses kontrolünü etkinleştirmek için sekmeyi yenileyin."
+  },
+  "bannerReloadBtn": {
+    "message": "Yenile"
+  },
+  "bannerCors": {
+    "message": "Bu sayfadaki ses CORS kısıtlamalarıyla engellendi."
+  },
+  "bannerConflict": {
+    "message": "Başka bir ses uzantısı bu medyayı zaten kontrol ediyor."
+  },
+  "quickPresetAria": {
+    "message": "Ses seviyesini ayarla"
+  },
+  "volumeSliderAria": {
+    "message": "Ses seviyesi"
+  },
+  "cmdVolUpDesc": {
+    "message": "Sesi %10 artır"
+  },
+  "cmdVolDownDesc": {
+    "message": "Sesi %10 azalt"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Diğer sesli sekmeleri sustur"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Güçlendirmeyi aç/kapat"
+  },
+  "resetVolumeTitle": {
+    "message": "Sesi sıfırla"
+  },
+  "resetBassTitle": {
+    "message": "Bası sıfırla"
+  },
+  "resetBalanceTitle": {
+    "message": "Dengeyi sıfırla"
+  },
+  "resetPitchTitle": {
+    "message": "Perdeyi sıfırla"
+  },
+  "resetReverbTitle": {
+    "message": "Yankıyı sıfırla"
+  },
+  "toggleBassTitle": {
+    "message": "Bas güçlendirmeyi aç/kapat"
+  },
+  "toggleEqTitle": {
+    "message": "Ekolayzeri aç/kapat"
+  },
+  "toggleBalanceTitle": {
+    "message": "Dengeyi aç/kapat"
+  },
+  "toggleSpeedTitle": {
+    "message": "Oynatma hızını aç/kapat"
+  },
+  "togglePitchTitle": {
+    "message": "Perde kaydırmayı aç/kapat"
+  },
+  "toggleReverbTitle": {
+    "message": "Yankıyı aç/kapat"
+  },
+  "toggleMonoTitle": {
+    "message": "Mono modu aç/kapat"
+  },
+  "toggleCompressorTitle": {
+    "message": "Bozulma önleyiciyi aç/kapat"
+  },
+  "toggleShortcutTitle": {
+    "message": "Bu kısayolu aç/kapat"
+  },
+  "shortcutNotSet": {
+    "message": "Ayarlanmadı"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox'ta about:addons sayfasını açın, dişli simgesine tıklayın ve Eklenti Kısayollarını Yönet'i seçin."
+  },
+  "chromeShortcutsNote": {
+    "message": "Kısayolları yönetmek için chrome://extensions/shortcuts adresini açın."
+  },
+  "speedMuteWarning": {
+    "message": "Tarayıcılar 4.0x hızın üzerinde sesi kapatır."
+  },
+  "noNoisyTabs": {
+    "message": "Ses çıkaran başka sekme yok"
+  },
+  "reverbMixLabel": {
+    "message": "Konser Salonu Karışımı"
+  },
+  "importEqPrompt": {
+    "message": "10 bantlı EQ JSON dizisini yapıştırın veya .json dosyası seçin:"
+  },
+  "chooseFileBtn": {
+    "message": ".json dosyası seç"
+  },
+  "errorPresetEmpty": {
+    "message": "Geçerli bir ad girin (en fazla 40 karakter)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Bu isimde bir ön ayar zaten var. Üzerine yazılsın mı?"
+  },
+  "eqBandAria": {
+    "message": "Ekolayzer bandı (dB)"
   }
 }

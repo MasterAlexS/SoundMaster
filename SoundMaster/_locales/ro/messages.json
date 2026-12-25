@@ -117,7 +117,7 @@
     "message": "Sincronizează Toate Taburile"
   },
   "syncTabsTitle": {
-    "message": "Aplică volumul curent la toate taburile de pe acest domeniu"
+    "message": "Aplică setările curente la toate taburile de pe acest domeniu"
   },
   "syncSuccess": {
     "message": "✓ Sincronizat!"
@@ -135,7 +135,7 @@
     "message": "Pop"
   },
   "presetRock": {
-    "message": "stâncă"
+    "message": "Rock"
   },
   "presetVocal": {
     "message": "Amplificator vocal"
@@ -174,7 +174,7 @@
     "message": "Sala de concerte (reverb 3D)"
   },
   "customPresetsGroup": {
-    "message": "Presetari personalizate"
+    "message": "Presetări personalizate"
   },
   "defaultPresetsGroup": {
     "message": "Presetări predefinite"
@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Eroare la citirea fișierului."
+  },
+  "autoApplyLabel": {
+    "message": "Aplică automat pe acest site"
+  },
+  "autoApplyTitle": {
+    "message": "Aplică automat setările salvate la deschiderea paginilor de pe acest domeniu"
+  },
+  "clearSitesBtn": {
+    "message": "Șterge site-urile salvate"
+  },
+  "clearSitesDone": {
+    "message": "Șters!"
+  },
+  "confirmClearSites": {
+    "message": "Ștergi toate setările salvate pentru site-uri?"
+  },
+  "bannerRestricted": {
+    "message": "Controlul audio nu este disponibil pe paginile de sistem ale browserului."
+  },
+  "bannerReload": {
+    "message": "Reîncarcă acest tab pentru a activa controlul audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Reîncarcă"
+  },
+  "bannerCors": {
+    "message": "Sunetul de pe această pagină este blocat de restricții CORS."
+  },
+  "bannerConflict": {
+    "message": "O altă extensie audio controlează deja acest conținut media."
+  },
+  "quickPresetAria": {
+    "message": "Setează volumul la"
+  },
+  "volumeSliderAria": {
+    "message": "Nivel volum"
+  },
+  "cmdVolUpDesc": {
+    "message": "Crește volumul cu 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Scade volumul cu 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Oprește sunetul în toate celelalte tab-uri"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Comută amplificarea"
+  },
+  "resetVolumeTitle": {
+    "message": "Resetează volumul"
+  },
+  "resetBassTitle": {
+    "message": "Resetează bass-ul"
+  },
+  "resetBalanceTitle": {
+    "message": "Resetează balansul"
+  },
+  "resetPitchTitle": {
+    "message": "Resetează tonul"
+  },
+  "resetReverbTitle": {
+    "message": "Resetează reverb-ul"
+  },
+  "toggleBassTitle": {
+    "message": "Comută amplificarea bass"
+  },
+  "toggleEqTitle": {
+    "message": "Comută egalizatorul"
+  },
+  "toggleBalanceTitle": {
+    "message": "Comută balansul"
+  },
+  "toggleSpeedTitle": {
+    "message": "Comută viteza de redare"
+  },
+  "togglePitchTitle": {
+    "message": "Comută schimbarea tonului"
+  },
+  "toggleReverbTitle": {
+    "message": "Comută reverb-ul 3D"
+  },
+  "toggleMonoTitle": {
+    "message": "Comută modul Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Comută Anti-Distorsiunea"
+  },
+  "toggleShortcutTitle": {
+    "message": "Comută această scurtătură"
+  },
+  "shortcutNotSet": {
+    "message": "Nesetat"
+  },
+  "firefoxShortcutsNote": {
+    "message": "În Firefox, deschide about:addons, apasă pe rotiță și selectează Gestionare scurtături extensii."
+  },
+  "chromeShortcutsNote": {
+    "message": "Deschide chrome://extensions/shortcuts în browser pentru a gestiona scurtăturile."
+  },
+  "speedMuteWarning": {
+    "message": "Browserele opresc sunetul peste viteza 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Niciun alt tab cu sunet"
+  },
+  "reverbMixLabel": {
+    "message": "Mix Sală de Concerte"
+  },
+  "importEqPrompt": {
+    "message": "Lipește matricea JSON cu 10 benzi EQ (ex. [0,0,...]) sau alege un fișier .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Alege fișier .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Introdu un nume valid de presetare (maxim 40 de caractere)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Există deja o presetare cu acest nume. O suprascrii?"
+  },
+  "eqBandAria": {
+    "message": "Bandă egalizator (dB)"
   }
 }

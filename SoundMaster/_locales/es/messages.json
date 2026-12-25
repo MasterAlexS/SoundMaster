@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Error al analizar el archivo."
+  },
+  "autoApplyLabel": {
+    "message": "Aplicar automáticamente aquí"
+  },
+  "autoApplyTitle": {
+    "message": "Aplicar automáticamente la configuración guardada al abrir páginas de este dominio"
+  },
+  "clearSitesBtn": {
+    "message": "Borrar sitios guardados"
+  },
+  "clearSitesDone": {
+    "message": "¡Borrado!"
+  },
+  "confirmClearSites": {
+    "message": "¿Borrar toda la configuración guardada de los sitios?"
+  },
+  "bannerRestricted": {
+    "message": "El control de audio no está disponible en páginas del sistema."
+  },
+  "bannerReload": {
+    "message": "Recarga esta pestaña para activar el control de audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Recargar"
+  },
+  "bannerCors": {
+    "message": "El audio de esta página está bloqueado por restricciones CORS."
+  },
+  "bannerConflict": {
+    "message": "Otra extensión de audio ya controla este contenido."
+  },
+  "quickPresetAria": {
+    "message": "Ajustar volumen a"
+  },
+  "volumeSliderAria": {
+    "message": "Nivel de volumen"
+  },
+  "cmdVolUpDesc": {
+    "message": "Subir volumen un 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Bajar volumen un 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Silenciar las demás pestañas con audio"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Activar/desactivar amplificación"
+  },
+  "resetVolumeTitle": {
+    "message": "Restablecer volumen"
+  },
+  "resetBassTitle": {
+    "message": "Restablecer graves"
+  },
+  "resetBalanceTitle": {
+    "message": "Restablecer balance"
+  },
+  "resetPitchTitle": {
+    "message": "Restablecer tono"
+  },
+  "resetReverbTitle": {
+    "message": "Restablecer reverberación"
+  },
+  "toggleBassTitle": {
+    "message": "Activar/desactivar graves"
+  },
+  "toggleEqTitle": {
+    "message": "Activar/desactivar ecualizador"
+  },
+  "toggleBalanceTitle": {
+    "message": "Activar/desactivar balance"
+  },
+  "toggleSpeedTitle": {
+    "message": "Activar/desactivar velocidad"
+  },
+  "togglePitchTitle": {
+    "message": "Activar/desactivar tono"
+  },
+  "toggleReverbTitle": {
+    "message": "Activar/desactivar reverberación"
+  },
+  "toggleMonoTitle": {
+    "message": "Activar/desactivar modo Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Activar/desactivar antidistorsión"
+  },
+  "toggleShortcutTitle": {
+    "message": "Activar/desactivar este atajo"
+  },
+  "shortcutNotSet": {
+    "message": "Sin asignar"
+  },
+  "firefoxShortcutsNote": {
+    "message": "En Firefox, abre about:addons, pulsa el icono de engranaje y elige Administrar atajos."
+  },
+  "chromeShortcutsNote": {
+    "message": "Abre chrome://extensions/shortcuts en tu navegador para gestionar los atajos."
+  },
+  "speedMuteWarning": {
+    "message": "Los navegadores silencian el audio por encima de 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "No hay otras pestañas con audio"
+  },
+  "reverbMixLabel": {
+    "message": "Mezcla Sala de Conciertos"
+  },
+  "importEqPrompt": {
+    "message": "Pega el array JSON de 10 bandas (ej. [0,0,...]) o elige un archivo .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Elegir archivo .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Introduce un nombre válido (máx. 40 caracteres)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Ya existe un perfil con este nombre. ¿Sobrescribir?"
+  },
+  "eqBandAria": {
+    "message": "Banda del ecualizador (dB)"
   }
 }

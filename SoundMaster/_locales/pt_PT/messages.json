@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Erro ao analisar o ficheiro."
+  },
+  "autoApplyLabel": {
+    "message": "Aplicar auto neste site"
+  },
+  "autoApplyTitle": {
+    "message": "Aplicar automaticamente as configurações salvas neste domínio"
+  },
+  "clearSitesBtn": {
+    "message": "Limpar sites salvos"
+  },
+  "clearSitesDone": {
+    "message": "Limpo!"
+  },
+  "confirmClearSites": {
+    "message": "Limpar todas as configurações de sites salvos?"
+  },
+  "bannerRestricted": {
+    "message": "Controle de áudio indisponível em páginas do sistema."
+  },
+  "bannerReload": {
+    "message": "Recarregue esta guia para ativar o controle de áudio."
+  },
+  "bannerReloadBtn": {
+    "message": "Recarregar"
+  },
+  "bannerCors": {
+    "message": "O áudio desta página está bloqueado por restrições CORS."
+  },
+  "bannerConflict": {
+    "message": "Outra extensão de áudio já está controlando esta mídia."
+  },
+  "quickPresetAria": {
+    "message": "Definir volume para"
+  },
+  "volumeSliderAria": {
+    "message": "Nível de volume"
+  },
+  "cmdVolUpDesc": {
+    "message": "Aumentar volume em 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Diminuir volume em 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Silenciar outras guias com áudio"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Alternar amplificação"
+  },
+  "resetVolumeTitle": {
+    "message": "Redefinir volume"
+  },
+  "resetBassTitle": {
+    "message": "Redefinir graves"
+  },
+  "resetBalanceTitle": {
+    "message": "Redefinir balanço"
+  },
+  "resetPitchTitle": {
+    "message": "Redefinir tom"
+  },
+  "resetReverbTitle": {
+    "message": "Redefinir reverberação"
+  },
+  "toggleBassTitle": {
+    "message": "Alternar reforço de graves"
+  },
+  "toggleEqTitle": {
+    "message": "Alternar equalizador"
+  },
+  "toggleBalanceTitle": {
+    "message": "Alternar balanço"
+  },
+  "toggleSpeedTitle": {
+    "message": "Alternar velocidade"
+  },
+  "togglePitchTitle": {
+    "message": "Alternar tom"
+  },
+  "toggleReverbTitle": {
+    "message": "Alternar reverberação 3D"
+  },
+  "toggleMonoTitle": {
+    "message": "Alternar modo Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Alternar antidistorção"
+  },
+  "toggleShortcutTitle": {
+    "message": "Alternar este atalho"
+  },
+  "shortcutNotSet": {
+    "message": "Não definido"
+  },
+  "firefoxShortcutsNote": {
+    "message": "No Firefox, abra about:addons, clique na engrenagem e selecione Gerenciar atalhos."
+  },
+  "chromeShortcutsNote": {
+    "message": "Abra chrome://extensions/shortcuts no navegador para gerenciar atalhos."
+  },
+  "speedMuteWarning": {
+    "message": "Navegadores silenciam o áudio acima de 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Nenhuma outra guia com som"
+  },
+  "reverbMixLabel": {
+    "message": "Mix Sala de Concerto"
+  },
+  "importEqPrompt": {
+    "message": "Cole o array JSON de 10 bandas (ex.: [0,0,...]) ou escolha um arquivo .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Escolher arquivo .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Digite um nome válido (máx. 40 caracteres)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Já existe uma predefinição com este nome. Sobrescrever?"
+  },
+  "eqBandAria": {
+    "message": "Banda do equalizador (dB)"
   }
 }

@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Fehler beim Parsen der Datei."
+  },
+  "autoApplyLabel": {
+    "message": "Auf dieser Website auto-anwenden"
+  },
+  "autoApplyTitle": {
+    "message": "Gespeicherte Einstellungen automatisch auf dieser Domain anwenden"
+  },
+  "clearSitesBtn": {
+    "message": "Gespeicherte Websites löschen"
+  },
+  "clearSitesDone": {
+    "message": "Gelöscht!"
+  },
+  "confirmClearSites": {
+    "message": "Alle gespeicherten Website-Einstellungen löschen?"
+  },
+  "bannerRestricted": {
+    "message": "Audiosteuerung auf Systemseiten nicht verfügbar."
+  },
+  "bannerReload": {
+    "message": "Tab neu laden, um die Audiosteuerung zu aktivieren."
+  },
+  "bannerReloadBtn": {
+    "message": "Neu laden"
+  },
+  "bannerCors": {
+    "message": "Audio auf dieser Seite wird durch CORS blockiert."
+  },
+  "bannerConflict": {
+    "message": "Eine andere Audio-Erweiterung steuert dieses Medium bereits."
+  },
+  "quickPresetAria": {
+    "message": "Lautstärke einstellen auf"
+  },
+  "volumeSliderAria": {
+    "message": "Lautstärkepegel"
+  },
+  "cmdVolUpDesc": {
+    "message": "Lautstärke um 10 % erhöhen"
+  },
+  "cmdVolDownDesc": {
+    "message": "Lautstärke um 10 % verringern"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Alle anderen lauten Tabs stummschalten"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Boost umschalten"
+  },
+  "resetVolumeTitle": {
+    "message": "Lautstärke zurücksetzen"
+  },
+  "resetBassTitle": {
+    "message": "Bass zurücksetzen"
+  },
+  "resetBalanceTitle": {
+    "message": "Balance zurücksetzen"
+  },
+  "resetPitchTitle": {
+    "message": "Tonhöhe zurücksetzen"
+  },
+  "resetReverbTitle": {
+    "message": "Hall zurücksetzen"
+  },
+  "toggleBassTitle": {
+    "message": "Bass-Boost umschalten"
+  },
+  "toggleEqTitle": {
+    "message": "Equalizer umschalten"
+  },
+  "toggleBalanceTitle": {
+    "message": "Balance umschalten"
+  },
+  "toggleSpeedTitle": {
+    "message": "Wiedergabegeschwindigkeit umschalten"
+  },
+  "togglePitchTitle": {
+    "message": "Tonhöhenverschiebung umschalten"
+  },
+  "toggleReverbTitle": {
+    "message": "Konzertsaal-Hall umschalten"
+  },
+  "toggleMonoTitle": {
+    "message": "Mono-Modus umschalten"
+  },
+  "toggleCompressorTitle": {
+    "message": "Anti-Verzerrung umschalten"
+  },
+  "toggleShortcutTitle": {
+    "message": "Dieses Kürzel umschalten"
+  },
+  "shortcutNotSet": {
+    "message": "Nicht festgelegt"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Öffnen Sie in Firefox about:addons, klicken Sie auf das Zahnrad und wählen Sie Tastenkombinationen verwalten."
+  },
+  "chromeShortcutsNote": {
+    "message": "Öffnen Sie chrome://extensions/shortcuts zum Verwalten."
+  },
+  "speedMuteWarning": {
+    "message": "Browser schalten Audio über 4.0x stumm."
+  },
+  "noNoisyTabs": {
+    "message": "Keine anderen lauten Tabs"
+  },
+  "reverbMixLabel": {
+    "message": "Konzertsaal-Mix"
+  },
+  "importEqPrompt": {
+    "message": "10-Band-EQ-JSON-Array einfügen (z. B. [0,0,...]) oder .json-Datei wählen:"
+  },
+  "chooseFileBtn": {
+    "message": ".json-Datei wählen"
+  },
+  "errorPresetEmpty": {
+    "message": "Bitte einen gültigen Namen eingeben (max. 40 Zeichen)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Ein Preset mit diesem Namen existiert bereits. Überschreiben?"
+  },
+  "eqBandAria": {
+    "message": "Equalizer-Band (dB)"
   }
 }

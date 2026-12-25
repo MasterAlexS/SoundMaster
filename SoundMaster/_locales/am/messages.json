@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ፋይልን በመተንተን ላይ ስህተት።"
+  },
+  "autoApplyLabel": {
+    "message": "በዚህ ጣቢያ ላይ በራስ-ሰር ተግብር"
+  },
+  "autoApplyTitle": {
+    "message": "በዚህ ጎራ ላይ የተቀመጡ ቅንብሮችን በራስ-ሰር ተግብር"
+  },
+  "clearSitesBtn": {
+    "message": "የተቀመጡ ጣቢያዎችን አጽዳ"
+  },
+  "clearSitesDone": {
+    "message": "ጸድቷል!"
+  },
+  "confirmClearSites": {
+    "message": "ሁሉንም የተቀመጡ የጣቢያ ቅንብሮች ይጸዱ?"
+  },
+  "bannerRestricted": {
+    "message": "በስርዓት ገጾች ላይ የድምጽ ቁጥጥር አይገኝም።"
+  },
+  "bannerReload": {
+    "message": "የድምጽ ቁጥጥርን ለማንቃት ይህን ትር እንደገና ይጫኑ።"
+  },
+  "bannerReloadBtn": {
+    "message": "ዳግም ጫን"
+  },
+  "bannerCors": {
+    "message": "በዚህ ገጽ ላይ ያለው ድምጽ በCORS ታግዷል።"
+  },
+  "bannerConflict": {
+    "message": "ሌላ የድምጽ ቅጥያ ይህን ሚዲያ እየተቆጣጠረ ነው።"
+  },
+  "quickPresetAria": {
+    "message": "ድምጽን ወደዚህ አዘጋጅ"
+  },
+  "volumeSliderAria": {
+    "message": "የድምጽ መጠን"
+  },
+  "cmdVolUpDesc": {
+    "message": "ድምጽን በ10% ጨምር"
+  },
+  "cmdVolDownDesc": {
+    "message": "ድምጽን በ10% ቀንስ"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "ሌሎች ድምጽ ያላቸውን ትሮች ድምጸ-ከል አድርግ"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "ማጉያውን ቀያይር"
+  },
+  "resetVolumeTitle": {
+    "message": "ድምጽን ዳግም አስጀምር"
+  },
+  "resetBassTitle": {
+    "message": "ባስን ዳግም አስጀምር"
+  },
+  "resetBalanceTitle": {
+    "message": "ሚዛንን ዳግም አስጀምር"
+  },
+  "resetPitchTitle": {
+    "message": "ቃናን ዳግም አስጀምር"
+  },
+  "resetReverbTitle": {
+    "message": "ማሚቶን ዳግም አስጀምር"
+  },
+  "toggleBassTitle": {
+    "message": "ባስን ቀያይር"
+  },
+  "toggleEqTitle": {
+    "message": "አመጣጣኙን ቀያይር"
+  },
+  "toggleBalanceTitle": {
+    "message": "ሚዛንን ቀያይር"
+  },
+  "toggleSpeedTitle": {
+    "message": "ፍጥነትን ቀያይር"
+  },
+  "togglePitchTitle": {
+    "message": "ቃናን ቀያይር"
+  },
+  "toggleReverbTitle": {
+    "message": "ማሚቶን ቀያይር"
+  },
+  "toggleMonoTitle": {
+    "message": "ሞኖ ሁነታን ቀያይር"
+  },
+  "toggleCompressorTitle": {
+    "message": "ፀረ-መዛባትን ቀያይር"
+  },
+  "toggleShortcutTitle": {
+    "message": "ይህን አቋራጭ ቀያይር"
+  },
+  "shortcutNotSet": {
+    "message": "አልተዘጋጀም"
+  },
+  "firefoxShortcutsNote": {
+    "message": "በFirefox ውስጥ about:addons ይክፈቱ እና የቅንብር አዶውን ጠቅ ያድርጉ።"
+  },
+  "chromeShortcutsNote": {
+    "message": "chrome://extensions/shortcuts በአሳሽዎ ይክፈቱ።"
+  },
+  "speedMuteWarning": {
+    "message": "አሳሾች ከ4.0x ፍጥነት በላይ ድምጽን ያጠፋሉ።"
+  },
+  "noNoisyTabs": {
+    "message": "ሌላ ድምጽ ያለው ትር የለም"
+  },
+  "reverbMixLabel": {
+    "message": "የኮንሰርት አዳራሽ ድብልቅ"
+  },
+  "importEqPrompt": {
+    "message": "የ10-ባንድ EQ JSON ይለጥፉ ወይም .json ፋይል ይምረጡ፦"
+  },
+  "chooseFileBtn": {
+    "message": ".json ፋይል ይምረጡ"
+  },
+  "errorPresetEmpty": {
+    "message": "ትክክለኛ ስም ያስገቡ (ከ40 ቁምፊ ያልበለጠ)።"
+  },
+  "confirmOverwritePreset": {
+    "message": "በዚህ ስም ቅድመ-ዝግጅት አለ። ይተካ?"
+  },
+  "eqBandAria": {
+    "message": "የአመጣጣኝ ባንድ (dB)"
   }
 }

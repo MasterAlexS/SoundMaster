@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "เกิดข้อผิดพลาดในการแยกวิเคราะห์ไฟล์"
+  },
+  "autoApplyLabel": {
+    "message": "ใช้โดยอัตโนมัติในเว็บนี้"
+  },
+  "autoApplyTitle": {
+    "message": "ใช้การตั้งค่าที่บันทึกไว้อัตโนมัติเมื่อเปิดหน้าในโดเมนนี้"
+  },
+  "clearSitesBtn": {
+    "message": "ล้างเว็บไซต์ที่บันทึกไว้"
+  },
+  "clearSitesDone": {
+    "message": "ล้างแล้ว!"
+  },
+  "confirmClearSites": {
+    "message": "ล้างการตั้งค่าเว็บไซต์ที่บันทึกไว้ทั้งหมดหรือไม่?"
+  },
+  "bannerRestricted": {
+    "message": "ไม่สามารถควบคุมเสียงในหน้าระบบได้"
+  },
+  "bannerReload": {
+    "message": "โหลดแท็บนี้ซ้ำเพื่อเปิดใช้งานการควบคุมเสียง"
+  },
+  "bannerReloadBtn": {
+    "message": "โหลดซ้ำ"
+  },
+  "bannerCors": {
+    "message": "เสียงในหน้านี้ถูกบล็อกโดยข้อจำกัด CORS"
+  },
+  "bannerConflict": {
+    "message": "ส่วนขยายเสียงอื่นกำลังควบคุมสื่อนี้อยู่"
+  },
+  "quickPresetAria": {
+    "message": "ตั้งระดับเสียงเป็น"
+  },
+  "volumeSliderAria": {
+    "message": "ระดับเสียง"
+  },
+  "cmdVolUpDesc": {
+    "message": "เพิ่มเสียง 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "ลดเสียง 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "ปิดเสียงแท็บอื่นทั้งหมด"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "เปิด/ปิดการขยายเสียง"
+  },
+  "resetVolumeTitle": {
+    "message": "รีเซ็ตระดับเสียง"
+  },
+  "resetBassTitle": {
+    "message": "รีเซ็ตเบส"
+  },
+  "resetBalanceTitle": {
+    "message": "รีเซ็ตสมดุล"
+  },
+  "resetPitchTitle": {
+    "message": "รีเซ็ตระดับเสียงสูงต่ำ"
+  },
+  "resetReverbTitle": {
+    "message": "รีเซ็ตเสียงก้อง"
+  },
+  "toggleBassTitle": {
+    "message": "เปิด/ปิดเบส"
+  },
+  "toggleEqTitle": {
+    "message": "เปิด/ปิดอีควอไลเซอร์"
+  },
+  "toggleBalanceTitle": {
+    "message": "เปิด/ปิดสมดุล"
+  },
+  "toggleSpeedTitle": {
+    "message": "เปิด/ปิดความเร็ว"
+  },
+  "togglePitchTitle": {
+    "message": "เปิด/ปิดระดับเสียง"
+  },
+  "toggleReverbTitle": {
+    "message": "เปิด/ปิดเสียงก้อง"
+  },
+  "toggleMonoTitle": {
+    "message": "เปิด/ปิดโหมดโมโน"
+  },
+  "toggleCompressorTitle": {
+    "message": "เปิด/ปิดกันเสียงแตก"
+  },
+  "toggleShortcutTitle": {
+    "message": "เปิด/ปิดทางลัดนี้"
+  },
+  "shortcutNotSet": {
+    "message": "ไม่ได้ตั้งค่า"
+  },
+  "firefoxShortcutsNote": {
+    "message": "ใน Firefox ให้เปิด about:addons คลิกไอคอนฟันเฟือง แล้วเลือก จัดการทางลัดส่วนขยาย"
+  },
+  "chromeShortcutsNote": {
+    "message": "เปิด chrome://extensions/shortcuts ในเบราว์เซอร์เพื่อจัดการ"
+  },
+  "speedMuteWarning": {
+    "message": "เบราว์เซอร์จะปิดเสียงเมื่อความเร็วเกิน 4.0x"
+  },
+  "noNoisyTabs": {
+    "message": "ไม่มีแท็บอื่นที่มีเสียง"
+  },
+  "reverbMixLabel": {
+    "message": "มิกซ์คอนเสิร์ตฮอลล์"
+  },
+  "importEqPrompt": {
+    "message": "วางอาร์เรย์ JSON ของ EQ 10 แบนด์ หรือเลือกไฟล์ .json:"
+  },
+  "chooseFileBtn": {
+    "message": "เลือกไฟล์ .json"
+  },
+  "errorPresetEmpty": {
+    "message": "โปรดป้อนชื่อที่ถูกต้อง (สูงสุด 40 ตัวอักษร)"
+  },
+  "confirmOverwritePreset": {
+    "message": "มีพรีเซ็ตชื่อนี้อยู่แล้ว เขียนทับหรือไม่?"
+  },
+  "eqBandAria": {
+    "message": "แบนด์อีควอไลเซอร์ (dB)"
   }
 }

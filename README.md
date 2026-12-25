@@ -13,25 +13,26 @@ Built natively with Manifest V3 and the Web Audio API, this extension was develo
 ## ✨ Features
 
 * **Advanced Audio Controls:**
-    * **10-Band Equalizer:** Fine-tune frequencies from 32Hz to 16kHz to perfectly match your headphones or speakers.
+    * **10-Band Equalizer & Live Curve:** Fine-tune frequencies from 32Hz to 16kHz with a live SVG frequency curve behind the sliders, hold-and-drag vertical scrubbing on the dB numbers (or click any value to type an exact number), double-click band reset, and mouse-wheel adjustment.
     * **EQ Profiles (Predefined & Custom):** Includes 11 acoustically tuned predefined presets (Acoustic, Electronic, Pop, Rock, Vocal Booster, Treble Reducer, Spoken Word, Hip-Hop / R&B, Cinema / Movie, Jazz / Classical, Laptop Speakers) and allows you to create, save, and delete your own custom presets locally!
-    * **Anti-Distortion Compressor:** A dynamic compressor that prevents audio clipping and distortion when boosting volume.
-    * **Pitch Shifter:** Alter the pitch/tonality of the audio dynamically in real-time.
-    * **Playback Speed Controller:** Granular control over the video/audio speed (from 0.1x to 8.0x).
-    * **Concert Hall (3D Reverb):** Add immersive spatial reverb effects to any audio.
+    * **Anti-Distortion Limiter & Soft Clipper:** Fast dynamics compressor paired with a `tanh` soft clipper to prevent harsh clipping and distortion when boosting volume.
+    * **Pitch Shifter:** Alter the pitch/tonality of the audio dynamically in real-time (cleanly bypassed during A/B Compare and disposed when disabled).
+    * **Playback Speed Controller:** Granular control over the video/audio speed (from 0.1x to 8.0x) without forcing Web Audio capture when only speed is active, preserving the site's original playback rate when turned off.
+    * **Concert Hall (3D Reverb) with Mix Control:** Add immersive spatial reverb with an adjustable `0%–100%` wet/dry balanced mix slider.
     * **Audio Balance (L/R) & Mono Mode:** Adjust panning between left and right channels, or force stereo audio into a single mono channel.
     * **Bass Boost:** Dedicated slider for punchy low-frequency enhancement.
     * **A/B Bypass Toggle (Soft Bypass):** Seamlessly compare processed audio with the original stream using smooth parameter ramps and zero audio drops or graph reconstruction.
-* **Volume Amplification:**
+* **Volume Amplification & Quick Presets:**
     * 🟢 **Standard Mode:** Boost up to **600%** (Safe, high-quality amplification).
     * 🔴 **Extreme Mode:** Unlock the limit up to **1000%** for those ultra-quiet videos.
-* **Universal Translation (56 Languages):** Full support for almost every major language worldwide. A custom-built manual language selector in the UI allows you to change the extension's language instantly on the fly.
-* **Smart Domain Memory & Sync:** The extension remembers your volume and EQ settings for specific websites (e.g., youtube.com). Includes a **"Sync All Tabs"** utility to instantly apply your current settings to all open tabs of the same domain.
-* **Iframe Support:** Seamlessly processes audio for embedded video players (e.g., YouTube videos embedded on third-party blogs or news sites).
-* **Smart Audio Routing (CPU & SPA Optimized):** Automatically detects new videos and dynamically bypasses unused audio nodes. Fully optimized for Single Page Applications (SPAs) like YouTube, ensuring effects transition seamlessly between videos. When effects are disabled, the routing physically bypasses the Web Audio API to ensure **0% CPU usage**.
-* **Dynamic UI & Smart Interactions:** Clean, responsive design with manual toggle for **Dark Mode** (Default) and **Light Mode**. Sliders intelligently disable their respective effects when returned to default values to optimize workflow.
+    * ⚡ **Quick Presets (`0%`, `100%`, `200%`, `400%`):** One-click volume presets with active highlighting, mouse-wheel tuning, and double-click reset on sliders.
+* **Universal Translation (56 Languages) & RTL:** Full support for almost every major language worldwide, including RTL layout support for Arabic, Hebrew, and Persian.
+* **Smart Domain Memory, Auto-Apply & Privacy Reset:** Remembers your volume and EQ settings per website, automatically resets when navigating to another domain in the same tab, offers an optional **"Auto-apply on this site"** toggle, **"Sync All Tabs"**, and a **"Clear saved sites"** button.
+* **Iframe & Shadow DOM Support:** Seamlessly processes audio for embedded video players and players inside open Shadow DOM components.
+* **Smart Audio Routing:** Automatically detects new videos and bypasses unused audio nodes. Fully optimized for Single Page Applications (SPAs), automatically disconnecting removed DOM elements to prevent memory leaks. When effects are disabled, the DSP chain is bypassed and observers shut down (already-hooked media elements remain routed through the Web Audio `AudioContext` until page reload).
+* **Dynamic UI & Smart Interactions:** Clean, responsive design with manual toggle for **Dark Mode** (Default) and **Light Mode**, active indicator dots across all 3 tabs (`Volume`, `Equalizer`, `Utils`), an `FX` toolbar badge when audio effects are active at `100%` volume, and inline status banners for restricted pages, audio conflicts, cross-origin (CORS) media, and one-click tab reload recovery. Sliders intelligently disable their respective effects when returned to default values, and dialogs support `Enter`, `Escape`, and backdrop click.
 * **Customizable Keyboard Shortcuts:** Quickly adjust volume, toggle boost, or trigger the "Panic Mute" feature to instantly mute all background tabs.
-* **Import/Export EQ Presets:** Share your custom 10-Band Equalizer setups with others or back them up locally via JSON files, complete with format validation.
+* **Import/Export EQ Presets:** Share your custom 10-Band Equalizer setups via JSON file or direct JSON paste in the modal, complete with strict format validation.
 * **Cross-Browser Native (Big 3 Engines):** Carefully engineered to support strict JS environments and perform identically across all three major browser engines: **Blink** (Chrome, Edge, Brave, Opera, Vivaldi), **Gecko** (Firefox, LibreWolf, Zen, Waterfox), and **WebKit** (Safari, Orion Browser, GNOME Web / Epiphany).
 * **Privacy First:** No tracking, no data collection, and no external server calls. See our [Privacy Policy](PRIVACY.md) for full details.
 
@@ -63,8 +64,9 @@ Because this extension is cross-browser compatible, you can install it manually 
 
 To provide reliable audio manipulation while maintaining strict privacy, this extension requires only the absolute minimum permissions:
 * **`activeTab`**: To identify the specific tab you want to modify when you open the popup and read the domain name for saving preferences locally.
+* **`scripting`**: To inject the audio script on demand into already-open tabs when opening the popup, triggering keyboard shortcuts, or running **Sync All Tabs** right after installing or updating the extension.
 * **`storage`**: To remember your language, theme preference, shortcuts, EQ settings, and volume levels across sessions locally on your machine.
-* **`tabs`**: Required to locate and mute background tabs when using the "Panic Mute" keyboard shortcut.
+* **`tabs`**: Required to locate and mute background tabs during **Panic Mute**, match open tabs on the same domain during **Sync All Tabs**, and read the active tab URL when toggling effects via keyboard shortcuts.
 * **Host Permission (`<all_urls>`)**: Strictly used to inject the audio processing script into the webpage (and its iframes) so it can locate and amplify the `<video>` or `<audio>` elements.
 
 ---

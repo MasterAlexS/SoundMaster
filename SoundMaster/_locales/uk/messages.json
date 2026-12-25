@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Помилка аналізу файлу."
+  },
+  "autoApplyLabel": {
+    "message": "Автозастосування на сайті"
+  },
+  "autoApplyTitle": {
+    "message": "Автоматично застосовувати збережені налаштування для цього домену"
+  },
+  "clearSitesBtn": {
+    "message": "Очистити збережені сайти"
+  },
+  "clearSitesDone": {
+    "message": "Очищено!"
+  },
+  "confirmClearSites": {
+    "message": "Видалити всі збережені налаштування сайтів?"
+  },
+  "bannerRestricted": {
+    "message": "Керування звуком недоступне на системних сторінках."
+  },
+  "bannerReload": {
+    "message": "Перезавантажте вкладку для активації звуку."
+  },
+  "bannerReloadBtn": {
+    "message": "Оновити"
+  },
+  "bannerCors": {
+    "message": "Звук на сторінці заблоковано обмеженнями CORS."
+  },
+  "bannerConflict": {
+    "message": "Інше розширення вже керує цим медіа."
+  },
+  "quickPresetAria": {
+    "message": "Встановити гучність"
+  },
+  "volumeSliderAria": {
+    "message": "Рівень гучності"
+  },
+  "cmdVolUpDesc": {
+    "message": "Збільшити гучність на 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Зменшити гучність на 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Вимкнути звук в інших вкладках"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Перемкнути підсилення"
+  },
+  "resetVolumeTitle": {
+    "message": "Скинути гучність"
+  },
+  "resetBassTitle": {
+    "message": "Скинути бас"
+  },
+  "resetBalanceTitle": {
+    "message": "Скинути баланс"
+  },
+  "resetPitchTitle": {
+    "message": "Скинути тон"
+  },
+  "resetReverbTitle": {
+    "message": "Скинути реверберацію"
+  },
+  "toggleBassTitle": {
+    "message": "Перемкнути бас"
+  },
+  "toggleEqTitle": {
+    "message": "Перемкнути еквалайзер"
+  },
+  "toggleBalanceTitle": {
+    "message": "Перемкнути баланс"
+  },
+  "toggleSpeedTitle": {
+    "message": "Перемкнути швидкість"
+  },
+  "togglePitchTitle": {
+    "message": "Перемкнути тон"
+  },
+  "toggleReverbTitle": {
+    "message": "Перемкнути реверберацію"
+  },
+  "toggleMonoTitle": {
+    "message": "Перемкнути моно-режим"
+  },
+  "toggleCompressorTitle": {
+    "message": "Перемкнути анти-спотворення"
+  },
+  "toggleShortcutTitle": {
+    "message": "Перемкнути сполучення клавіш"
+  },
+  "shortcutNotSet": {
+    "message": "Не задано"
+  },
+  "firefoxShortcutsNote": {
+    "message": "У Firefox відкрийте about:addons, натисніть шестірню та виберіть Керування сполученнями клавіш."
+  },
+  "chromeShortcutsNote": {
+    "message": "Відкрийте chrome://extensions/shortcuts у браузері."
+  },
+  "speedMuteWarning": {
+    "message": "Браузери вимикають звук вище 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Немає інших вкладок зі звуком"
+  },
+  "reverbMixLabel": {
+    "message": "Мікс Концертного залу"
+  },
+  "importEqPrompt": {
+    "message": "Вставте JSON-масив із 10 смуг (напр. [0,0,...]) або виберіть файл .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Вибрати файл .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Введіть коректну назву (до 40 символів)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Пресет із такою назвою вже існує. Перезаписати?"
+  },
+  "eqBandAria": {
+    "message": "Смуга еквалайзера (дБ)"
   }
 }

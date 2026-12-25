@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Chyba při analýze souboru."
+  },
+  "autoApplyLabel": {
+    "message": "Použít automaticky na webu"
+  },
+  "autoApplyTitle": {
+    "message": "Automaticky použít uložená nastavení na této doméně"
+  },
+  "clearSitesBtn": {
+    "message": "Vymazat uložené weby"
+  },
+  "clearSitesDone": {
+    "message": "Vymazáno!"
+  },
+  "confirmClearSites": {
+    "message": "Vymazat všechna uložená nastavení webů?"
+  },
+  "bannerRestricted": {
+    "message": "Ovládání zvuku není dostupné na systémových stránkách."
+  },
+  "bannerReload": {
+    "message": "Obnovte tuto kartu pro aktivaci ovládání zvuku."
+  },
+  "bannerReloadBtn": {
+    "message": "Obnovit"
+  },
+  "bannerCors": {
+    "message": "Zvuk na stránce je blokován omezeními CORS."
+  },
+  "bannerConflict": {
+    "message": "Jiný doplněk již toto médium ovládá."
+  },
+  "quickPresetAria": {
+    "message": "Nastavit hlasitost na"
+  },
+  "volumeSliderAria": {
+    "message": "Úroveň hlasitosti"
+  },
+  "cmdVolUpDesc": {
+    "message": "Zvýšit hlasitost o 10 %"
+  },
+  "cmdVolDownDesc": {
+    "message": "Snížit hlasitost o 10 %"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Ztlumit ostatní karty se zvukem"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Přepnout zesílení"
+  },
+  "resetVolumeTitle": {
+    "message": "Resetovat hlasitost"
+  },
+  "resetBassTitle": {
+    "message": "Resetovat basy"
+  },
+  "resetBalanceTitle": {
+    "message": "Resetovat vyvážení"
+  },
+  "resetPitchTitle": {
+    "message": "Resetovat výšku"
+  },
+  "resetReverbTitle": {
+    "message": "Resetovat ozvěnu"
+  },
+  "toggleBassTitle": {
+    "message": "Přepnout basy"
+  },
+  "toggleEqTitle": {
+    "message": "Přepnout ekvalizér"
+  },
+  "toggleBalanceTitle": {
+    "message": "Přepnout vyvážení"
+  },
+  "toggleSpeedTitle": {
+    "message": "Přepnout rychlost"
+  },
+  "togglePitchTitle": {
+    "message": "Přepnout výšku"
+  },
+  "toggleReverbTitle": {
+    "message": "Přepnout ozvěnu"
+  },
+  "toggleMonoTitle": {
+    "message": "Přepnout režim Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Přepnout ochranu zkreslení"
+  },
+  "toggleShortcutTitle": {
+    "message": "Přepnout tuto zkratku"
+  },
+  "shortcutNotSet": {
+    "message": "Nenastaveno"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Ve Firefoxu otevřete about:addons, klikněte na ozubené kolo a zvolte Spravovat klávesové zkratky."
+  },
+  "chromeShortcutsNote": {
+    "message": "Otevřete chrome://extensions/shortcuts v prohlížeči."
+  },
+  "speedMuteWarning": {
+    "message": "Prohlížeče nad rychlostí 4.0x zvuk ztlumí."
+  },
+  "noNoisyTabs": {
+    "message": "Žádné další karty se zvukem"
+  },
+  "reverbMixLabel": {
+    "message": "Mix Koncertní sál"
+  },
+  "importEqPrompt": {
+    "message": "Vložte 10pásmové JSON pole EQ nebo vyberte soubor .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Vybrat soubor .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Zadejte platný název (max. 40 znaků)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Předvolba s tímto názvem již existuje. Přepsat?"
+  },
+  "eqBandAria": {
+    "message": "Pásmo ekvalizéru (dB)"
   }
 }

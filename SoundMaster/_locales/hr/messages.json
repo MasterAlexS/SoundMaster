@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Pogreška pri parsiranju datoteke."
+  },
+  "autoApplyLabel": {
+    "message": "Automatski primijeni ovdje"
+  },
+  "autoApplyTitle": {
+    "message": "Automatski primijeni spremljene postavke na ovoj domeni"
+  },
+  "clearSitesBtn": {
+    "message": "Obriši spremljene stranice"
+  },
+  "clearSitesDone": {
+    "message": "Obrisano!"
+  },
+  "confirmClearSites": {
+    "message": "Obrisati sve spremljene postavke stranica?"
+  },
+  "bannerRestricted": {
+    "message": "Kontrola zvuka nije dostupna na stranicama sustava."
+  },
+  "bannerReload": {
+    "message": "Ponovno učitajte karticu za aktivaciju zvuka."
+  },
+  "bannerReloadBtn": {
+    "message": "Ponovno učitaj"
+  },
+  "bannerCors": {
+    "message": "Zvuk je blokiran zbog CORS ograničenja."
+  },
+  "bannerConflict": {
+    "message": "Drugo proširenje za zvuk već upravlja ovim medijem."
+  },
+  "quickPresetAria": {
+    "message": "Postavi glasnoću na"
+  },
+  "volumeSliderAria": {
+    "message": "Razina glasnoće"
+  },
+  "cmdVolUpDesc": {
+    "message": "Povećaj glasnoću za 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Smanji glasnoću za 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Utišaj ostale glasne kartice"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Uključi/isključi pojačanje"
+  },
+  "resetVolumeTitle": {
+    "message": "Vrati glasnoću"
+  },
+  "resetBassTitle": {
+    "message": "Vrati bas"
+  },
+  "resetBalanceTitle": {
+    "message": "Vrati balans"
+  },
+  "resetPitchTitle": {
+    "message": "Vrati visinu tona"
+  },
+  "resetReverbTitle": {
+    "message": "Vrati jeku"
+  },
+  "toggleBassTitle": {
+    "message": "Uključi/isključi bas"
+  },
+  "toggleEqTitle": {
+    "message": "Uključi/isključi ekvilajzer"
+  },
+  "toggleBalanceTitle": {
+    "message": "Uključi/isključi balans"
+  },
+  "toggleSpeedTitle": {
+    "message": "Uključi/isključi brzinu"
+  },
+  "togglePitchTitle": {
+    "message": "Uključi/isključi visinu"
+  },
+  "toggleReverbTitle": {
+    "message": "Uključi/isključi jeku"
+  },
+  "toggleMonoTitle": {
+    "message": "Uključi/isključi Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Uključi/isključi zaštitu od izobličenja"
+  },
+  "toggleShortcutTitle": {
+    "message": "Uključi/isključi prečac"
+  },
+  "shortcutNotSet": {
+    "message": "Nije postavljeno"
+  },
+  "firefoxShortcutsNote": {
+    "message": "U Firefoxu otvorite about:addons, kliknite zupčanik i odaberite Upravljanje prečacima."
+  },
+  "chromeShortcutsNote": {
+    "message": "Otvorite chrome://extensions/shortcuts u pregledniku."
+  },
+  "speedMuteWarning": {
+    "message": "Preglednici utišavaju zvuk iznad brzine 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Nema drugih kartica sa zvukom"
+  },
+  "reverbMixLabel": {
+    "message": "Miks Koncertne dvorane"
+  },
+  "importEqPrompt": {
+    "message": "Zalijepite 10-pojasni EQ JSON niz ili odaberite .json datoteku:"
+  },
+  "chooseFileBtn": {
+    "message": "Odaberi .json datoteku"
+  },
+  "errorPresetEmpty": {
+    "message": "Unesite valjano ime (maks. 40 znakova)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Postavka s tim imenom već postoji. Prepisati?"
+  },
+  "eqBandAria": {
+    "message": "Pojas ekvilajzera (dB)"
   }
 }

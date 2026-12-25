@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ഫയൽ പാഴ്‌സ് ചെയ്യുന്നതിൽ പിശക്."
+  },
+  "autoApplyLabel": {
+    "message": "ഈ സൈറ്റിൽ സ്വയം പ്രയോഗിക്കുക"
+  },
+  "autoApplyTitle": {
+    "message": "ഈ ഡൊമെയ്നിൽ സംരക്ഷിച്ച ക്രമീകരണങ്ങൾ സ്വയം പ്രയോഗിക്കുക"
+  },
+  "clearSitesBtn": {
+    "message": "സംരക്ഷിച്ച സൈറ്റുകൾ മായ്ക്കുക"
+  },
+  "clearSitesDone": {
+    "message": "മായ്ച്ചു!"
+  },
+  "confirmClearSites": {
+    "message": "സംരക്ഷിച്ച എല്ലാ സൈറ്റ് ക്രമീകരണങ്ങളും മായ്ക്കണോ?"
+  },
+  "bannerRestricted": {
+    "message": "സിസ്റ്റം പേജുകളിൽ ഓഡിയോ നിയന്ത്രണം ലഭ്യമല്ല."
+  },
+  "bannerReload": {
+    "message": "ഓഡിയോ നിയന്ത്രണം സജീവമാക്കാൻ ഈ ടാബ് റീലോഡ് ചെയ്യുക."
+  },
+  "bannerReloadBtn": {
+    "message": "റീലോഡ്"
+  },
+  "bannerCors": {
+    "message": "CORS നിയന്ത്രണങ്ങളാൽ ഈ പേജിലെ ഓഡിയോ തടഞ്ഞിരിക്കുന്നു."
+  },
+  "bannerConflict": {
+    "message": "മറ്റൊരു ഓഡിയോ എക്സ്റ്റൻഷൻ ഇതിനകം ഈ മീഡിയ നിയന്ത്രിക്കുന്നു."
+  },
+  "quickPresetAria": {
+    "message": "വോളിയം സജ്ജമാക്കുക"
+  },
+  "volumeSliderAria": {
+    "message": "വോളിയം നില"
+  },
+  "cmdVolUpDesc": {
+    "message": "വോളിയം 10% കൂട്ടുക"
+  },
+  "cmdVolDownDesc": {
+    "message": "വോളിയം 10% കുറയ്ക്കുക"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "ശബ്ദമുള്ള മറ്റ് ടാബുകൾ മ്യൂട്ട് ചെയ്യുക"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "ബൂസ്റ്റ് മാറ്റുക"
+  },
+  "resetVolumeTitle": {
+    "message": "വോളിയം പുനഃസജ്ജമാക്കുക"
+  },
+  "resetBassTitle": {
+    "message": "ബാസ് പുനഃസജ്ജമാക്കുക"
+  },
+  "resetBalanceTitle": {
+    "message": "ബാലൻസ് പുനഃസജ്ജമാക്കുക"
+  },
+  "resetPitchTitle": {
+    "message": "പിച്ച് പുനഃസജ്ജമാക്കുക"
+  },
+  "resetReverbTitle": {
+    "message": "റിവേർബ് പുനഃസജ്ജമാക്കുക"
+  },
+  "toggleBassTitle": {
+    "message": "ബാസ് ബൂസ്റ്റ് മാറ്റുക"
+  },
+  "toggleEqTitle": {
+    "message": "ഇക്വലൈസർ മാറ്റുക"
+  },
+  "toggleBalanceTitle": {
+    "message": "ബാലൻസ് മാറ്റുക"
+  },
+  "toggleSpeedTitle": {
+    "message": "വേഗത മാറ്റുക"
+  },
+  "togglePitchTitle": {
+    "message": "പിച്ച് മാറ്റുക"
+  },
+  "toggleReverbTitle": {
+    "message": "റിവേർബ് മാറ്റുക"
+  },
+  "toggleMonoTitle": {
+    "message": "മോണോ മോഡ് മാറ്റുക"
+  },
+  "toggleCompressorTitle": {
+    "message": "ആന്റി-ഡിസ്റ്റോർഷൻ മാറ്റുക"
+  },
+  "toggleShortcutTitle": {
+    "message": "ഈ കുറുക്കുവഴി മാറ്റുക"
+  },
+  "shortcutNotSet": {
+    "message": "സജ്ജമാക്കിയിട്ടില്ല"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox-ൽ about:addons തുറന്ന് ഗിയർ ഐക്കണിൽ ക്ലിക്ക് ചെയ്ത് കുറുക്കുവഴികൾ തിരഞ്ഞെടുക്കുക."
+  },
+  "chromeShortcutsNote": {
+    "message": "ബ്രൗസറിൽ chrome://extensions/shortcuts തുറക്കുക."
+  },
+  "speedMuteWarning": {
+    "message": "4.0x വേഗതയ്ക്ക് മുകളിൽ ബ്രൗസറുകൾ ഓഡിയോ മ്യൂട്ട് ചെയ്യുന്നു."
+  },
+  "noNoisyTabs": {
+    "message": "ശബ്ദമുള്ള മറ്റ് ടാബുകളില്ല"
+  },
+  "reverbMixLabel": {
+    "message": "കൺസേർട്ട് ഹാൾ മിക്സ്"
+  },
+  "importEqPrompt": {
+    "message": "10-ബാൻഡ് EQ JSON അറേ ഒട്ടിക്കുക അല്ലെങ്കിൽ .json ഫയൽ തിരഞ്ഞെടുക്കുക:"
+  },
+  "chooseFileBtn": {
+    "message": ".json ഫയൽ തിരഞ്ഞെടുക്കുക"
+  },
+  "errorPresetEmpty": {
+    "message": "സാധുവായ പേര് നൽകുക (പരമാവധി 40 അക്ഷരം)."
+  },
+  "confirmOverwritePreset": {
+    "message": "ഈ പേരിലുള്ള പ്രീസെറ്റ് നിലവിലുണ്ട്. മാറ്റിയെഴുതണോ?"
+  },
+  "eqBandAria": {
+    "message": "ഇക്വലൈസർ ബാൻഡ് (dB)"
   }
 }

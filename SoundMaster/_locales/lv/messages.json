@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Kļūda, parsējot failu."
+  },
+  "autoApplyLabel": {
+    "message": "Lietot automātiski šeit"
+  },
+  "autoApplyTitle": {
+    "message": "Automātiski lietot saglabātos iestatījumus šajā domēnā"
+  },
+  "clearSitesBtn": {
+    "message": "Notīrīt saglabātās vietnes"
+  },
+  "clearSitesDone": {
+    "message": "Notīrīts!"
+  },
+  "confirmClearSites": {
+    "message": "Notīrīt visus saglabātos vietņu iestatījumus?"
+  },
+  "bannerRestricted": {
+    "message": "Skaņas vadība nav pieejama sistēmas lapās."
+  },
+  "bannerReload": {
+    "message": "Pārlādējiet šo cilni, lai aktivizētu skaņas vadību."
+  },
+  "bannerReloadBtn": {
+    "message": "Pārlādēt"
+  },
+  "bannerCors": {
+    "message": "Skaņu bloķē CORS ierobežojumi."
+  },
+  "bannerConflict": {
+    "message": "Cits skaņas paplašinājums jau kontrolē šo mediju."
+  },
+  "quickPresetAria": {
+    "message": "Iestatīt skaļumu uz"
+  },
+  "volumeSliderAria": {
+    "message": "Skaļuma līmenis"
+  },
+  "cmdVolUpDesc": {
+    "message": "Palielināt skaļumu par 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Samazināt skaļumu par 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Apklusināt citas skaļās cilnes"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Pārslēgt pastiprinājumu"
+  },
+  "resetVolumeTitle": {
+    "message": "Atiestatīt skaļumu"
+  },
+  "resetBassTitle": {
+    "message": "Atiestatīt basus"
+  },
+  "resetBalanceTitle": {
+    "message": "Atiestatīt balansu"
+  },
+  "resetPitchTitle": {
+    "message": "Atiestatīt toni"
+  },
+  "resetReverbTitle": {
+    "message": "Atiestatīt atbalsi"
+  },
+  "toggleBassTitle": {
+    "message": "Pārslēgt basus"
+  },
+  "toggleEqTitle": {
+    "message": "Pārslēgt ekvalaizeru"
+  },
+  "toggleBalanceTitle": {
+    "message": "Pārslēgt balansu"
+  },
+  "toggleSpeedTitle": {
+    "message": "Pārslēgt ātrumu"
+  },
+  "togglePitchTitle": {
+    "message": "Pārslēgt toni"
+  },
+  "toggleReverbTitle": {
+    "message": "Pārslēgt atbalsi"
+  },
+  "toggleMonoTitle": {
+    "message": "Pārslēgt Mono režīmu"
+  },
+  "toggleCompressorTitle": {
+    "message": "Pārslēgt pretkropļošanu"
+  },
+  "toggleShortcutTitle": {
+    "message": "Pārslēgt šo saīsni"
+  },
+  "shortcutNotSet": {
+    "message": "Nav iestatīts"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox atveriet about:addons, noklikšķiniet uz zobrata un izvēlieties Pārvaldīt saīsnes."
+  },
+  "chromeShortcutsNote": {
+    "message": "Atveriet chrome://extensions/shortcuts pārlūkā."
+  },
+  "speedMuteWarning": {
+    "message": "Pārlūki apklusina skaņu virs 4.0x ātruma."
+  },
+  "noNoisyTabs": {
+    "message": "Nav citu skaļu ciļņu"
+  },
+  "reverbMixLabel": {
+    "message": "Koncertzāles mikss"
+  },
+  "importEqPrompt": {
+    "message": "Ielīmējiet 10 joslu EQ JSON masīvu vai izvēlieties .json failu:"
+  },
+  "chooseFileBtn": {
+    "message": "Izvēlēties .json failu"
+  },
+  "errorPresetEmpty": {
+    "message": "Ievadiet derīgu nosaukumu (maks. 40 rakstzīmes)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Iestatījums ar šādu nosaukumu jau pastāv. Pārrakstīt?"
+  },
+  "eqBandAria": {
+    "message": "Ekvalaizera josla (dB)"
   }
 }

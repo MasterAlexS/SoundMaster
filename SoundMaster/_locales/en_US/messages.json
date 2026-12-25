@@ -117,7 +117,7 @@
     "message": "Sync All Tabs"
   },
   "syncTabsTitle": {
-    "message": "Apply current volume to all tabs on this domain"
+    "message": "Apply current settings to all tabs on this domain"
   },
   "syncSuccess": {
     "message": "✓ Synced!"
@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Error parsing file."
+  },
+  "autoApplyLabel": {
+    "message": "Auto-apply on this site"
+  },
+  "autoApplyTitle": {
+    "message": "Automatically apply saved settings when opening pages on this domain"
+  },
+  "clearSitesBtn": {
+    "message": "Clear saved sites"
+  },
+  "clearSitesDone": {
+    "message": "Cleared!"
+  },
+  "confirmClearSites": {
+    "message": "Clear all saved site settings?"
+  },
+  "bannerRestricted": {
+    "message": "Audio control is unavailable on browser system pages."
+  },
+  "bannerReload": {
+    "message": "Reload this tab to activate audio control."
+  },
+  "bannerReloadBtn": {
+    "message": "Reload"
+  },
+  "bannerCors": {
+    "message": "Audio on this page is blocked by cross-origin (CORS) restrictions."
+  },
+  "bannerConflict": {
+    "message": "Another audio extension is already controlling this media."
+  },
+  "quickPresetAria": {
+    "message": "Set volume to"
+  },
+  "volumeSliderAria": {
+    "message": "Volume level"
+  },
+  "cmdVolUpDesc": {
+    "message": "Increase volume by 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Decrease volume by 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Mute all other noisy tabs"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Toggle Boost"
+  },
+  "resetVolumeTitle": {
+    "message": "Reset Volume"
+  },
+  "resetBassTitle": {
+    "message": "Reset Bass"
+  },
+  "resetBalanceTitle": {
+    "message": "Reset Balance"
+  },
+  "resetPitchTitle": {
+    "message": "Reset Pitch"
+  },
+  "resetReverbTitle": {
+    "message": "Reset Reverb"
+  },
+  "toggleBassTitle": {
+    "message": "Toggle Bass Boost"
+  },
+  "toggleEqTitle": {
+    "message": "Toggle Equalizer"
+  },
+  "toggleBalanceTitle": {
+    "message": "Toggle Balance"
+  },
+  "toggleSpeedTitle": {
+    "message": "Toggle Playback Speed"
+  },
+  "togglePitchTitle": {
+    "message": "Toggle Pitch Shift"
+  },
+  "toggleReverbTitle": {
+    "message": "Toggle Concert Hall Reverb"
+  },
+  "toggleMonoTitle": {
+    "message": "Toggle Mono Mode"
+  },
+  "toggleCompressorTitle": {
+    "message": "Toggle Anti-Distortion"
+  },
+  "toggleShortcutTitle": {
+    "message": "Toggle this shortcut"
+  },
+  "shortcutNotSet": {
+    "message": "Not set"
+  },
+  "firefoxShortcutsNote": {
+    "message": "In Firefox, open about:addons, click the gear icon, and select Manage Extension Shortcuts."
+  },
+  "chromeShortcutsNote": {
+    "message": "Open chrome://extensions/shortcuts in your browser to manage shortcuts."
+  },
+  "speedMuteWarning": {
+    "message": "Browsers mute audio above 4.0x speed."
+  },
+  "noNoisyTabs": {
+    "message": "No other noisy tabs"
+  },
+  "reverbMixLabel": {
+    "message": "Concert Hall Mix"
+  },
+  "importEqPrompt": {
+    "message": "Paste 10-band EQ JSON array (e.g. [0,0,...]) or choose a .json file:"
+  },
+  "chooseFileBtn": {
+    "message": "Choose .json file"
+  },
+  "errorPresetEmpty": {
+    "message": "Please enter a valid preset name (max 40 characters)."
+  },
+  "confirmOverwritePreset": {
+    "message": "A preset with this name already exists. Overwrite?"
+  },
+  "eqBandAria": {
+    "message": "Equalizer band (dB)"
   }
 }

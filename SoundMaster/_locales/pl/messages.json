@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Błąd parsowania pliku."
+  },
+  "autoApplyLabel": {
+    "message": "Zastosuj auto na tej stronie"
+  },
+  "autoApplyTitle": {
+    "message": "Automatycznie stosuj zapisane ustawienia w tej domenie"
+  },
+  "clearSitesBtn": {
+    "message": "Wyczyść zapisane strony"
+  },
+  "clearSitesDone": {
+    "message": "Wyczyszczono!"
+  },
+  "confirmClearSites": {
+    "message": "Usunąć wszystkie zapisane ustawienia stron?"
+  },
+  "bannerRestricted": {
+    "message": "Kontrola dźwięku niedostępna na stronach systemowych."
+  },
+  "bannerReload": {
+    "message": "Odśwież kartę, aby włączyć kontrolę dźwięku."
+  },
+  "bannerReloadBtn": {
+    "message": "Odśwież"
+  },
+  "bannerCors": {
+    "message": "Dźwięk zablokowany przez ograniczenia CORS."
+  },
+  "bannerConflict": {
+    "message": "Inne rozszerzenie audio kontroluje już te multimedia."
+  },
+  "quickPresetAria": {
+    "message": "Ustaw głośność na"
+  },
+  "volumeSliderAria": {
+    "message": "Poziom głośności"
+  },
+  "cmdVolUpDesc": {
+    "message": "Zwiększ głośność o 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Zmniejsz głośność o 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Wycisz inne głośne karty"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Przełącz wzmocnienie"
+  },
+  "resetVolumeTitle": {
+    "message": "Resetuj głośność"
+  },
+  "resetBassTitle": {
+    "message": "Resetuj bas"
+  },
+  "resetBalanceTitle": {
+    "message": "Resetuj balans"
+  },
+  "resetPitchTitle": {
+    "message": "Resetuj wysokość"
+  },
+  "resetReverbTitle": {
+    "message": "Resetuj pogłos"
+  },
+  "toggleBassTitle": {
+    "message": "Przełącz bas"
+  },
+  "toggleEqTitle": {
+    "message": "Przełącz korektor"
+  },
+  "toggleBalanceTitle": {
+    "message": "Przełącz balans"
+  },
+  "toggleSpeedTitle": {
+    "message": "Przełącz prędkość"
+  },
+  "togglePitchTitle": {
+    "message": "Przełącz wysokość"
+  },
+  "toggleReverbTitle": {
+    "message": "Przełącz pogłos"
+  },
+  "toggleMonoTitle": {
+    "message": "Przełącz tryb Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Przełącz anty-zniekształcenia"
+  },
+  "toggleShortcutTitle": {
+    "message": "Przełącz skrót"
+  },
+  "shortcutNotSet": {
+    "message": "Nie ustawiono"
+  },
+  "firefoxShortcutsNote": {
+    "message": "W Firefox otwórz about:addons, kliknij ikonę koła zębatego i wybierz Zarządzaj skrótami."
+  },
+  "chromeShortcutsNote": {
+    "message": "Otwórz chrome://extensions/shortcuts w przeglądarce."
+  },
+  "speedMuteWarning": {
+    "message": "Przeglądarki wyciszają dźwięk powyżej 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Brak innych kart z dźwiękiem"
+  },
+  "reverbMixLabel": {
+    "message": "Miks Sali Koncertowej"
+  },
+  "importEqPrompt": {
+    "message": "Wklej tablicę JSON 10 pasm EQ lub wybierz plik .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Wybierz plik .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Wpisz poprawną nazwę (maks. 40 znaków)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Preset o tej nazwie już istnieje. Nadpisać?"
+  },
+  "eqBandAria": {
+    "message": "Pasmo korektora (dB)"
   }
 }

@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Error en analitzar el fitxer."
+  },
+  "autoApplyLabel": {
+    "message": "Aplica automàticament aquí"
+  },
+  "autoApplyTitle": {
+    "message": "Aplica automàticament la configuració desada en aquest domini"
+  },
+  "clearSitesBtn": {
+    "message": "Esborra llocs desats"
+  },
+  "clearSitesDone": {
+    "message": "Esborrat!"
+  },
+  "confirmClearSites": {
+    "message": "Vols esborrar tota la configuració desada?"
+  },
+  "bannerRestricted": {
+    "message": "El control d'àudio no està disponible en pàgines del sistema."
+  },
+  "bannerReload": {
+    "message": "Torna a carregar aquesta pestanya per activar l'àudio."
+  },
+  "bannerReloadBtn": {
+    "message": "Recarrega"
+  },
+  "bannerCors": {
+    "message": "L'àudio està bloquejat per restriccions CORS."
+  },
+  "bannerConflict": {
+    "message": "Una altra extensió d'àudio ja controla aquest contingut."
+  },
+  "quickPresetAria": {
+    "message": "Defineix el volum a"
+  },
+  "volumeSliderAria": {
+    "message": "Nivell de volum"
+  },
+  "cmdVolUpDesc": {
+    "message": "Puja el volum un 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Baixa el volum un 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Silencia les altres pestanyes"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Commuta l'amplificació"
+  },
+  "resetVolumeTitle": {
+    "message": "Reinicia el volum"
+  },
+  "resetBassTitle": {
+    "message": "Reinicia els greus"
+  },
+  "resetBalanceTitle": {
+    "message": "Reinicia el balanç"
+  },
+  "resetPitchTitle": {
+    "message": "Reinicia el to"
+  },
+  "resetReverbTitle": {
+    "message": "Reinicia la reverberació"
+  },
+  "toggleBassTitle": {
+    "message": "Commuta greus"
+  },
+  "toggleEqTitle": {
+    "message": "Commuta l'equalitzador"
+  },
+  "toggleBalanceTitle": {
+    "message": "Commuta el balanç"
+  },
+  "toggleSpeedTitle": {
+    "message": "Commuta la velocitat"
+  },
+  "togglePitchTitle": {
+    "message": "Commuta el to"
+  },
+  "toggleReverbTitle": {
+    "message": "Commuta la reverberació"
+  },
+  "toggleMonoTitle": {
+    "message": "Commuta el mode Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Commuta l'antidistorsió"
+  },
+  "toggleShortcutTitle": {
+    "message": "Commuta aquesta drecera"
+  },
+  "shortcutNotSet": {
+    "message": "Sense definir"
+  },
+  "firefoxShortcutsNote": {
+    "message": "A Firefox obre about:addons, fes clic a la roda dentada i tria Gestiona les dreceres."
+  },
+  "chromeShortcutsNote": {
+    "message": "Obre chrome://extensions/shortcuts al navegador."
+  },
+  "speedMuteWarning": {
+    "message": "Els navegadors silencien l'àudio per sobre de 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "No hi ha cap altra pestanya amb so"
+  },
+  "reverbMixLabel": {
+    "message": "Mescla Sala de Concerts"
+  },
+  "importEqPrompt": {
+    "message": "Enganxa la matriu JSON de 10 bandes o tria un fitxer .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Tria fitxer .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Introdueix un nom vàlid (màx. 40 caràcters)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Ja existeix un preajust amb aquest nom. Sobreescriure?"
+  },
+  "eqBandAria": {
+    "message": "Banda de l'equalitzador (dB)"
   }
 }

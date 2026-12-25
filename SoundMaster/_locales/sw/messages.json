@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Hitilafu katika kuchanganua faili."
+  },
+  "autoApplyLabel": {
+    "message": "Tumia kiotomatiki hapa"
+  },
+  "autoApplyTitle": {
+    "message": "Tumia mipangilio iliyohifadhiwa kiotomatiki kwenye kikoa hiki"
+  },
+  "clearSitesBtn": {
+    "message": "Futa tovuti zilizohifadhiwa"
+  },
+  "clearSitesDone": {
+    "message": "Imefutwa!"
+  },
+  "confirmClearSites": {
+    "message": "Futa mipangilio yote ya tovuti iliyohifadhiwa?"
+  },
+  "bannerRestricted": {
+    "message": "Udhibiti wa sauti haupatikani kwenye kurasa za mfumo."
+  },
+  "bannerReload": {
+    "message": "Pakia upya kichupo hiki ili kuwasha udhibiti wa sauti."
+  },
+  "bannerReloadBtn": {
+    "message": "Pakia upya"
+  },
+  "bannerCors": {
+    "message": "Sauti imezuiwa na vikwazo vya CORS."
+  },
+  "bannerConflict": {
+    "message": "Kiendelezi kingine tayari kinadhibiti sauti hii."
+  },
+  "quickPresetAria": {
+    "message": "Weka sauti kuwa"
+  },
+  "volumeSliderAria": {
+    "message": "Kiwango cha sauti"
+  },
+  "cmdVolUpDesc": {
+    "message": "Ongeza sauti kwa 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Punguza sauti kwa 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Nyamazisha vichupo vingine"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Washa/zima kuongeza sauti"
+  },
+  "resetVolumeTitle": {
+    "message": "Weka upya sauti"
+  },
+  "resetBassTitle": {
+    "message": "Weka upya besi"
+  },
+  "resetBalanceTitle": {
+    "message": "Weka upya usawa"
+  },
+  "resetPitchTitle": {
+    "message": "Weka upya sauti ya juu/chini"
+  },
+  "resetReverbTitle": {
+    "message": "Weka upya mwangwi"
+  },
+  "toggleBassTitle": {
+    "message": "Washa/zima besi"
+  },
+  "toggleEqTitle": {
+    "message": "Washa/zima kisawazishi"
+  },
+  "toggleBalanceTitle": {
+    "message": "Washa/zima usawa"
+  },
+  "toggleSpeedTitle": {
+    "message": "Washa/zima kasi"
+  },
+  "togglePitchTitle": {
+    "message": "Washa/zima sauti"
+  },
+  "toggleReverbTitle": {
+    "message": "Washa/zima mwangwi"
+  },
+  "toggleMonoTitle": {
+    "message": "Washa/zima hali ya Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Washa/zima kizuia upotoshaji"
+  },
+  "toggleShortcutTitle": {
+    "message": "Washa/zima njia mkato"
+  },
+  "shortcutNotSet": {
+    "message": "Haijawekwa"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Kwenye Firefox fungua about:addons, bofya aikoni ya gia na uchague Dhibiti Njia za Mkato."
+  },
+  "chromeShortcutsNote": {
+    "message": "Fungua chrome://extensions/shortcuts kwenye kivinjari chako."
+  },
+  "speedMuteWarning": {
+    "message": "Vivinjari hunyamazisha sauti zaidi ya kasi ya 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Hakuna vichupo vingine vyenye sauti"
+  },
+  "reverbMixLabel": {
+    "message": "Mchanganyiko wa Ukumbi"
+  },
+  "importEqPrompt": {
+    "message": "Bandika safu ya JSON ya EQ ya bendi 10 au chagua faili ya .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Chagua faili ya .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Ingiza jina halali (isizidi herufi 40)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Mpangilio wenye jina hili tayari upo. Ubadilishe?"
+  },
+  "eqBandAria": {
+    "message": "Bendi ya kisawazishi (dB)"
   }
 }

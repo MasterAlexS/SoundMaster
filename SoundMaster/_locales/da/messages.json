@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Fejl ved tolkning af fil."
+  },
+  "autoApplyLabel": {
+    "message": "Anvend automatisk her"
+  },
+  "autoApplyTitle": {
+    "message": "Anvend gemte indstillinger automatisk på dette domæne"
+  },
+  "clearSitesBtn": {
+    "message": "Ryd gemte sider"
+  },
+  "clearSitesDone": {
+    "message": "Ryddet!"
+  },
+  "confirmClearSites": {
+    "message": "Ryd alle gemte sideindstillinger?"
+  },
+  "bannerRestricted": {
+    "message": "Lydstyring er ikke tilgængelig på systemsider."
+  },
+  "bannerReload": {
+    "message": "Genindlæs denne fane for at aktivere lydstyring."
+  },
+  "bannerReloadBtn": {
+    "message": "Genindlæs"
+  },
+  "bannerCors": {
+    "message": "Lyd på denne side er blokeret af CORS-restriktioner."
+  },
+  "bannerConflict": {
+    "message": "En anden lydudvidelse styrer allerede dette medie."
+  },
+  "quickPresetAria": {
+    "message": "Indstil lydstyrke til"
+  },
+  "volumeSliderAria": {
+    "message": "Lydstyrkeniveau"
+  },
+  "cmdVolUpDesc": {
+    "message": "Forøg lydstyrke med 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Sænk lydstyrke med 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Dæmp alle andre faner med lyd"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Slå boost til/fra"
+  },
+  "resetVolumeTitle": {
+    "message": "Nulstil lydstyrke"
+  },
+  "resetBassTitle": {
+    "message": "Nulstil bas"
+  },
+  "resetBalanceTitle": {
+    "message": "Nulstil balance"
+  },
+  "resetPitchTitle": {
+    "message": "Nulstil tonehøjde"
+  },
+  "resetReverbTitle": {
+    "message": "Nulstil rumklang"
+  },
+  "toggleBassTitle": {
+    "message": "Slå bas til/fra"
+  },
+  "toggleEqTitle": {
+    "message": "Slå equalizer til/fra"
+  },
+  "toggleBalanceTitle": {
+    "message": "Slå balance til/fra"
+  },
+  "toggleSpeedTitle": {
+    "message": "Slå hastighed til/fra"
+  },
+  "togglePitchTitle": {
+    "message": "Slå tonehøjde til/fra"
+  },
+  "toggleReverbTitle": {
+    "message": "Slå rumklang til/fra"
+  },
+  "toggleMonoTitle": {
+    "message": "Slå Mono til/fra"
+  },
+  "toggleCompressorTitle": {
+    "message": "Slå anti-forvrængning til/fra"
+  },
+  "toggleShortcutTitle": {
+    "message": "Slå genvej til/fra"
+  },
+  "shortcutNotSet": {
+    "message": "Ikke angivet"
+  },
+  "firefoxShortcutsNote": {
+    "message": "I Firefox skal du åbne about:addons, klikke på tandhjulet og vælge Administrer genveje."
+  },
+  "chromeShortcutsNote": {
+    "message": "Åbn chrome://extensions/shortcuts for at administrere genveje."
+  },
+  "speedMuteWarning": {
+    "message": "Browsere dæmper lyd over 4.0x hastighed."
+  },
+  "noNoisyTabs": {
+    "message": "Ingen andre faner med lyd"
+  },
+  "reverbMixLabel": {
+    "message": "Koncertsal-mix"
+  },
+  "importEqPrompt": {
+    "message": "Indsæt 10-bånds EQ JSON-array eller vælg en .json-fil:"
+  },
+  "chooseFileBtn": {
+    "message": "Vælg .json-fil"
+  },
+  "errorPresetEmpty": {
+    "message": "Indtast et gyldigt navn (maks. 40 tegn)."
+  },
+  "confirmOverwritePreset": {
+    "message": "En forudindstilling med dette navn findes allerede. Overskriv?"
+  },
+  "eqBandAria": {
+    "message": "Equalizer-bånd (dB)"
   }
 }

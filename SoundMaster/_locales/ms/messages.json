@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Ralat menghuraikan fail."
+  },
+  "autoApplyLabel": {
+    "message": "Guna auto di laman ini"
+  },
+  "autoApplyTitle": {
+    "message": "Guna tetapan disimpan secara automatik pada domain ini"
+  },
+  "clearSitesBtn": {
+    "message": "Kosongkan laman disimpan"
+  },
+  "clearSitesDone": {
+    "message": "Dikosongkan!"
+  },
+  "confirmClearSites": {
+    "message": "Kosongkan semua tetapan laman disimpan?"
+  },
+  "bannerRestricted": {
+    "message": "Kawalan audio tidak tersedia pada halaman sistem."
+  },
+  "bannerReload": {
+    "message": "Muat semula tab ini untuk mengaktifkan kawalan audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Muat semula"
+  },
+  "bannerCors": {
+    "message": "Audio disekat oleh sekatan CORS."
+  },
+  "bannerConflict": {
+    "message": "Sambungan audio lain sudah mengawal media ini."
+  },
+  "quickPresetAria": {
+    "message": "Tetapkan kelantangan ke"
+  },
+  "volumeSliderAria": {
+    "message": "Tahap kelantangan"
+  },
+  "cmdVolUpDesc": {
+    "message": "Naikkan kelantangan 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Turunkan kelantangan 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Bisukan semua tab bising lain"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Togol Penggalak"
+  },
+  "resetVolumeTitle": {
+    "message": "Set semula Kelantangan"
+  },
+  "resetBassTitle": {
+    "message": "Set semula Bes"
+  },
+  "resetBalanceTitle": {
+    "message": "Set semula Imbangan"
+  },
+  "resetPitchTitle": {
+    "message": "Set semula Pic"
+  },
+  "resetReverbTitle": {
+    "message": "Set semula Gema"
+  },
+  "toggleBassTitle": {
+    "message": "Togol Penggalak Bes"
+  },
+  "toggleEqTitle": {
+    "message": "Togol Penyama"
+  },
+  "toggleBalanceTitle": {
+    "message": "Togol Imbangan"
+  },
+  "toggleSpeedTitle": {
+    "message": "Togol Kelajuan"
+  },
+  "togglePitchTitle": {
+    "message": "Togol Pic"
+  },
+  "toggleReverbTitle": {
+    "message": "Togol Gema"
+  },
+  "toggleMonoTitle": {
+    "message": "Togol Mod Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Togol Anti-Herotan"
+  },
+  "toggleShortcutTitle": {
+    "message": "Togol pintasan ini"
+  },
+  "shortcutNotSet": {
+    "message": "Tidak ditetapkan"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Dalam Firefox, buka about:addons, klik ikon gear dan pilih Urus Pintasan."
+  },
+  "chromeShortcutsNote": {
+    "message": "Buka chrome://extensions/shortcuts dalam pelayar anda."
+  },
+  "speedMuteWarning": {
+    "message": "Pelayar membisukan audio melebihi kelajuan 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Tiada tab lain yang berbunyi"
+  },
+  "reverbMixLabel": {
+    "message": "Adunan Dewan Konsert"
+  },
+  "importEqPrompt": {
+    "message": "Tampal tatasusunan JSON EQ 10-jalur atau pilih fail .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Pilih fail .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Masukkan nama yang sah (maks 40 aksara)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Pratetap dengan nama ini sudah wujud. Tulis ganti?"
+  },
+  "eqBandAria": {
+    "message": "Jalur Penyama (dB)"
   }
 }

@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "फाईल पार्स करताना त्रुटी."
+  },
+  "autoApplyLabel": {
+    "message": "या साइटवर स्वयंचलित लागू करा"
+  },
+  "autoApplyTitle": {
+    "message": "या डोमेनवर जतन केलेल्या सेटिंग्ज स्वयंचलित लागू करा"
+  },
+  "clearSitesBtn": {
+    "message": "जतन केलेल्या साइट्स साफ करा"
+  },
+  "clearSitesDone": {
+    "message": "साफ केले!"
+  },
+  "confirmClearSites": {
+    "message": "सर्व जतन केलेल्या साइट सेटिंग्ज साफ करायच्या का?"
+  },
+  "bannerRestricted": {
+    "message": "सिस्टम पृष्ठांवर ऑडिओ नियंत्रण उपलब्ध नाही."
+  },
+  "bannerReload": {
+    "message": "ऑडिओ नियंत्रण सक्रिय करण्यासाठी हा टॅब रीलोड करा."
+  },
+  "bannerReloadBtn": {
+    "message": "रीलोड करा"
+  },
+  "bannerCors": {
+    "message": "CORS निर्बंधांमुळे या पृष्ठावरील ऑडिओ ब्लॉक केला आहे."
+  },
+  "bannerConflict": {
+    "message": "दुसरे ऑडिओ एक्स्टेंशन आधीच हा मीडिया नियंत्रित करत आहे."
+  },
+  "quickPresetAria": {
+    "message": "व्हॉल्यूम सेट करा"
+  },
+  "volumeSliderAria": {
+    "message": "व्हॉल्यूम पातळी"
+  },
+  "cmdVolUpDesc": {
+    "message": "व्हॉल्यूम 10% वाढवा"
+  },
+  "cmdVolDownDesc": {
+    "message": "व्हॉल्यूम 10% कमी करा"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "इतर आवाज असलेले टॅब म्यूट करा"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "बूस्ट टॉगल करा"
+  },
+  "resetVolumeTitle": {
+    "message": "व्हॉल्यूम रीसेट करा"
+  },
+  "resetBassTitle": {
+    "message": "बास रीसेट करा"
+  },
+  "resetBalanceTitle": {
+    "message": "समतोल रीसेट करा"
+  },
+  "resetPitchTitle": {
+    "message": "पिच रीसेट करा"
+  },
+  "resetReverbTitle": {
+    "message": "रीव्हर्ब रीसेट करा"
+  },
+  "toggleBassTitle": {
+    "message": "बास बूस्ट टॉगल करा"
+  },
+  "toggleEqTitle": {
+    "message": "इक्वलायझर टॉगल करा"
+  },
+  "toggleBalanceTitle": {
+    "message": "समतोल टॉगल करा"
+  },
+  "toggleSpeedTitle": {
+    "message": "प्लेबॅक वेग टॉगल करा"
+  },
+  "togglePitchTitle": {
+    "message": "पिच शिफ्ट टॉगल करा"
+  },
+  "toggleReverbTitle": {
+    "message": "रीव्हर्ब टॉगल करा"
+  },
+  "toggleMonoTitle": {
+    "message": "मोनो मोड टॉगल करा"
+  },
+  "toggleCompressorTitle": {
+    "message": "अँटी-डिस्टॉर्शन टॉगल करा"
+  },
+  "toggleShortcutTitle": {
+    "message": "हा शॉर्टकट टॉगल करा"
+  },
+  "shortcutNotSet": {
+    "message": "सेट नाही"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox मध्ये about:addons उघडा, गीअर चिन्हावर क्लिक करा आणि शॉर्टकट व्यवस्थापित करा निवडा."
+  },
+  "chromeShortcutsNote": {
+    "message": "ब्राउझरमध्ये chrome://extensions/shortcuts उघडा."
+  },
+  "speedMuteWarning": {
+    "message": "4.0x वेगापेक्षा जास्त वेग असल्यास ब्राउझर ऑडिओ म्यूट करतात."
+  },
+  "noNoisyTabs": {
+    "message": "इतर कोणताही आवाज असलेला टॅब नाही"
+  },
+  "reverbMixLabel": {
+    "message": "कॉन्सर्ट हॉल मिक्स"
+  },
+  "importEqPrompt": {
+    "message": "10-बँड EQ JSON अ‍ॅरे पेस्ट करा किंवा .json फाइल निवडा:"
+  },
+  "chooseFileBtn": {
+    "message": ".json फाइल निवडा"
+  },
+  "errorPresetEmpty": {
+    "message": "वैध नाव प्रविष्ट करा (कमाल 40 अक्षरे)."
+  },
+  "confirmOverwritePreset": {
+    "message": "या नावाचे प्रीसेट आधीच आहे. बदलायचे का?"
+  },
+  "eqBandAria": {
+    "message": "इक्वलायझर बँड (dB)"
   }
 }

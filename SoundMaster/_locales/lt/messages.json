@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Failo nagrinėjimo klaida."
+  },
+  "autoApplyLabel": {
+    "message": "Taikyti automatiškai čia"
+  },
+  "autoApplyTitle": {
+    "message": "Automatiškai taikyti išsaugotus nustatymus šiame domene"
+  },
+  "clearSitesBtn": {
+    "message": "Išvalyti išsaugotas svetaines"
+  },
+  "clearSitesDone": {
+    "message": "Išvalyta!"
+  },
+  "confirmClearSites": {
+    "message": "Išvalyti visus išsaugotus svetainių nustatymus?"
+  },
+  "bannerRestricted": {
+    "message": "Garso valdymas negalimas sistemos puslapiuose."
+  },
+  "bannerReload": {
+    "message": "Įkelkite šį skirtuką iš naujo garso valdymui."
+  },
+  "bannerReloadBtn": {
+    "message": "Įkelti iš naujo"
+  },
+  "bannerCors": {
+    "message": "Šio puslapio garsas užblokuotas dėl CORS apribojimų."
+  },
+  "bannerConflict": {
+    "message": "Kitas garso plėtinys jau valdo šią mediją."
+  },
+  "quickPresetAria": {
+    "message": "Nustatyti garsumą į"
+  },
+  "volumeSliderAria": {
+    "message": "Garsumo lygis"
+  },
+  "cmdVolUpDesc": {
+    "message": "Padidinti garsumą 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Sumažinti garsumą 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Nutildyti kitus garsius skirtukus"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Perjungti stiprinimą"
+  },
+  "resetVolumeTitle": {
+    "message": "Atstatyti garsumą"
+  },
+  "resetBassTitle": {
+    "message": "Atstatyti žemus dažnius"
+  },
+  "resetBalanceTitle": {
+    "message": "Atstatyti balansą"
+  },
+  "resetPitchTitle": {
+    "message": "Atstatyti toną"
+  },
+  "resetReverbTitle": {
+    "message": "Atstatyti aidą"
+  },
+  "toggleBassTitle": {
+    "message": "Perjungti žemus dažnius"
+  },
+  "toggleEqTitle": {
+    "message": "Perjungti ekvalaizerį"
+  },
+  "toggleBalanceTitle": {
+    "message": "Perjungti balansą"
+  },
+  "toggleSpeedTitle": {
+    "message": "Perjungti greitį"
+  },
+  "togglePitchTitle": {
+    "message": "Perjungti toną"
+  },
+  "toggleReverbTitle": {
+    "message": "Perjungti aidą"
+  },
+  "toggleMonoTitle": {
+    "message": "Perjungti Mono režimą"
+  },
+  "toggleCompressorTitle": {
+    "message": "Perjungti apsaugą nuo iškraipymų"
+  },
+  "toggleShortcutTitle": {
+    "message": "Perjungti šį spartųjį klavišą"
+  },
+  "shortcutNotSet": {
+    "message": "Nenustatyta"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox atidarykite about:addons, spustelėkite krumpliaratį ir pasirinkite Tvarkyti sparčiuosius klavišus."
+  },
+  "chromeShortcutsNote": {
+    "message": "Atidarykite chrome://extensions/shortcuts naršyklėje."
+  },
+  "speedMuteWarning": {
+    "message": "Naršyklės nutildo garsą virš 4.0x greičio."
+  },
+  "noNoisyTabs": {
+    "message": "Nėra kitų garsą grojančių skirtukų"
+  },
+  "reverbMixLabel": {
+    "message": "Koncertų salės miksas"
+  },
+  "importEqPrompt": {
+    "message": "Įklijuokite 10 juostų EQ JSON masyvą arba pasirinkite .json failą:"
+  },
+  "chooseFileBtn": {
+    "message": "Pasirinkti .json failą"
+  },
+  "errorPresetEmpty": {
+    "message": "Įveskite tinkamą pavadinimą (maks. 40 simbolių)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Toks profilis jau yra. Perrašyti?"
+  },
+  "eqBandAria": {
+    "message": "Ekvalaizerio juosta (dB)"
   }
 }

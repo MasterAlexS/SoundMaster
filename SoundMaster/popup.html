@@ -12,51 +12,71 @@
         <div id="activeTabInfo" class="tab-info" data-i18n="loading">Loading...</div>
       </div>
       <div class="header-controls">
-        <button id="compareBtn" class="icon-btn" data-i18n-title="compareBtnTitle" title="Hold to Compare (Bypass)">🔄</button>
-        <button id="themeToggle" class="icon-btn" data-i18n-title="themeToggleTitle" title="Toggle Light/Dark Mode">🌓</button>
+        <button id="compareBtn" class="icon-btn" data-i18n-title="compareBtnTitle" data-i18n-aria="compareBtnTitle" title="Hold to Compare (Bypass)" aria-label="Hold to Compare (Bypass)">🔄</button>
+        <button id="themeToggle" class="icon-btn" data-i18n-title="themeToggleTitle" data-i18n-aria="themeToggleTitle" title="Toggle Light/Dark Mode" aria-label="Toggle Light/Dark Mode">🌓</button>
         <label class="switch" data-i18n-title="boostToggleTitle" title="Toggle Boost ON/OFF">
-          <input type="checkbox" id="masterToggle">
+          <input type="checkbox" id="masterToggle" data-i18n-aria="boostToggleTitle" aria-label="Toggle Boost ON/OFF">
           <span class="slider round"></span>
         </label>
       </div>
     </div>
 
-    <div class="tabs-nav">
-      <button class="tab-btn active" data-target="tab-volume" data-i18n="tabVolume">Volume</button>
-      <button class="tab-btn" data-target="tab-eq" data-i18n="tabEQ">Equalizer</button>
-      <button class="tab-btn" data-target="tab-utils" data-i18n="tabUtils">Utils</button>
+    <div id="statusBanner" class="status-banner" style="display: none;">
+      <span id="statusBannerText" class="status-banner-text"></span>
+      <button id="statusBannerBtn" class="small-btn" style="display: none;"></button>
+    </div>
+
+    <div class="tabs-nav" role="tablist">
+      <button class="tab-btn active" data-target="tab-volume" data-i18n="tabVolume" role="tab">Volume</button>
+      <button class="tab-btn" data-target="tab-eq" data-i18n="tabEQ" role="tab">Equalizer</button>
+      <button class="tab-btn" data-target="tab-utils" data-i18n="tabUtils" role="tab">Utils</button>
     </div>
 
     <div class="tab-content active" id="tab-volume">
       <div class="limit-toggle-group">
-        <span class="label"><span data-i18n="standardMode">Standard</span> (600%)</span>
+        <span><span data-i18n="standardMode">Standard</span> (600%)</span>
         <label class="switch small" data-i18n-title="extremeToggleTitle" title="Toggle 1000% Extreme Mode">
-          <input type="checkbox" id="limitToggle">
+          <input type="checkbox" id="limitToggle" data-i18n-aria="extremeToggleTitle" aria-label="Toggle 1000% Extreme Mode">
           <span class="slider round"></span>
         </label>
-        <span class="label extreme"><span data-i18n="extremeMode">Extreme</span> (1000%)</span>
+        <span><span data-i18n="extremeMode">Extreme</span> (1000%)</span>
       </div>
 
-      <div class="slider-wrapper">
-        <div id="volumeValue" class="glow-green">100%</div>
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <input type="range" id="volumeSlider" min="0" max="600" step="10" value="100" style="flex: 1;">
-          <button id="resetVolumeBtn" class="small-btn" title="Reset Volume">↺</button>
+      <div class="slider-wrapper" dir="ltr">
+        <div id="volumeValue">100%</div>
+        <div class="slider-row">
+          <input type="range" id="volumeSlider" min="0" max="600" step="10" value="100" data-i18n-aria="volumeSliderAria" aria-label="Volume level">
+          <button id="resetVolumeBtn" class="small-btn" data-i18n-title="resetVolumeTitle" data-i18n-aria="resetVolumeTitle" title="Reset Volume" aria-label="Reset Volume">↺</button>
         </div>
       </div>
 
-      <div class="button-group" style="margin-top: 5px;">
+      <div class="quick-presets" dir="ltr">
+        <button class="preset-chip" data-vol="0">0%</button>
+        <button class="preset-chip" data-vol="100">100%</button>
+        <button class="preset-chip" data-vol="200">200%</button>
+        <button class="preset-chip" data-vol="400">400%</button>
+      </div>
+
+      <div class="button-group">
         <button id="resetBtn" data-i18n-title="resetBtnTitle" data-i18n="resetBtn" title="Set to Default">Reset</button>
         <button id="applyLastBtn"><span data-i18n="applyLastBtn">Apply Last</span>: <span id="lastVolText">100%</span></button>
       </div>
-      <div class="button-group" style="margin-top: 5px;">
-        <button id="syncTabsBtn" style="flex: 1;" data-i18n-title="syncTabsTitle" title="Apply current volume to all tabs on this domain"><span data-i18n="syncTabsText">Sync All Tabs</span></button>
+      <div class="button-group" id="syncTabsRow">
+        <button id="syncTabsBtn" style="flex: 1;" data-i18n-title="syncTabsTitle" title="Apply current settings to all tabs on this domain"><span data-i18n="syncTabsText">Sync All Tabs</span></button>
       </div>
 
-      <div class="toggle-group-row" style="margin-top: 5px;">
+      <div class="toggle-group-row" id="autoApplyRow">
+        <span class="label" data-i18n="autoApplyLabel" data-i18n-title="autoApplyTitle" title="Automatically apply saved settings on this domain">Auto-apply on this site</span>
+        <label class="switch small" data-i18n-title="autoApplyTitle" title="Automatically apply saved settings on this domain">
+          <input type="checkbox" id="autoApplyToggle" data-i18n-aria="autoApplyLabel" aria-label="Auto-apply on this site">
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="toggle-group-row">
         <span class="label"><strong data-i18n="compressorMode">Anti-Distortion</strong></span>
-        <label class="switch small">
-          <input type="checkbox" id="compressorToggle">
+        <label class="switch small" data-i18n-title="toggleCompressorTitle" title="Toggle Anti-Distortion">
+          <input type="checkbox" id="compressorToggle" data-i18n-aria="toggleCompressorTitle" aria-label="Toggle Anti-Distortion">
           <span class="slider round"></span>
         </label>
       </div>
@@ -65,35 +85,37 @@
     <div class="tab-content" id="tab-eq">
       <div class="slider-group">
         <div class="slider-header">
-          <span style="display: flex; align-items: center; gap: 8px;">
+          <span class="header-inline">
             <strong data-i18n="bassBoost">Bass Boost</strong>
-            <label class="switch small" title="Toggle Bass Boost">
-              <input type="checkbox" id="bassToggle" checked>
+            <label class="switch small" data-i18n-title="toggleBassTitle" title="Toggle Bass Boost">
+              <input type="checkbox" id="bassToggle" data-i18n-aria="toggleBassTitle" aria-label="Toggle Bass Boost">
               <span class="slider round"></span>
             </label>
           </span>
           <span id="bassValue">0dB</span>
         </div>
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <input type="range" id="bassSlider" min="0" max="15" step="1" value="0" style="flex: 1;">
-          <button id="resetBassBtn" class="small-btn" title="Reset Bass">↺</button>
+        <div class="slider-row" dir="ltr">
+          <input type="range" id="bassSlider" min="0" max="15" step="1" value="0" data-i18n-aria="bassBoost" aria-label="Bass Boost">
+          <button id="resetBassBtn" class="small-btn" data-i18n-title="resetBassTitle" data-i18n-aria="resetBassTitle" title="Reset Bass" aria-label="Reset Bass">↺</button>
         </div>
       </div>
 
       <div class="eq-section">
         <div class="eq-header">
           <div class="eq-title-row">
-            <strong data-i18n="eqTitle">10-Band Equalizer</strong>
-            <label class="switch small" title="Toggle EQ">
-              <input type="checkbox" id="eqToggle" checked>
-              <span class="slider round"></span>
-            </label>
+            <span class="header-inline">
+              <strong data-i18n="eqTitle">10-Band Equalizer</strong>
+              <label class="switch small" data-i18n-title="toggleEqTitle" title="Toggle Equalizer">
+                <input type="checkbox" id="eqToggle" data-i18n-aria="toggleEqTitle" aria-label="Toggle Equalizer">
+                <span class="slider round"></span>
+              </label>
+            </span>
           </div>
-          <div class="eq-actions" style="margin-top: 8px; display: flex; align-items: center; justify-content: space-between;">
-            <select id="eqPresetSelect" style="flex: 1; min-width: 0; width: 0; margin-right: 5px; background: var(--bg-color); color: var(--text-color); border: 1px solid var(--border-color); border-radius: 4px; padding: 2px; text-overflow: ellipsis; overflow: hidden; white-space: nowrap;">
+          <div class="eq-actions">
+            <select id="eqPresetSelect" data-i18n-aria="eqTitle" aria-label="EQ Presets">
               <option value="custom" data-i18n="presetCustom">Custom</option>
               <optgroup label="Custom Presets" id="customPresetsGroup" data-i18n="customPresetsGroup"></optgroup>
-              <optgroup label="Predefined Presets" id="defaultPresetsGroup" data-i18n="defaultPresetsGroup">
+              <optgroup label="Predefined Presets" data-i18n="defaultPresetsGroup">
                 <option value="acoustic" data-i18n="presetAcoustic">Acoustic</option>
                 <option value="electronic" data-i18n="presetElectronic">Electronic</option>
                 <option value="pop" data-i18n="presetPop">Pop</option>
@@ -107,54 +129,57 @@
                 <option value="laptop" data-i18n="presetLaptop">Laptop Speakers</option>
               </optgroup>
             </select>
-            <div style="display: flex; gap: 4px; margin-right: 10px;">
-              <button id="savePresetBtn" class="small-btn" data-i18n-title="savePresetTitle" title="Save Preset">➕</button>
-              <button id="deletePresetBtn" class="small-btn" data-i18n-title="deletePresetTitle" title="Delete Preset" style="display: none; color: #d32f2f;">🗑️</button>
-            </div>
-            <div style="display: flex; gap: 4px;">
-              <button id="exportEqBtn" class="small-btn" data-i18n-title="exportEqTitle" title="Export EQ">📤</button>
-              <button id="importEqBtn" class="small-btn" data-i18n-title="importEqTitle" title="Import EQ">📥</button>
+            <div class="eq-btn-group">
+              <button id="savePresetBtn" class="small-btn" data-i18n-title="savePresetTitle" data-i18n-aria="savePresetTitle" title="Save Preset" aria-label="Save Preset">➕</button>
+              <button id="deletePresetBtn" class="small-btn delete-preset-btn" data-i18n-title="deletePresetTitle" data-i18n-aria="deletePresetTitle" title="Delete Preset" aria-label="Delete Preset" style="display: none;">🗑️</button>
+              <button id="exportEqBtn" class="small-btn" data-i18n-title="exportEqTitle" data-i18n-aria="exportEqTitle" title="Export EQ" aria-label="Export EQ">📤</button>
+              <button id="importEqBtn" class="small-btn" data-i18n-title="importEqTitle" data-i18n-aria="importEqTitle" title="Import EQ" aria-label="Import EQ">📥</button>
               <button id="resetEqBtn" class="small-btn" data-i18n="eqReset">Reset EQ</button>
               <input type="file" id="importEqFile" accept=".json" style="display: none;">
             </div>
           </div>
         </div>
-        <div class="eq-sliders">
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="0" min="-12" max="12" step="1" value="0"><span class="eq-label">32</span><input type="number" class="eq-num" data-band="0" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="1" min="-12" max="12" step="1" value="0"><span class="eq-label">64</span><input type="number" class="eq-num" data-band="1" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="2" min="-12" max="12" step="1" value="0"><span class="eq-label">125</span><input type="number" class="eq-num" data-band="2" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="3" min="-12" max="12" step="1" value="0"><span class="eq-label">250</span><input type="number" class="eq-num" data-band="3" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="4" min="-12" max="12" step="1" value="0"><span class="eq-label">500</span><input type="number" class="eq-num" data-band="4" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="5" min="-12" max="12" step="1" value="0"><span class="eq-label">1k</span><input type="number" class="eq-num" data-band="5" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="6" min="-12" max="12" step="1" value="0"><span class="eq-label">2k</span><input type="number" class="eq-num" data-band="6" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="7" min="-12" max="12" step="1" value="0"><span class="eq-label">4k</span><input type="number" class="eq-num" data-band="7" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="8" min="-12" max="12" step="1" value="0"><span class="eq-label">8k</span><input type="number" class="eq-num" data-band="8" min="-12" max="12" value="0"></div>
-          <div class="eq-band"><input type="range" orient="vertical" class="eq-slider" data-band="9" min="-12" max="12" step="1" value="0"><span class="eq-label">16k</span><input type="number" class="eq-num" data-band="9" min="-12" max="12" value="0"></div>
+        <div class="eq-sliders" dir="ltr">
+          <svg class="eq-curve-svg" viewBox="0 0 300 62" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="0" y1="31" x2="300" y2="31" class="eq-curve-zero"></line>
+            <path id="eqCurveFill" class="eq-curve-fill" d=""></path>
+            <path id="eqCurveLine" class="eq-curve-line" d=""></path>
+          </svg>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="32 Hz"><span class="eq-label">32</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="32 Hz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="64 Hz"><span class="eq-label">64</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="64 Hz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="125 Hz"><span class="eq-label">125</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="125 Hz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="250 Hz"><span class="eq-label">250</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="250 Hz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="500 Hz"><span class="eq-label">500</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="500 Hz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="1 kHz"><span class="eq-label">1k</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="1 kHz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="2 kHz"><span class="eq-label">2k</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="2 kHz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="4 kHz"><span class="eq-label">4k</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="4 kHz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="8 kHz"><span class="eq-label">8k</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="8 kHz dB"></div>
+          <div class="eq-band"><input type="range" class="eq-slider" min="-12" max="12" step="1" value="0" aria-label="16 kHz"><span class="eq-label">16k</span><input type="number" class="eq-num" min="-12" max="12" value="0" aria-label="16 kHz dB"></div>
         </div>
       </div>
+
       <div class="slider-group">
         <div class="slider-header">
-          <span style="display: flex; align-items: center; gap: 8px;">
+          <span class="header-inline">
             <strong data-i18n="balanceLR">Balance (L/R)</strong>
-            <label class="switch small" title="Toggle Balance">
-              <input type="checkbox" id="balanceToggle" checked>
+            <label class="switch small" data-i18n-title="toggleBalanceTitle" title="Toggle Balance">
+              <input type="checkbox" id="balanceToggle" data-i18n-aria="toggleBalanceTitle" aria-label="Toggle Balance">
               <span class="slider round"></span>
             </label>
           </span>
           <span id="balanceValue">C</span>
         </div>
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <input type="range" id="balanceSlider" min="-1" max="1" step="0.1" value="0" style="flex: 1;">
-          <button id="resetBalanceBtn" class="small-btn" title="Reset Balance">↺</button>
+        <div class="slider-row" dir="ltr">
+          <input type="range" id="balanceSlider" min="-1" max="1" step="0.1" value="0" data-i18n-aria="balanceLR" aria-label="Balance L/R">
+          <button id="resetBalanceBtn" class="small-btn" data-i18n-title="resetBalanceTitle" data-i18n-aria="resetBalanceTitle" title="Reset Balance" aria-label="Reset Balance">↺</button>
         </div>
-      </div>
-
-      <div class="toggle-group-row" style="margin-top: 8px;">
-        <span class="label"><strong data-i18n="monoMode">Mono Mode</strong></span>
-        <label class="switch small">
-          <input type="checkbox" id="monoToggle">
-          <span class="slider round"></span>
-        </label>
+        <div class="mono-inline-row">
+          <span data-i18n="monoMode">Mono Mode</span>
+          <label class="switch small" data-i18n-title="toggleMonoTitle" title="Toggle Mono Mode">
+            <input type="checkbox" id="monoToggle" data-i18n-aria="toggleMonoTitle" aria-label="Toggle Mono Mode">
+            <span class="slider round"></span>
+          </label>
+        </div>
       </div>
     </div>
 
@@ -162,82 +187,97 @@
       <!-- Speed Section -->
       <div class="slider-group">
         <div class="slider-header">
-          <span style="display: flex; align-items: center; gap: 8px;">
+          <span class="header-inline">
             <strong data-i18n="speedTitle">Playback Speed</strong>
-            <label class="switch small" title="Toggle Speed">
-              <input type="checkbox" id="speedToggle">
+            <label class="switch small" data-i18n-title="toggleSpeedTitle" title="Toggle Playback Speed">
+              <input type="checkbox" id="speedToggle" data-i18n-aria="toggleSpeedTitle" aria-label="Toggle Playback Speed">
               <span class="slider round"></span>
             </label>
           </span>
           <span id="speedValue">1.0x</span>
         </div>
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <input type="range" id="speedSlider" min="0.1" max="8.0" step="0.1" value="1.0" style="flex: 1;">
-          <button id="resetSpeedBtn" class="small-btn" data-i18n-title="resetSpeedBtnTitle" title="Reset Speed">↺</button>
+        <div class="slider-row" dir="ltr">
+          <input type="range" id="speedSlider" min="0.1" max="8.0" step="0.1" value="1.0" data-i18n-aria="speedTitle" aria-label="Playback Speed">
+          <button id="resetSpeedBtn" class="small-btn" data-i18n-title="resetSpeedBtnTitle" data-i18n-aria="resetSpeedBtnTitle" title="Reset Speed" aria-label="Reset Speed">↺</button>
         </div>
+        <div id="speedMuteWarning" class="warn-hint" data-i18n="speedMuteWarning" style="display: none;">Browsers mute audio above 4.0x speed.</div>
       </div>
-      
+
       <!-- Pitch Section -->
       <div class="slider-group">
         <div class="slider-header">
-          <span style="display: flex; align-items: center; gap: 8px;">
+          <span class="header-inline">
             <strong data-i18n="pitchShiftTitle">Pitch Shift</strong>
-            <label class="switch small" title="Toggle Pitch Shift">
-              <input type="checkbox" id="pitchToggle">
+            <label class="switch small" data-i18n-title="togglePitchTitle" title="Toggle Pitch Shift">
+              <input type="checkbox" id="pitchToggle" data-i18n-aria="togglePitchTitle" aria-label="Toggle Pitch Shift">
               <span class="slider round"></span>
             </label>
           </span>
           <span id="pitchValue">0st</span>
         </div>
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <input type="range" id="pitchSlider" min="-12" max="12" step="1" value="0" style="flex: 1;">
-          <button id="resetPitchBtn" class="small-btn" title="Reset Pitch">↺</button>
+        <div class="slider-row" dir="ltr">
+          <input type="range" id="pitchSlider" min="-12" max="12" step="1" value="0" data-i18n-aria="pitchShiftTitle" aria-label="Pitch Shift">
+          <button id="resetPitchBtn" class="small-btn" data-i18n-title="resetPitchTitle" data-i18n-aria="resetPitchTitle" title="Reset Pitch" aria-label="Reset Pitch">↺</button>
         </div>
       </div>
 
-      <!-- Reverb Section -->
-      <div class="toggle-group-row">
-        <span class="label"><strong data-i18n="reverbTitle">Concert Hall (3D Reverb)</strong></span>
-        <label class="switch small">
-          <input type="checkbox" id="reverbToggle">
-          <span class="slider round"></span>
-        </label>
+      <!-- Reverb Section (with Mix % slider) -->
+      <div class="slider-group">
+        <div class="slider-header">
+          <span class="header-inline">
+            <strong data-i18n="reverbTitle">Concert Hall (3D Reverb)</strong>
+            <label class="switch small" data-i18n-title="toggleReverbTitle" title="Toggle Concert Hall Reverb">
+              <input type="checkbox" id="reverbToggle" data-i18n-aria="toggleReverbTitle" aria-label="Toggle Concert Hall Reverb">
+              <span class="slider round"></span>
+            </label>
+          </span>
+          <span id="reverbValue">40%</span>
+        </div>
+        <div class="slider-row" dir="ltr">
+          <input type="range" id="reverbSlider" min="0" max="100" step="5" value="40" data-i18n-aria="reverbMixLabel" aria-label="Concert Hall Mix">
+          <button id="resetReverbBtn" class="small-btn" data-i18n-title="resetReverbTitle" data-i18n-aria="resetReverbTitle" title="Reset Reverb" aria-label="Reset Reverb">↺</button>
+        </div>
       </div>
 
       <div class="utils-section">
         <button id="panicMuteBtn" class="danger-btn">Panic Mute (Others)</button>
         <p class="help-text" data-i18n="panicMuteDesc">Mutes all other tabs playing audio.</p>
       </div>
+
       <div class="utils-section">
-        <label data-i18n="language">Language</label>
-        <select id="langSelect" class="lang-select" data-i18n-title="langSelectTitle" title="Change Language"></select>
+        <label for="langSelect" data-i18n="language">Language</label>
+        <select id="langSelect" class="lang-select" data-i18n-title="langSelectTitle" data-i18n-aria="langSelectTitle" title="Change Language" aria-label="Change Language"></select>
+        <button id="clearSitesBtn" class="secondary-btn" data-i18n="clearSitesBtn">Clear saved sites</button>
       </div>
-      <div class="utils-section commands-info">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+
+      <div class="utils-section">
+        <div class="shortcuts-header">
           <strong data-i18n="shortcuts">Shortcuts:</strong>
-          <span id="manageShortcutsLink" style="color: var(--accent-color); font-size: 11px; cursor: pointer;" data-i18n="manageShortcuts">Manage</span>
+          <button id="manageShortcutsLink" class="link-btn" data-i18n="manageShortcuts">Manage</button>
         </div>
-        <div id="firefoxShortcutsMsg" style="display: none; background: rgba(255,165,0,0.2); padding: 8px; border-radius: 6px; font-size: 11px; margin-bottom: 8px;">
-          ℹ️ In Firefox, open <b>about:addons</b> in a new tab, click the ⚙️ icon, and select <i>Manage Extension Shortcuts</i>.
-        </div>
-        <ul id="shortcutsList" class="shortcuts-list">
-        </ul>
+        <div id="shortcutsNote" class="shortcuts-note" style="display: none;"></div>
+        <ul id="shortcutsList" class="shortcuts-list"></ul>
       </div>
     </div>
   </div>
+
   <!-- Custom Modal Overlay -->
   <div id="customModalOverlay" class="modal-overlay" style="display: none;">
-    <div class="modal-content">
-      <h3 id="modalTitle" style="margin-top: 0;" data-i18n="extName">Sound Master</h3>
-      <p id="modalMessage" style="margin-bottom: 10px;"></p>
-      <input type="text" id="modalInput" class="slider-val" style="display: none; width: 100%; margin-bottom: 10px; padding: 5px; box-sizing: border-box;" />
-      <div style="display: flex; justify-content: flex-end; gap: 10px;">
-        <button id="modalCancel" class="danger-btn" style="background-color: var(--panel-bg); border: 1px solid var(--border-color); color: var(--text-color);" data-i18n="modalCancel">Cancel</button>
-        <button id="modalConfirm" class="danger-btn" style="background-color: var(--accent-color); color: var(--bg-color);" data-i18n="modalConfirm">OK</button>
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <h3 id="modalTitle" class="modal-title" data-i18n="extName">Sound Master</h3>
+      <p id="modalMessage" class="modal-message"></p>
+      <input type="text" id="modalInput" class="modal-input" style="display: none;">
+      <textarea id="modalTextarea" class="modal-textarea" rows="3" style="display: none;" dir="ltr"></textarea>
+      <div id="modalExtraRow" class="modal-extra-row" style="display: none;">
+        <button id="modalFileBtn" class="secondary-btn" type="button" data-i18n="chooseFileBtn">Choose .json file</button>
+      </div>
+      <div class="modal-actions">
+        <button id="modalCancel" class="modal-btn cancel" data-i18n="modalCancel">Cancel</button>
+        <button id="modalConfirm" class="modal-btn confirm" data-i18n="modalConfirm">OK</button>
       </div>
     </div>
   </div>
-  
+
   <script src="popup.js"></script>
 </body>
 </html>

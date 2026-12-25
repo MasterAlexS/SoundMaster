@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ఫైల్ పార్స్ చేయడంలో లోపం."
+  },
+  "autoApplyLabel": {
+    "message": "ఈ సైట్‌లో స్వయంచాలకంగా వర్తింపజేయి"
+  },
+  "autoApplyTitle": {
+    "message": "ఈ డొమైన్‌లో సేవ్ చేసిన సెట్టింగ్‌లను స్వయంచాలకంగా వర్తింపజేయి"
+  },
+  "clearSitesBtn": {
+    "message": "సేవ్ చేసిన సైట్‌లను క్లియర్ చేయి"
+  },
+  "clearSitesDone": {
+    "message": "క్లియర్ అయింది!"
+  },
+  "confirmClearSites": {
+    "message": "సేవ్ చేసిన అన్ని సైట్ సెట్టింగ్‌లను క్లియర్ చేయాలా?"
+  },
+  "bannerRestricted": {
+    "message": "సిస్టమ్ పేజీలలో ఆడియో నియంత్రణ అందుబాటులో లేదు."
+  },
+  "bannerReload": {
+    "message": "ఆడియో నియంత్రణను సక్రియం చేయడానికి ఈ ట్యాబ్‌ను రీలోడ్ చేయండి."
+  },
+  "bannerReloadBtn": {
+    "message": "రీలోడ్"
+  },
+  "bannerCors": {
+    "message": "CORS పరిమితుల వల్ల ఈ పేజీలోని ఆడియో బ్లాక్ చేయబడింది."
+  },
+  "bannerConflict": {
+    "message": "మరొక ఆడియో పొడిగింపు ఇప్పటికే ఈ మీడియాను నియంత్రిస్తోంది."
+  },
+  "quickPresetAria": {
+    "message": "వాల్యూమ్‌ను దీనికి సెట్ చేయి"
+  },
+  "volumeSliderAria": {
+    "message": "వాల్యూమ్ స్థాయి"
+  },
+  "cmdVolUpDesc": {
+    "message": "వాల్యూమ్ 10% పెంచు"
+  },
+  "cmdVolDownDesc": {
+    "message": "వాల్యూమ్ 10% తగ్గించు"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "ఇతర శబ్దం ఉన్న ట్యాబ్‌లను మ్యూట్ చేయి"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "బూస్ట్ టోగుల్ చేయి"
+  },
+  "resetVolumeTitle": {
+    "message": "వాల్యూమ్ రీసెట్ చేయి"
+  },
+  "resetBassTitle": {
+    "message": "బాస్ రీసెట్ చేయి"
+  },
+  "resetBalanceTitle": {
+    "message": "బ్యాలెన్స్ రీసెట్ చేయి"
+  },
+  "resetPitchTitle": {
+    "message": "పిచ్ రీసెట్ చేయి"
+  },
+  "resetReverbTitle": {
+    "message": "రివర్బ్ రీసెట్ చేయి"
+  },
+  "toggleBassTitle": {
+    "message": "బాస్ బూస్ట్ టోగుల్ చేయి"
+  },
+  "toggleEqTitle": {
+    "message": "ఈక్వలైజర్ టోగుల్ చేయి"
+  },
+  "toggleBalanceTitle": {
+    "message": "బ్యాలెన్స్ టోగుల్ చేయి"
+  },
+  "toggleSpeedTitle": {
+    "message": "వేగం టోగుల్ చేయి"
+  },
+  "togglePitchTitle": {
+    "message": "పిచ్ టోగుల్ చేయి"
+  },
+  "toggleReverbTitle": {
+    "message": "రివర్బ్ టోగుల్ చేయి"
+  },
+  "toggleMonoTitle": {
+    "message": "మోనో మోడ్ టోగుల్ చేయి"
+  },
+  "toggleCompressorTitle": {
+    "message": "వికృతి-నిరోధకం టోగుల్ చేయి"
+  },
+  "toggleShortcutTitle": {
+    "message": "ఈ షార్ట్‌కట్ టోగుల్ చేయి"
+  },
+  "shortcutNotSet": {
+    "message": "సెట్ చేయలేదు"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox లో about:addons తెరిచి, గేర్ చిహ్నంపై క్లిక్ చేసి షార్ట్‌కట్‌లను నిర్వహించండి ఎంచుకోండి."
+  },
+  "chromeShortcutsNote": {
+    "message": "బ్రౌజర్‌లో chrome://extensions/shortcuts తెరవండి."
+  },
+  "speedMuteWarning": {
+    "message": "4.0x వేగానికి మించి బ్రౌజర్‌లు ఆడియోను మ్యూట్ చేస్తాయి."
+  },
+  "noNoisyTabs": {
+    "message": "శబ్దం వచ్చే ఇతర ట్యాబ్‌లు లేవు"
+  },
+  "reverbMixLabel": {
+    "message": "కాన్సర్ట్ హాల్ మిక్స్"
+  },
+  "importEqPrompt": {
+    "message": "10-బ్యాండ్ EQ JSON అర్రేను పేస్ట్ చేయండి లేదా .json ఫైల్ ఎంచుకోండి:"
+  },
+  "chooseFileBtn": {
+    "message": ".json ఫైల్ ఎంచుకోండి"
+  },
+  "errorPresetEmpty": {
+    "message": "సరైన పేరును నమోదు చేయండి (గరిష్టంగా 40 అక్షరాలు)."
+  },
+  "confirmOverwritePreset": {
+    "message": "ఈ పేరుతో ప్రీసెట్ ఇప్పటికే ఉంది. భర్తీ చేయాలా?"
+  },
+  "eqBandAria": {
+    "message": "ఈక్వలైజర్ బ్యాండ్ (dB)"
   }
 }

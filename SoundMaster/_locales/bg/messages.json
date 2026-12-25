@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Грешка при анализиране на файла."
+  },
+  "autoApplyLabel": {
+    "message": "Автоматично за този сайт"
+  },
+  "autoApplyTitle": {
+    "message": "Автоматично прилагане на запазените настройки"
+  },
+  "clearSitesBtn": {
+    "message": "Изчисти запазените сайтове"
+  },
+  "clearSitesDone": {
+    "message": "Готово!"
+  },
+  "confirmClearSites": {
+    "message": "Изчистване на всички запазени сайтове?"
+  },
+  "bannerRestricted": {
+    "message": "Аудио контролът не е наличен на системни страници."
+  },
+  "bannerReload": {
+    "message": "Презаредете раздела, за да активирате аудио контрола."
+  },
+  "bannerReloadBtn": {
+    "message": "Презареди"
+  },
+  "bannerCors": {
+    "message": "Аудиото е блокирано от CORS ограничения."
+  },
+  "bannerConflict": {
+    "message": "Друго разширение вече управлява този звук."
+  },
+  "quickPresetAria": {
+    "message": "Задай сила"
+  },
+  "volumeSliderAria": {
+    "message": "Ниво на звука"
+  },
+  "cmdVolUpDesc": {
+    "message": "Увеличи звука с 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Намали звука с 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Заглуши другите раздели"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Превключи усилването"
+  },
+  "resetVolumeTitle": {
+    "message": "Нулирай звука"
+  },
+  "resetBassTitle": {
+    "message": "Нулирай баса"
+  },
+  "resetBalanceTitle": {
+    "message": "Нулирай баланса"
+  },
+  "resetPitchTitle": {
+    "message": "Нулирай тона"
+  },
+  "resetReverbTitle": {
+    "message": "Нулирай реверберацията"
+  },
+  "toggleBassTitle": {
+    "message": "Превключи бас"
+  },
+  "toggleEqTitle": {
+    "message": "Превключи еквалайзер"
+  },
+  "toggleBalanceTitle": {
+    "message": "Превключи баланс"
+  },
+  "toggleSpeedTitle": {
+    "message": "Превключи скорост"
+  },
+  "togglePitchTitle": {
+    "message": "Превключи тон"
+  },
+  "toggleReverbTitle": {
+    "message": "Превключи реверберация"
+  },
+  "toggleMonoTitle": {
+    "message": "Превключи Моно"
+  },
+  "toggleCompressorTitle": {
+    "message": "Превключи анти-изкривяване"
+  },
+  "toggleShortcutTitle": {
+    "message": "Превключи комбинацията"
+  },
+  "shortcutNotSet": {
+    "message": "Не е зададено"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Във Firefox отворете about:addons, натиснете зъбното колело и изберете Управление на клавишни комбинации."
+  },
+  "chromeShortcutsNote": {
+    "message": "Отворете chrome://extensions/shortcuts за управление."
+  },
+  "speedMuteWarning": {
+    "message": "Браузърите заглушават звука над 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Няма други шумни раздели"
+  },
+  "reverbMixLabel": {
+    "message": "Микс Концертна зала"
+  },
+  "importEqPrompt": {
+    "message": "Поставете 10-лентов EQ JSON масив или изберете .json файл:"
+  },
+  "chooseFileBtn": {
+    "message": "Избери .json файл"
+  },
+  "errorPresetEmpty": {
+    "message": "Въведете валидно име (до 40 знака)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Вече има профил с това име. Презапис?"
+  },
+  "eqBandAria": {
+    "message": "Лента на еквалайзера (dB)"
   }
 }

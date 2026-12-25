@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Fel vid tolkning av fil."
+  },
+  "autoApplyLabel": {
+    "message": "Använd automatiskt här"
+  },
+  "autoApplyTitle": {
+    "message": "Använd sparade inställningar automatiskt på denna domän"
+  },
+  "clearSitesBtn": {
+    "message": "Rensa sparade webbplatser"
+  },
+  "clearSitesDone": {
+    "message": "Rensat!"
+  },
+  "confirmClearSites": {
+    "message": "Rensa alla sparade webbplatsinställningar?"
+  },
+  "bannerRestricted": {
+    "message": "Ljudkontroll är inte tillgänglig på systemsidor."
+  },
+  "bannerReload": {
+    "message": "Ladda om fliken för att aktivera ljudkontroll."
+  },
+  "bannerReloadBtn": {
+    "message": "Ladda om"
+  },
+  "bannerCors": {
+    "message": "Ljudet på den här sidan blockeras av CORS."
+  },
+  "bannerConflict": {
+    "message": "Ett annat ljudtillägg styr redan detta media."
+  },
+  "quickPresetAria": {
+    "message": "Ställ in volym till"
+  },
+  "volumeSliderAria": {
+    "message": "Volymnivå"
+  },
+  "cmdVolUpDesc": {
+    "message": "Höj volymen 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Sänk volymen 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Stäng av ljudet på andra flikar"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Växla förstärkning"
+  },
+  "resetVolumeTitle": {
+    "message": "Återställ volym"
+  },
+  "resetBassTitle": {
+    "message": "Återställ bas"
+  },
+  "resetBalanceTitle": {
+    "message": "Återställ balans"
+  },
+  "resetPitchTitle": {
+    "message": "Återställ tonhöjd"
+  },
+  "resetReverbTitle": {
+    "message": "Återställ efterklang"
+  },
+  "toggleBassTitle": {
+    "message": "Växla bas"
+  },
+  "toggleEqTitle": {
+    "message": "Växla equalizer"
+  },
+  "toggleBalanceTitle": {
+    "message": "Växla balans"
+  },
+  "toggleSpeedTitle": {
+    "message": "Växla hastighet"
+  },
+  "togglePitchTitle": {
+    "message": "Växla tonhöjd"
+  },
+  "toggleReverbTitle": {
+    "message": "Växla efterklang"
+  },
+  "toggleMonoTitle": {
+    "message": "Växla monoläge"
+  },
+  "toggleCompressorTitle": {
+    "message": "Växla antidistorsion"
+  },
+  "toggleShortcutTitle": {
+    "message": "Växla denna genväg"
+  },
+  "shortcutNotSet": {
+    "message": "Ej angiven"
+  },
+  "firefoxShortcutsNote": {
+    "message": "I Firefox öppnar du about:addons, klickar på kugghjulet och väljer Hantera genvägar."
+  },
+  "chromeShortcutsNote": {
+    "message": "Öppna chrome://extensions/shortcuts i webbläsaren."
+  },
+  "speedMuteWarning": {
+    "message": "Webbläsare tystar ljud över 4.0x hastighet."
+  },
+  "noNoisyTabs": {
+    "message": "Inga andra flikar med ljud"
+  },
+  "reverbMixLabel": {
+    "message": "Konserthus-mix"
+  },
+  "importEqPrompt": {
+    "message": "Klistra in 10-bands EQ JSON-array eller välj en .json-fil:"
+  },
+  "chooseFileBtn": {
+    "message": "Välj .json-fil"
+  },
+  "errorPresetEmpty": {
+    "message": "Ange ett giltigt namn (max 40 tecken)."
+  },
+  "confirmOverwritePreset": {
+    "message": "En förinställning med detta namn finns redan. Skriv över?"
+  },
+  "eqBandAria": {
+    "message": "Equalizerband (dB)"
   }
 }

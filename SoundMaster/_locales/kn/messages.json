@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ಫೈಲ್ ಪಾರ್ಸ್ ಮಾಡುವಲ್ಲಿ ದೋಷ."
+  },
+  "autoApplyLabel": {
+    "message": "ಈ ಸೈಟ್‌ನಲ್ಲಿ ಸ್ವಯಂ-ಅನ್ವಯಿಸಿ"
+  },
+  "autoApplyTitle": {
+    "message": "ಈ ಡೊಮೇನ್‌ನಲ್ಲಿ ಉಳಿಸಿದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸ್ವಯಂ-ಅನ್ವಯಿಸಿ"
+  },
+  "clearSitesBtn": {
+    "message": "ಉಳಿಸಿದ ಸೈಟ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "clearSitesDone": {
+    "message": "ತೆರವುಗೊಂಡಿದೆ!"
+  },
+  "confirmClearSites": {
+    "message": "ಉಳಿಸಿದ ಎಲ್ಲಾ ಸೈಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸುವುದೇ?"
+  },
+  "bannerRestricted": {
+    "message": "ಸಿಸ್ಟಂ ಪುಟಗಳಲ್ಲಿ ಆಡಿಯೋ ನಿಯಂತ್ರಣ ಲಭ್ಯವಿಲ್ಲ."
+  },
+  "bannerReload": {
+    "message": "ಆಡಿಯೋ ನಿಯಂತ್ರಣ ಸಕ್ರಿಯಗೊಳಿಸಲು ಈ ಟ್ಯಾಬ್ ಮರುಲೋಡ್ ಮಾಡಿ."
+  },
+  "bannerReloadBtn": {
+    "message": "ಮರುಲೋಡ್"
+  },
+  "bannerCors": {
+    "message": "CORS ನಿರ್ಬಂಧಗಳಿಂದ ಈ ಪುಟದ ಆಡಿಯೋ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ."
+  },
+  "bannerConflict": {
+    "message": "ಮತ್ತೊಂದು ಆಡಿಯೋ ವಿಸ್ತರಣೆ ಈಗಾಗಲೇ ಈ ಮಾಧ್ಯಮವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತಿದೆ."
+  },
+  "quickPresetAria": {
+    "message": "ವಾಲ್ಯೂಮ್ ಹೊಂದಿಸಿ"
+  },
+  "volumeSliderAria": {
+    "message": "ವಾಲ್ಯೂಮ್ ಮಟ್ಟ"
+  },
+  "cmdVolUpDesc": {
+    "message": "ವಾಲ್ಯೂಮ್ 10% ಹೆಚ್ಚಿಸಿ"
+  },
+  "cmdVolDownDesc": {
+    "message": "ವಾಲ್ಯೂಮ್ 10% ಕಡಿಮೆ ಮಾಡಿ"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "ಇತರ ಶಬ್ದದ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಮ್ಯೂಟ್ ಮಾಡಿ"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "ಬೂಸ್ಟ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "resetVolumeTitle": {
+    "message": "ವಾಲ್ಯೂಮ್ ಮರುಹೊಂದಿಸಿ"
+  },
+  "resetBassTitle": {
+    "message": "ಬಾಸ್ ಮರುಹೊಂದಿಸಿ"
+  },
+  "resetBalanceTitle": {
+    "message": "ಸಮತೋಲನ ಮರುಹೊಂದಿಸಿ"
+  },
+  "resetPitchTitle": {
+    "message": "ಪಿಚ್ ಮರುಹೊಂದಿಸಿ"
+  },
+  "resetReverbTitle": {
+    "message": "ರಿವರ್ಬ್ ಮರುಹೊಂದಿಸಿ"
+  },
+  "toggleBassTitle": {
+    "message": "ಬಾಸ್ ಬೂಸ್ಟ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleEqTitle": {
+    "message": "ಈಕ್ವಲೈಜರ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleBalanceTitle": {
+    "message": "ಸಮತೋಲನ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleSpeedTitle": {
+    "message": "ವೇಗ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "togglePitchTitle": {
+    "message": "ಪಿಚ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleReverbTitle": {
+    "message": "ರಿವರ್ಬ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleMonoTitle": {
+    "message": "ಮೊನೊ ಮೋಡ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleCompressorTitle": {
+    "message": "ವಿರೂಪ-ವಿರೋಧಿ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "toggleShortcutTitle": {
+    "message": "ಈ ಶಾರ್ಟ್‌ಕಟ್ ಟಾಗಲ್ ಮಾಡಿ"
+  },
+  "shortcutNotSet": {
+    "message": "ಹೊಂದಿಸಿಲ್ಲ"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox ನಲ್ಲಿ about:addons ತೆರೆಯಿರಿ, ಗೇರ್ ಐಕಾನ್ ಕ್ಲಿಕ್ ಮಾಡಿ ಮತ್ತು ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಆಯ್ಕೆಮಾಡಿ."
+  },
+  "chromeShortcutsNote": {
+    "message": "ಬ್ರೌಸರ್‌ನಲ್ಲಿ chrome://extensions/shortcuts ತೆರೆಯಿರಿ."
+  },
+  "speedMuteWarning": {
+    "message": "4.0x ವೇಗಕ್ಕಿಂತ ಮೇಲೆ ಬ್ರೌಸರ್ ಆಡಿಯೋ ಮ್ಯೂಟ್ ಮಾಡುತ್ತದೆ."
+  },
+  "noNoisyTabs": {
+    "message": "ಬೇರೆ ಶಬ್ದದ ಟ್ಯಾಬ್‌ಗಳಿಲ್ಲ"
+  },
+  "reverbMixLabel": {
+    "message": "ಕಾನ್ಸರ್ಟ್ ಹಾಲ್ ಮಿಕ್ಸ್"
+  },
+  "importEqPrompt": {
+    "message": "10-ಬ್ಯಾಂಡ್ EQ JSON ಅರೇ ಅಂಟಿಸಿ ಅಥವಾ .json ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ:"
+  },
+  "chooseFileBtn": {
+    "message": ".json ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "errorPresetEmpty": {
+    "message": "ಮಾನ್ಯವಾದ ಹೆಸರು ನಮೂದಿಸಿ (ಗರಿಷ್ಠ 40 ಅಕ್ಷರಗಳು)."
+  },
+  "confirmOverwritePreset": {
+    "message": "ಈ ಹೆಸರಿನ ಪ್ರೀಸೆಟ್ ಈಗಾಗಲೇ ಇದೆ. ತಿದ್ದಿ ಬರೆಯುವುದೇ?"
+  },
+  "eqBandAria": {
+    "message": "ಈಕ್ವಲೈಜರ್ ಬ್ಯಾಂಡ್ (dB)"
   }
 }

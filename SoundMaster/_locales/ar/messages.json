@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "خطأ في تحليل الملف."
+  },
+  "autoApplyLabel": {
+    "message": "تطبيق تلقائي على هذا الموقع"
+  },
+  "autoApplyTitle": {
+    "message": "تطبيق الإعدادات المحفوظة تلقائيًا على هذا النطاق"
+  },
+  "clearSitesBtn": {
+    "message": "مسح المواقع المحفوظة"
+  },
+  "clearSitesDone": {
+    "message": "تم!"
+  },
+  "confirmClearSites": {
+    "message": "مسح جميع إعدادات المواقع المحفوظة؟"
+  },
+  "bannerRestricted": {
+    "message": "التحكم بالصوت غير متاح في صفحات النظام."
+  },
+  "bannerReload": {
+    "message": "أعد تحميل هذه التبويبة لتفعيل التحكم بالصوت."
+  },
+  "bannerReloadBtn": {
+    "message": "تحديث"
+  },
+  "bannerCors": {
+    "message": "الصوت محظور بسبب قيود CORS."
+  },
+  "bannerConflict": {
+    "message": "إضافة صوت أخرى تتحكم بهذا الوسيط بالفعل."
+  },
+  "quickPresetAria": {
+    "message": "ضبط الصوت على"
+  },
+  "volumeSliderAria": {
+    "message": "مستوى الصوت"
+  },
+  "cmdVolUpDesc": {
+    "message": "رفع الصوت 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "خفض الصوت 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "كتم التبويبات الأخرى"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "تبديل التعزيز"
+  },
+  "resetVolumeTitle": {
+    "message": "إعادة تعيين الصوت"
+  },
+  "resetBassTitle": {
+    "message": "إعادة تعيين الباس"
+  },
+  "resetBalanceTitle": {
+    "message": "إعادة تعيين التوازن"
+  },
+  "resetPitchTitle": {
+    "message": "إعادة تعيين النغمة"
+  },
+  "resetReverbTitle": {
+    "message": "إعادة تعيين الصدى"
+  },
+  "toggleBassTitle": {
+    "message": "تبديل الباس"
+  },
+  "toggleEqTitle": {
+    "message": "تبديل المعادل"
+  },
+  "toggleBalanceTitle": {
+    "message": "تبديل التوازن"
+  },
+  "toggleSpeedTitle": {
+    "message": "تبديل السرعة"
+  },
+  "togglePitchTitle": {
+    "message": "تبديل النغمة"
+  },
+  "toggleReverbTitle": {
+    "message": "تبديل الصدى"
+  },
+  "toggleMonoTitle": {
+    "message": "تبديل وضع مونو"
+  },
+  "toggleCompressorTitle": {
+    "message": "تبديل مانع التشويه"
+  },
+  "toggleShortcutTitle": {
+    "message": "تبديل الاختصار"
+  },
+  "shortcutNotSet": {
+    "message": "غير مضبوط"
+  },
+  "firefoxShortcutsNote": {
+    "message": "في Firefox افتح about:addons وانقر على أيقونة الترس واختر إدارة الاختصارات."
+  },
+  "chromeShortcutsNote": {
+    "message": "افتح chrome://extensions/shortcuts لإدارة الاختصارات."
+  },
+  "speedMuteWarning": {
+    "message": "المتصفح يكتم الصوت فوق سرعة 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "لا توجد تبويبات أخرى تصدر صوتًا"
+  },
+  "reverbMixLabel": {
+    "message": "مزيج قاعة الحفلات"
+  },
+  "importEqPrompt": {
+    "message": "الصق مصفوفة JSON من 10 نطاقات أو اختر ملف .json:"
+  },
+  "chooseFileBtn": {
+    "message": "اختر ملف .json"
+  },
+  "errorPresetEmpty": {
+    "message": "أدخل اسمًا صالحًا (بحد أقصى 40 حرفًا)."
+  },
+  "confirmOverwritePreset": {
+    "message": "يوجد إعداد مسبق بهذا الاسم. هل تريد الاستبدال؟"
+  },
+  "eqBandAria": {
+    "message": "نطاق المعادل (dB)"
   }
 }

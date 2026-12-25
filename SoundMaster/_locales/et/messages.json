@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Viga faili parsimisel."
+  },
+  "autoApplyLabel": {
+    "message": "Rakenda sellel saidil automaatselt"
+  },
+  "autoApplyTitle": {
+    "message": "Rakenda salvestatud seaded sellel domeenil automaatselt"
+  },
+  "clearSitesBtn": {
+    "message": "Tühjenda salvestatud saidid"
+  },
+  "clearSitesDone": {
+    "message": "Tühjendatud!"
+  },
+  "confirmClearSites": {
+    "message": "Kas kustutada kõik salvestatud saitide seaded?"
+  },
+  "bannerRestricted": {
+    "message": "Helijuhtimine pole süsteemilehtedel saadaval."
+  },
+  "bannerReload": {
+    "message": "Laadi see vahekaart uuesti heli juhtimiseks."
+  },
+  "bannerReloadBtn": {
+    "message": "Laadi uuesti"
+  },
+  "bannerCors": {
+    "message": "Selle lehe heli on CORS-i tõttu blokeeritud."
+  },
+  "bannerConflict": {
+    "message": "Teine helilaiendus juba juhib seda meediat."
+  },
+  "quickPresetAria": {
+    "message": "Määra helitugevuseks"
+  },
+  "volumeSliderAria": {
+    "message": "Helitugevus"
+  },
+  "cmdVolUpDesc": {
+    "message": "Suurenda heli 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Vähenda heli 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Vaigista teised häälekad vahekaardid"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Lülita võimendust"
+  },
+  "resetVolumeTitle": {
+    "message": "Lähtesta helitugevus"
+  },
+  "resetBassTitle": {
+    "message": "Lähtesta bass"
+  },
+  "resetBalanceTitle": {
+    "message": "Lähtesta tasakaal"
+  },
+  "resetPitchTitle": {
+    "message": "Lähtesta helikõrgus"
+  },
+  "resetReverbTitle": {
+    "message": "Lähtesta kaja"
+  },
+  "toggleBassTitle": {
+    "message": "Lülita bassi"
+  },
+  "toggleEqTitle": {
+    "message": "Lülita ekvalaiserit"
+  },
+  "toggleBalanceTitle": {
+    "message": "Lülita tasakaalu"
+  },
+  "toggleSpeedTitle": {
+    "message": "Lülita kiirust"
+  },
+  "togglePitchTitle": {
+    "message": "Lülita helikõrgust"
+  },
+  "toggleReverbTitle": {
+    "message": "Lülita kaja"
+  },
+  "toggleMonoTitle": {
+    "message": "Lülita monorežiimi"
+  },
+  "toggleCompressorTitle": {
+    "message": "Lülita moonutusvastast"
+  },
+  "toggleShortcutTitle": {
+    "message": "Lülita seda otseteed"
+  },
+  "shortcutNotSet": {
+    "message": "Määramata"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefoxis ava about:addons, klõpsa hammasrattal ja vali Halda laienduse otseteid."
+  },
+  "chromeShortcutsNote": {
+    "message": "Ava brauseris chrome://extensions/shortcuts."
+  },
+  "speedMuteWarning": {
+    "message": "Brauserid vaigistavad heli üle 4.0x kiiruse."
+  },
+  "noNoisyTabs": {
+    "message": "Teisi heliga vahekaarte pole"
+  },
+  "reverbMixLabel": {
+    "message": "Kontserdisaali miks"
+  },
+  "importEqPrompt": {
+    "message": "Kleebi 10-ribaline EQ JSON-massiiv või vali .json-fail:"
+  },
+  "chooseFileBtn": {
+    "message": "Vali .json-fail"
+  },
+  "errorPresetEmpty": {
+    "message": "Sisesta sobiv nimi (kuni 40 tähemärki)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Sellise nimega eelseadistus on olemas. Kas kirjutada üle?"
+  },
+  "eqBandAria": {
+    "message": "Ekvalaiseri riba (dB)"
   }
 }

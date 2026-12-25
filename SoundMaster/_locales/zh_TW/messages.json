@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "解析檔案時發生錯誤。"
+  },
+  "autoApplyLabel": {
+    "message": "在此網站自動套用"
+  },
+  "autoApplyTitle": {
+    "message": "開啟此網域頁面時自動套用已儲存的設定"
+  },
+  "clearSitesBtn": {
+    "message": "清除已儲存網站"
+  },
+  "clearSitesDone": {
+    "message": "已清除！"
+  },
+  "confirmClearSites": {
+    "message": "確定要清除所有已儲存的網站設定嗎？"
+  },
+  "bannerRestricted": {
+    "message": "瀏覽器系統頁面無法使用音訊控制。"
+  },
+  "bannerReload": {
+    "message": "請重新載入此分頁以啟用音訊控制。"
+  },
+  "bannerReloadBtn": {
+    "message": "重新載入"
+  },
+  "bannerCors": {
+    "message": "此頁面的音訊受跨來源 (CORS) 限制無法處理。"
+  },
+  "bannerConflict": {
+    "message": "另一個音訊擴充功能正在控制此媒體。"
+  },
+  "quickPresetAria": {
+    "message": "將音量設為"
+  },
+  "volumeSliderAria": {
+    "message": "音量大小"
+  },
+  "cmdVolUpDesc": {
+    "message": "音量增加 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "音量減少 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "靜音其他所有發聲分頁"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "切換增強"
+  },
+  "resetVolumeTitle": {
+    "message": "重設音量"
+  },
+  "resetBassTitle": {
+    "message": "重設低音"
+  },
+  "resetBalanceTitle": {
+    "message": "重設平衡"
+  },
+  "resetPitchTitle": {
+    "message": "重設音調"
+  },
+  "resetReverbTitle": {
+    "message": "重設殘響"
+  },
+  "toggleBassTitle": {
+    "message": "切換低音增強"
+  },
+  "toggleEqTitle": {
+    "message": "切換等化器"
+  },
+  "toggleBalanceTitle": {
+    "message": "切換平衡"
+  },
+  "toggleSpeedTitle": {
+    "message": "切換播放速度"
+  },
+  "togglePitchTitle": {
+    "message": "切換變調"
+  },
+  "toggleReverbTitle": {
+    "message": "切換音樂廳殘響"
+  },
+  "toggleMonoTitle": {
+    "message": "切換單聲道模式"
+  },
+  "toggleCompressorTitle": {
+    "message": "切換防失真"
+  },
+  "toggleShortcutTitle": {
+    "message": "切換此快捷鍵"
+  },
+  "shortcutNotSet": {
+    "message": "未設定"
+  },
+  "firefoxShortcutsNote": {
+    "message": "在 Firefox 中開啟 about:addons，點選齒輪圖示並選擇「管理擴充套件快捷鍵」。"
+  },
+  "chromeShortcutsNote": {
+    "message": "請在瀏覽器中開啟 chrome://extensions/shortcuts 管理快捷鍵。"
+  },
+  "speedMuteWarning": {
+    "message": "超過 4.0x 倍速時瀏覽器會自動靜音。"
+  },
+  "noNoisyTabs": {
+    "message": "沒有其他發聲分頁"
+  },
+  "reverbMixLabel": {
+    "message": "音樂廳殘響比例"
+  },
+  "importEqPrompt": {
+    "message": "貼上 10 段等化器 JSON 陣列（如 [0,0,...]）或選擇 .json 檔案："
+  },
+  "chooseFileBtn": {
+    "message": "選擇 .json 檔案"
+  },
+  "errorPresetEmpty": {
+    "message": "請輸入有效名稱（最多 40 個字元）。"
+  },
+  "confirmOverwritePreset": {
+    "message": "已存在同名預設，是否覆蓋？"
+  },
+  "eqBandAria": {
+    "message": "等化器頻段 (dB)"
   }
 }

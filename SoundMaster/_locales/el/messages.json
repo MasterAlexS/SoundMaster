@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Σφάλμα κατά την ανάλυση του αρχείου."
+  },
+  "autoApplyLabel": {
+    "message": "Αυτόματη εφαρμογή εδώ"
+  },
+  "autoApplyTitle": {
+    "message": "Αυτόματη εφαρμογή αποθηκευμένων ρυθμίσεων σε αυτόν τον τομέα"
+  },
+  "clearSitesBtn": {
+    "message": "Εκκαθάριση ιστότοπων"
+  },
+  "clearSitesDone": {
+    "message": "Εκκαθαρίστηκε!"
+  },
+  "confirmClearSites": {
+    "message": "Εκκαθάριση όλων των αποθηκευμένων ρυθμίσεων;"
+  },
+  "bannerRestricted": {
+    "message": "Ο έλεγχος ήχου δεν είναι διαθέσιμος σε σελίδες συστήματος."
+  },
+  "bannerReload": {
+    "message": "Επαναφορτώστε την καρτέλα για ενεργοποίηση."
+  },
+  "bannerReloadBtn": {
+    "message": "Επαναφόρτωση"
+  },
+  "bannerCors": {
+    "message": "Ο ήχος αποκλείστηκε λόγω περιορισμών CORS."
+  },
+  "bannerConflict": {
+    "message": "Μια άλλη επέκταση ήχου ελέγχει ήδη αυτό το μέσο."
+  },
+  "quickPresetAria": {
+    "message": "Ορισμός έντασης σε"
+  },
+  "volumeSliderAria": {
+    "message": "Επίπεδο έντασης"
+  },
+  "cmdVolUpDesc": {
+    "message": "Αύξηση έντασης κατά 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Μείωση έντασης κατά 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Σίγαση άλλων καρτελών"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Εναλλαγή ενίσχυσης"
+  },
+  "resetVolumeTitle": {
+    "message": "Επαναφορά έντασης"
+  },
+  "resetBassTitle": {
+    "message": "Επαναφορά μπάσων"
+  },
+  "resetBalanceTitle": {
+    "message": "Επαναφορά ισορροπίας"
+  },
+  "resetPitchTitle": {
+    "message": "Επαναφορά τόνου"
+  },
+  "resetReverbTitle": {
+    "message": "Επαναφορά αντήχησης"
+  },
+  "toggleBassTitle": {
+    "message": "Εναλλαγή μπάσων"
+  },
+  "toggleEqTitle": {
+    "message": "Εναλλαγή ισοσταθμιστή"
+  },
+  "toggleBalanceTitle": {
+    "message": "Εναλλαγή ισορροπίας"
+  },
+  "toggleSpeedTitle": {
+    "message": "Εναλλαγή ταχύτητας"
+  },
+  "togglePitchTitle": {
+    "message": "Εναλλαγή τόνου"
+  },
+  "toggleReverbTitle": {
+    "message": "Εναλλαγή αντήχησης"
+  },
+  "toggleMonoTitle": {
+    "message": "Εναλλαγή Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Εναλλαγή κατά της παραμόρφωσης"
+  },
+  "toggleShortcutTitle": {
+    "message": "Εναλλαγή συντόμευσης"
+  },
+  "shortcutNotSet": {
+    "message": "Δεν ορίστηκε"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Στο Firefox ανοίξτε about:addons, πατήστε το γρανάζι και επιλέξτε Διαχείριση συντομεύσεων."
+  },
+  "chromeShortcutsNote": {
+    "message": "Ανοίξτε chrome://extensions/shortcuts στον περιηγητή σας."
+  },
+  "speedMuteWarning": {
+    "message": "Οι περιηγητές σιγούν τον ήχο πάνω από 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Δεν υπάρχουν άλλες καρτέλες με ήχο"
+  },
+  "reverbMixLabel": {
+    "message": "Μείξη Αίθουσας Συναυλιών"
+  },
+  "importEqPrompt": {
+    "message": "Επικολλήστε JSON 10 ζωνών ή επιλέξτε αρχείο .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Επιλογή αρχείου .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Εισαγάγετε έγκυρο όνομα (έως 40 χαρακτήρες)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Υπάρχει ήδη προεπιλογή με αυτό το όνομα. Αντικατάσταση;"
+  },
+  "eqBandAria": {
+    "message": "Ζώνη ισοσταθμιστή (dB)"
   }
 }

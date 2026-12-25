@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Kesalahan saat mengurai file."
+  },
+  "autoApplyLabel": {
+    "message": "Terapkan otomatis di situs ini"
+  },
+  "autoApplyTitle": {
+    "message": "Terapkan pengaturan tersimpan secara otomatis di domain ini"
+  },
+  "clearSitesBtn": {
+    "message": "Hapus situs tersimpan"
+  },
+  "clearSitesDone": {
+    "message": "Dihapus!"
+  },
+  "confirmClearSites": {
+    "message": "Hapus semua pengaturan situs tersimpan?"
+  },
+  "bannerRestricted": {
+    "message": "Kontrol audio tidak tersedia di halaman sistem browser."
+  },
+  "bannerReload": {
+    "message": "Muat ulang tab ini untuk mengaktifkan kontrol audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Muat ulang"
+  },
+  "bannerCors": {
+    "message": "Audio di halaman ini diblokir oleh batasan CORS."
+  },
+  "bannerConflict": {
+    "message": "Ekstensi audio lain sudah mengontrol media ini."
+  },
+  "quickPresetAria": {
+    "message": "Atur volume ke"
+  },
+  "volumeSliderAria": {
+    "message": "Level volume"
+  },
+  "cmdVolUpDesc": {
+    "message": "Naikkan volume 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Turunkan volume 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Bisukan semua tab berisik lainnya"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Alihkan Boost"
+  },
+  "resetVolumeTitle": {
+    "message": "Reset Volume"
+  },
+  "resetBassTitle": {
+    "message": "Reset Bass"
+  },
+  "resetBalanceTitle": {
+    "message": "Reset Keseimbangan"
+  },
+  "resetPitchTitle": {
+    "message": "Reset Nada"
+  },
+  "resetReverbTitle": {
+    "message": "Reset Gema"
+  },
+  "toggleBassTitle": {
+    "message": "Alihkan Bass"
+  },
+  "toggleEqTitle": {
+    "message": "Alihkan Equalizer"
+  },
+  "toggleBalanceTitle": {
+    "message": "Alihkan Keseimbangan"
+  },
+  "toggleSpeedTitle": {
+    "message": "Alihkan Kecepatan"
+  },
+  "togglePitchTitle": {
+    "message": "Alihkan Nada"
+  },
+  "toggleReverbTitle": {
+    "message": "Alihkan Gema"
+  },
+  "toggleMonoTitle": {
+    "message": "Alihkan Mode Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Alihkan Anti-Distorsi"
+  },
+  "toggleShortcutTitle": {
+    "message": "Alihkan pintasan ini"
+  },
+  "shortcutNotSet": {
+    "message": "Belum diatur"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Di Firefox, buka about:addons, klik ikon gir, dan pilih Kelola Pintasan Ekstensi."
+  },
+  "chromeShortcutsNote": {
+    "message": "Buka chrome://extensions/shortcuts di browser Anda."
+  },
+  "speedMuteWarning": {
+    "message": "Browser membisukan audio di atas kecepatan 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "Tidak ada tab lain yang bersuara"
+  },
+  "reverbMixLabel": {
+    "message": "Campuran Gedung Konser"
+  },
+  "importEqPrompt": {
+    "message": "Tempel array JSON EQ 10-band atau pilih file .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Pilih file .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Masukkan nama preset yang valid (maks 40 karakter)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Preset dengan nama ini sudah ada. Timpa?"
+  },
+  "eqBandAria": {
+    "message": "Pita Equalizer (dB)"
   }
 }

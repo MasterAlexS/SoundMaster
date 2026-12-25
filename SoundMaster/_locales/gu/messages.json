@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ફાઇલ પદચ્છેદન કરવામાં ભૂલ."
+  },
+  "autoApplyLabel": {
+    "message": "આ સાઇટ પર આપમેળે લાગુ કરો"
+  },
+  "autoApplyTitle": {
+    "message": "આ ડોમેન પર સાચવેલ સેટિંગ્સ આપમેળે લાગુ કરો"
+  },
+  "clearSitesBtn": {
+    "message": "સાચવેલી સાઇટ્સ સાફ કરો"
+  },
+  "clearSitesDone": {
+    "message": "સાફ થઈ ગયું!"
+  },
+  "confirmClearSites": {
+    "message": "બધી સાચવેલી સાઇટ સેટિંગ્સ સાફ કરીએ?"
+  },
+  "bannerRestricted": {
+    "message": "સિસ્ટમ પૃષ્ઠો પર ઑડિયો નિયંત્રણ ઉપલબ્ધ નથી."
+  },
+  "bannerReload": {
+    "message": "ઑડિયો નિયંત્રણ સક્રિય કરવા આ ટૅબ ફરીથી લોડ કરો."
+  },
+  "bannerReloadBtn": {
+    "message": "ફરી લોડ કરો"
+  },
+  "bannerCors": {
+    "message": "CORS પ્રતિબંધોને કારણે ઑડિયો અવરોધિત છે."
+  },
+  "bannerConflict": {
+    "message": "અન્ય ઑડિયો એક્સ્ટેંશન પહેલેથી જ આ મીડિયાને નિયંત્રિત કરે છે."
+  },
+  "quickPresetAria": {
+    "message": "વોલ્યુમ સેટ કરો"
+  },
+  "volumeSliderAria": {
+    "message": "વોલ્યુમ સ્તર"
+  },
+  "cmdVolUpDesc": {
+    "message": "વોલ્યુમ 10% વધારો"
+  },
+  "cmdVolDownDesc": {
+    "message": "વોલ્યુમ 10% ઘટાડો"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "અન્ય અવાજવાળા ટૅબ મ્યૂટ કરો"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "બૂસ્ટ ટૉગલ કરો"
+  },
+  "resetVolumeTitle": {
+    "message": "વોલ્યુમ રીસેટ કરો"
+  },
+  "resetBassTitle": {
+    "message": "બાસ રીસેટ કરો"
+  },
+  "resetBalanceTitle": {
+    "message": "બેલેન્સ રીસેટ કરો"
+  },
+  "resetPitchTitle": {
+    "message": "પિચ રીસેટ કરો"
+  },
+  "resetReverbTitle": {
+    "message": "રીવર્બ રીસેટ કરો"
+  },
+  "toggleBassTitle": {
+    "message": "બાસ બૂસ્ટ ટૉગલ કરો"
+  },
+  "toggleEqTitle": {
+    "message": "ઇક્વલાઇઝર ટૉગલ કરો"
+  },
+  "toggleBalanceTitle": {
+    "message": "બેલેન્સ ટૉગલ કરો"
+  },
+  "toggleSpeedTitle": {
+    "message": "ઝડપ ટૉગલ કરો"
+  },
+  "togglePitchTitle": {
+    "message": "પિચ ટૉગલ કરો"
+  },
+  "toggleReverbTitle": {
+    "message": "રીવર્બ ટૉગલ કરો"
+  },
+  "toggleMonoTitle": {
+    "message": "મોનો મોડ ટૉગલ કરો"
+  },
+  "toggleCompressorTitle": {
+    "message": "વિકૃતિ-વિરોધી ટૉગલ કરો"
+  },
+  "toggleShortcutTitle": {
+    "message": "આ શૉર્ટકટ ટૉગલ કરો"
+  },
+  "shortcutNotSet": {
+    "message": "સેટ નથી"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox માં about:addons ખોલો, ગિયર આઇકન પર ક્લિક કરો અને શૉર્ટકટ્સ મેનેજ કરો પસંદ કરો."
+  },
+  "chromeShortcutsNote": {
+    "message": "બ્રાઉઝરમાં chrome://extensions/shortcuts ખોલો."
+  },
+  "speedMuteWarning": {
+    "message": "બ્રાઉઝર 4.0x ઝડપથી વધુ પર ઑડિયો મ્યૂટ કરે છે."
+  },
+  "noNoisyTabs": {
+    "message": "અન્ય કોઈ અવાજવાળો ટૅબ નથી"
+  },
+  "reverbMixLabel": {
+    "message": "કૉન્સર્ટ હૉલ મિક્સ"
+  },
+  "importEqPrompt": {
+    "message": "10-બેન્ડ EQ JSON એરે પેસ્ટ કરો અથવા .json ફાઇલ પસંદ કરો:"
+  },
+  "chooseFileBtn": {
+    "message": ".json ફાઇલ પસંદ કરો"
+  },
+  "errorPresetEmpty": {
+    "message": "માન્ય નામ દાખલ કરો (મહત્તમ 40 અક્ષરો)."
+  },
+  "confirmOverwritePreset": {
+    "message": "આ નામનું પ્રીસેટ પહેલેથી જ છે. બદલીએ?"
+  },
+  "eqBandAria": {
+    "message": "ઇક્વલાઇઝર બેન્ડ (dB)"
   }
 }

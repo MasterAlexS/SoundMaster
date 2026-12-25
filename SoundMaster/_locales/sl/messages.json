@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Napaka pri razčlenjevanju datoteke."
+  },
+  "autoApplyLabel": {
+    "message": "Samodejno uporabi tukaj"
+  },
+  "autoApplyTitle": {
+    "message": "Samodejno uporabi shranjene nastavitve na tej domeni"
+  },
+  "clearSitesBtn": {
+    "message": "Počisti shranjene strani"
+  },
+  "clearSitesDone": {
+    "message": "Počiščeno!"
+  },
+  "confirmClearSites": {
+    "message": "Želite izbrisati vse shranjene nastavitve strani?"
+  },
+  "bannerRestricted": {
+    "message": "Nadzor zvoka ni na voljo na sistemskih straneh."
+  },
+  "bannerReload": {
+    "message": "Osvežite ta zavihek za aktivacijo nadzora zvoka."
+  },
+  "bannerReloadBtn": {
+    "message": "Osveži"
+  },
+  "bannerCors": {
+    "message": "Zvok je blokiran zaradi omejitev CORS."
+  },
+  "bannerConflict": {
+    "message": "Druga razširitev že nadzira ta medij."
+  },
+  "quickPresetAria": {
+    "message": "Nastavi glasnost na"
+  },
+  "volumeSliderAria": {
+    "message": "Raven glasnosti"
+  },
+  "cmdVolUpDesc": {
+    "message": "Povečaj glasnost za 10 %"
+  },
+  "cmdVolDownDesc": {
+    "message": "Zmanjšaj glasnost za 10 %"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Utišaj druge glasne zavihke"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Preklopi ojačanje"
+  },
+  "resetVolumeTitle": {
+    "message": "Ponastavi glasnost"
+  },
+  "resetBassTitle": {
+    "message": "Ponastavi base"
+  },
+  "resetBalanceTitle": {
+    "message": "Ponastavi ravnovesje"
+  },
+  "resetPitchTitle": {
+    "message": "Ponastavi višino"
+  },
+  "resetReverbTitle": {
+    "message": "Ponastavi odmev"
+  },
+  "toggleBassTitle": {
+    "message": "Preklopi base"
+  },
+  "toggleEqTitle": {
+    "message": "Preklopi izenačevalnik"
+  },
+  "toggleBalanceTitle": {
+    "message": "Preklopi ravnovesje"
+  },
+  "toggleSpeedTitle": {
+    "message": "Preklopi hitrost"
+  },
+  "togglePitchTitle": {
+    "message": "Preklopi višino"
+  },
+  "toggleReverbTitle": {
+    "message": "Preklopi odmev"
+  },
+  "toggleMonoTitle": {
+    "message": "Preklopi način Mono"
+  },
+  "toggleCompressorTitle": {
+    "message": "Preklopi zaščito pred popačenjem"
+  },
+  "toggleShortcutTitle": {
+    "message": "Preklopi to bližnjico"
+  },
+  "shortcutNotSet": {
+    "message": "Ni nastavljeno"
+  },
+  "firefoxShortcutsNote": {
+    "message": "V Firefoxu odprite about:addons, kliknite zobnik in izberite Upravljanje bližnjic."
+  },
+  "chromeShortcutsNote": {
+    "message": "Odprite chrome://extensions/shortcuts v brskalniku."
+  },
+  "speedMuteWarning": {
+    "message": "Brskalniki nad hitrostjo 4.0x utišajo zvok."
+  },
+  "noNoisyTabs": {
+    "message": "Ni drugih zavihkov z zvokom"
+  },
+  "reverbMixLabel": {
+    "message": "Mešanica Koncertne dvorane"
+  },
+  "importEqPrompt": {
+    "message": "Prilepite 10-pasovno polje JSON EQ ali izberite datoteko .json:"
+  },
+  "chooseFileBtn": {
+    "message": "Izberi datoteko .json"
+  },
+  "errorPresetEmpty": {
+    "message": "Vnesite veljavno ime (največ 40 znakov)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Prednastavitev s tem imenom že obstaja. Prepišem?"
+  },
+  "eqBandAria": {
+    "message": "Pas izenačevalnika (dB)"
   }
 }

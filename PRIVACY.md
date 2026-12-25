@@ -13,8 +13,9 @@ The extension operates 100% locally on your machine and does not communicate wit
 
 ## 2. Information We Store Locally
 To provide a seamless experience, the Extension stores a minimal amount of configuration data directly on your device using the browser's native `storage` API:
-- **Active Tab States:** The volume, EQ, and audio effects are saved per individual tab (`tab_id`), ensuring tabs operate independently. This data is automatically deleted when you close the tab or restart the browser.
-- **Domain Audio Settings (Passive Memory):** The volume percentage, 10-Band EQ sliders, Bass boost, Balance, Mono, Anti-Distortion Compressor, Playback Speed, Pitch Shift, 3D Reverb, and mode settings you used on a specific website (e.g., youtube.com). This is kept in passive memory so you can easily restore it using the "Apply Last" button.
+- **Active Tab States:** The volume, EQ, and audio effects are saved per individual tab (`tab_id`), ensuring tabs operate independently. This data is automatically deleted when you close the tab, navigate to a different domain, or restart the browser.
+- **Panic Mute Session State:** Temporarily stores the IDs of background tabs muted by **Panic Mute** using `storage.session` (falling back to `storage.local` on older browsers) so they can be unmuted reliably even if the background service worker suspends. This data is automatically cleared when you unmute or restart the browser.
+- **Domain Audio Settings (Passive Memory):** The volume percentage, 10-Band EQ sliders, Bass boost, Balance, Mono, Anti-Distortion, Playback Speed, Pitch Shift, 3D Reverb & mix level, and optional auto-apply preference you used on a specific website (e.g., youtube.com). You can delete all saved site entries at any time using the **Clear saved sites** button in Utils.
 - **Custom EQ Presets:** Your saved custom equalizer presets.
 - **Global Preferences:** Your chosen theme (light/dark mode) and interface language.
 - **Keyboard Shortcuts:** Your enabled/disabled states for specific keyboard shortcuts.
@@ -24,8 +25,9 @@ This data never leaves your computer. It is entirely under your control and can 
 ## 3. Required Permissions Explained
 The Extension requests the following minimal permissions to function:
 - **`activeTab`**: Allows the Extension to temporarily interact with the current tab solely to connect to the audio stream for processing (EQ, Volume, etc.), and to read the domain name for saving your preference locally. It does not monitor your activity across tabs.
+- **`scripting`**: Allows the Extension to inject its local audio script into already-open tabs on demand (via the popup, keyboard shortcuts, or **Sync All Tabs**) if those tabs were open prior to installation or update.
 - **`storage`**: Used exclusively to save your audio settings, custom presets, and preferences locally on your hard drive.
-- **`tabs`**: Used exclusively to locate and mute background tabs when triggering the "Panic Mute" keyboard shortcut.
+- **`tabs`**: Used exclusively to locate and mute background tabs during **Panic Mute**, match open tabs on the same domain during **Sync All Tabs**, and resolve the active tab's domain when triggering keyboard shortcuts.
 - **Host Permission (`<all_urls>`)**: Strictly used to inject the audio processing script into the webpage (and its iframes) so it can locate and apply effects to the `<video>` or `<audio>` elements.
 
 ## 4. Third-Party Services

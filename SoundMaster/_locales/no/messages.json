@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Feil ved analysering av fil."
+  },
+  "autoApplyLabel": {
+    "message": "Bruk automatisk på dette nettstedet"
+  },
+  "autoApplyTitle": {
+    "message": "Bruk lagrede innstillinger automatisk på dette domenet"
+  },
+  "clearSitesBtn": {
+    "message": "Tøm lagrede nettsteder"
+  },
+  "clearSitesDone": {
+    "message": "Tømt!"
+  },
+  "confirmClearSites": {
+    "message": "Tømme alle lagrede nettstedsinnstillinger?"
+  },
+  "bannerRestricted": {
+    "message": "Lydkontroll er utilgjengelig på systemsider."
+  },
+  "bannerReload": {
+    "message": "Last inn denne fanen på nytt for å aktivere lydkontroll."
+  },
+  "bannerReloadBtn": {
+    "message": "Last på nytt"
+  },
+  "bannerCors": {
+    "message": "Lyden på denne siden er blokkert av CORS."
+  },
+  "bannerConflict": {
+    "message": "En annen lydutvidelse styrer allerede dette mediet."
+  },
+  "quickPresetAria": {
+    "message": "Sett volum til"
+  },
+  "volumeSliderAria": {
+    "message": "Volumnivå"
+  },
+  "cmdVolUpDesc": {
+    "message": "Øk volumet med 10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "Senk volumet med 10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Demp alle andre faner med lyd"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Slå forsterkning av/på"
+  },
+  "resetVolumeTitle": {
+    "message": "Tilbakestill volum"
+  },
+  "resetBassTitle": {
+    "message": "Tilbakestill bass"
+  },
+  "resetBalanceTitle": {
+    "message": "Tilbakestill balanse"
+  },
+  "resetPitchTitle": {
+    "message": "Tilbakestill tonehøyde"
+  },
+  "resetReverbTitle": {
+    "message": "Tilbakestill romklang"
+  },
+  "toggleBassTitle": {
+    "message": "Slå bass av/på"
+  },
+  "toggleEqTitle": {
+    "message": "Slå equalizer av/på"
+  },
+  "toggleBalanceTitle": {
+    "message": "Slå balanse av/på"
+  },
+  "toggleSpeedTitle": {
+    "message": "Slå hastighet av/på"
+  },
+  "togglePitchTitle": {
+    "message": "Slå tonehøyde av/på"
+  },
+  "toggleReverbTitle": {
+    "message": "Slå romklang av/på"
+  },
+  "toggleMonoTitle": {
+    "message": "Slå Mono av/på"
+  },
+  "toggleCompressorTitle": {
+    "message": "Slå antiforvrengning av/på"
+  },
+  "toggleShortcutTitle": {
+    "message": "Slå snarvei av/på"
+  },
+  "shortcutNotSet": {
+    "message": "Ikke angitt"
+  },
+  "firefoxShortcutsNote": {
+    "message": "I Firefox åpner du about:addons, klikker på tannhjulet og velger Administrer hurtigtaster."
+  },
+  "chromeShortcutsNote": {
+    "message": "Åpne chrome://extensions/shortcuts i nettleseren."
+  },
+  "speedMuteWarning": {
+    "message": "Nettlesere demper lyd over 4.0x hastighet."
+  },
+  "noNoisyTabs": {
+    "message": "Ingen andre faner med lyd"
+  },
+  "reverbMixLabel": {
+    "message": "Konsertsal-miks"
+  },
+  "importEqPrompt": {
+    "message": "Lim inn 10-bånds EQ JSON-array eller velg en .json-fil:"
+  },
+  "chooseFileBtn": {
+    "message": "Velg .json-fil"
+  },
+  "errorPresetEmpty": {
+    "message": "Skriv inn et gyldig navn (maks 40 tegn)."
+  },
+  "confirmOverwritePreset": {
+    "message": "En forhåndsinnstilling med dette navnet finnes allerede. Overskrive?"
+  },
+  "eqBandAria": {
+    "message": "Equalizer-bånd (dB)"
   }
 }

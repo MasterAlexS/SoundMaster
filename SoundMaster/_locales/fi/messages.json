@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "Virhe tiedoston jäsentämisessä."
+  },
+  "autoApplyLabel": {
+    "message": "Käytä automaattisesti täällä"
+  },
+  "autoApplyTitle": {
+    "message": "Käytä tallennettuja asetuksia automaattisesti tällä verkkotunnuksella"
+  },
+  "clearSitesBtn": {
+    "message": "Tyhjennä tallennetut sivustot"
+  },
+  "clearSitesDone": {
+    "message": "Tyhjennetty!"
+  },
+  "confirmClearSites": {
+    "message": "Poistetaanko kaikki tallennetut sivustoasetukset?"
+  },
+  "bannerRestricted": {
+    "message": "Äänensäätö ei ole käytettävissä järjestelmäsivuilla."
+  },
+  "bannerReload": {
+    "message": "Lataa välilehti uudelleen aktivoidaksesi äänensäädön."
+  },
+  "bannerReloadBtn": {
+    "message": "Lataa uudelleen"
+  },
+  "bannerCors": {
+    "message": "Tämän sivun ääni on estetty CORS-rajoituksilla."
+  },
+  "bannerConflict": {
+    "message": "Toinen äänilaajennus hallitsee jo tätä mediaa."
+  },
+  "quickPresetAria": {
+    "message": "Aseta äänenvoimakkuudeksi"
+  },
+  "volumeSliderAria": {
+    "message": "Äänenvoimakkuus"
+  },
+  "cmdVolUpDesc": {
+    "message": "Lisää äänenvoimakkuutta 10 %"
+  },
+  "cmdVolDownDesc": {
+    "message": "Vähennä äänenvoimakkuutta 10 %"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "Mykistä muut ääntä toistavat välilehdet"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "Vaihda vahvistus"
+  },
+  "resetVolumeTitle": {
+    "message": "Nollaa äänenvoimakkuus"
+  },
+  "resetBassTitle": {
+    "message": "Nollaa basso"
+  },
+  "resetBalanceTitle": {
+    "message": "Nollaa tasapaino"
+  },
+  "resetPitchTitle": {
+    "message": "Nollaa sävelkorkeus"
+  },
+  "resetReverbTitle": {
+    "message": "Nollaa kaiku"
+  },
+  "toggleBassTitle": {
+    "message": "Vaihda basso"
+  },
+  "toggleEqTitle": {
+    "message": "Vaihda taajuuskorjain"
+  },
+  "toggleBalanceTitle": {
+    "message": "Vaihda tasapaino"
+  },
+  "toggleSpeedTitle": {
+    "message": "Vaihda nopeus"
+  },
+  "togglePitchTitle": {
+    "message": "Vaihda sävelkorkeus"
+  },
+  "toggleReverbTitle": {
+    "message": "Vaihda kaiku"
+  },
+  "toggleMonoTitle": {
+    "message": "Vaihda monotila"
+  },
+  "toggleCompressorTitle": {
+    "message": "Vaihda särönesto"
+  },
+  "toggleShortcutTitle": {
+    "message": "Vaihda tämä pikanäppäin"
+  },
+  "shortcutNotSet": {
+    "message": "Ei asetettu"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefoxissa avaa about:addons, klikkaa ratasta ja valitse Hallitse pikanäppäimiä."
+  },
+  "chromeShortcutsNote": {
+    "message": "Avaa chrome://extensions/shortcuts selaimessa."
+  },
+  "speedMuteWarning": {
+    "message": "Selaimet mykistävät äänen yli 4.0x nopeudella."
+  },
+  "noNoisyTabs": {
+    "message": "Ei muita äänekkäitä välilehtiä"
+  },
+  "reverbMixLabel": {
+    "message": "Konserttisalin miksaus"
+  },
+  "importEqPrompt": {
+    "message": "Liitä 10-kaistainen EQ JSON-taulukko tai valitse .json-tiedosto:"
+  },
+  "chooseFileBtn": {
+    "message": "Valitse .json-tiedosto"
+  },
+  "errorPresetEmpty": {
+    "message": "Anna kelvollinen nimi (enintään 40 merkkiä)."
+  },
+  "confirmOverwritePreset": {
+    "message": "Saman niminen esiasetus on jo olemassa. Korvataanko?"
+  },
+  "eqBandAria": {
+    "message": "Taajuuskorjaimen kaista (dB)"
   }
 }

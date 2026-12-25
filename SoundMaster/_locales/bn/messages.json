@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ফাইল পার্স করতে ত্রুটি।"
+  },
+  "autoApplyLabel": {
+    "message": "এই সাইটে স্বয়ংক্রিয়ভাবে প্রয়োগ করুন"
+  },
+  "autoApplyTitle": {
+    "message": "এই ডোমেইনে সংরক্ষিত সেটিংস স্বয়ংক্রিয়ভাবে প্রয়োগ করুন"
+  },
+  "clearSitesBtn": {
+    "message": "সংরক্ষিত সাইট মুছুন"
+  },
+  "clearSitesDone": {
+    "message": "মুছে ফেলা হয়েছে!"
+  },
+  "confirmClearSites": {
+    "message": "সব সংরক্ষিত সাইট সেটিংস মুছবেন?"
+  },
+  "bannerRestricted": {
+    "message": "সিস্টেম পৃষ্ঠায় অডিও নিয়ন্ত্রণ উপলব্ধ নয়।"
+  },
+  "bannerReload": {
+    "message": "অডিও নিয়ন্ত্রণ সক্রিয় করতে এই ট্যাবটি রিলোড করুন।"
+  },
+  "bannerReloadBtn": {
+    "message": "রিলোড"
+  },
+  "bannerCors": {
+    "message": "CORS সীমাবদ্ধতার কারণে অডিও ব্লক করা হয়েছে।"
+  },
+  "bannerConflict": {
+    "message": "অন্য একটি অডিও এক্সটেনশন ইতিমধ্যে এই মিডিয়া নিয়ন্ত্রণ করছে।"
+  },
+  "quickPresetAria": {
+    "message": "ভলিউম নির্ধারণ করুন"
+  },
+  "volumeSliderAria": {
+    "message": "ভলিউমের মাত্রা"
+  },
+  "cmdVolUpDesc": {
+    "message": "ভলিউম ১০% বাড়ান"
+  },
+  "cmdVolDownDesc": {
+    "message": "ভলিউম ১০% কমান"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "অন্যান্য শব্দযুক্ত ট্যাব মিউট করুন"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "বুস্ট চালু/বন্ধ করুন"
+  },
+  "resetVolumeTitle": {
+    "message": "ভলিউম রিসেট"
+  },
+  "resetBassTitle": {
+    "message": "বেস রিসেট"
+  },
+  "resetBalanceTitle": {
+    "message": "ব্যালেন্স রিসেট"
+  },
+  "resetPitchTitle": {
+    "message": "পিচ রিসেট"
+  },
+  "resetReverbTitle": {
+    "message": "রিভার্ব রিসেট"
+  },
+  "toggleBassTitle": {
+    "message": "বেস বুস্ট চালু/বন্ধ"
+  },
+  "toggleEqTitle": {
+    "message": "ইকুয়ালাইজার চালু/বন্ধ"
+  },
+  "toggleBalanceTitle": {
+    "message": "ব্যালেন্স চালু/বন্ধ"
+  },
+  "toggleSpeedTitle": {
+    "message": "গতি চালু/বন্ধ"
+  },
+  "togglePitchTitle": {
+    "message": "পিচ চালু/বন্ধ"
+  },
+  "toggleReverbTitle": {
+    "message": "রিভার্ব চালু/বন্ধ"
+  },
+  "toggleMonoTitle": {
+    "message": "মনো মোড চালু/বন্ধ"
+  },
+  "toggleCompressorTitle": {
+    "message": "বিকৃতি-রোধ চালু/বন্ধ"
+  },
+  "toggleShortcutTitle": {
+    "message": "এই শর্টকাট চালু/বন্ধ"
+  },
+  "shortcutNotSet": {
+    "message": "নির্ধারিত নয়"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox-এ about:addons খুলুন, গিয়ার আইকনে ক্লিক করে শর্টকাট পরিচালনা নির্বাচন করুন।"
+  },
+  "chromeShortcutsNote": {
+    "message": "ব্রাউজারে chrome://extensions/shortcuts খুলুন।"
+  },
+  "speedMuteWarning": {
+    "message": "৪.০x গতির উপরে ব্রাউজার অডিও মিউট করে।"
+  },
+  "noNoisyTabs": {
+    "message": "অন্য কোনো শব্দযুক্ত ট্যাব নেই"
+  },
+  "reverbMixLabel": {
+    "message": "কনসার্ট হল মিক্স"
+  },
+  "importEqPrompt": {
+    "message": "১০-ব্যান্ড EQ JSON অ্যারে পেস্ট করুন বা .json ফাইল বেছে নিন:"
+  },
+  "chooseFileBtn": {
+    "message": ".json ফাইল বেছে নিন"
+  },
+  "errorPresetEmpty": {
+    "message": "বৈধ নাম লিখুন (সর্বোচ্চ ৪০ অক্ষর)।"
+  },
+  "confirmOverwritePreset": {
+    "message": "এই নামে একটি প্রিসেট ইতিমধ্যেই আছে। প্রতিস্থাপন করবেন?"
+  },
+  "eqBandAria": {
+    "message": "ইকুয়ালাইজার ব্যান্ড (dB)"
   }
 }

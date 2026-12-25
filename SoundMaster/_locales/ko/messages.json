@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "파일 구문 분석 오류."
+  },
+  "autoApplyLabel": {
+    "message": "이 사이트에 자동 적용"
+  },
+  "autoApplyTitle": {
+    "message": "이 도메인을 열 때 저장된 설정을 자동으로 적용합니다"
+  },
+  "clearSitesBtn": {
+    "message": "저장된 사이트 지우기"
+  },
+  "clearSitesDone": {
+    "message": "지워짐!"
+  },
+  "confirmClearSites": {
+    "message": "저장된 모든 사이트 설정을 지우시겠습니까?"
+  },
+  "bannerRestricted": {
+    "message": "브라우저 시스템 페이지에서는 오디오 제어를 사용할 수 없습니다."
+  },
+  "bannerReload": {
+    "message": "오디오 제어를 활성화하려면 이 탭을 새로고침하세요."
+  },
+  "bannerReloadBtn": {
+    "message": "새로고침"
+  },
+  "bannerCors": {
+    "message": "이 페이지의 오디오는 CORS 제한으로 차단되었습니다."
+  },
+  "bannerConflict": {
+    "message": "다른 오디오 확장 프로그램이 이미 이 미디어를 제어 중입니다."
+  },
+  "quickPresetAria": {
+    "message": "볼륨 설정"
+  },
+  "volumeSliderAria": {
+    "message": "볼륨 수준"
+  },
+  "cmdVolUpDesc": {
+    "message": "볼륨 10% 올리기"
+  },
+  "cmdVolDownDesc": {
+    "message": "볼륨 10% 내리기"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "다른 소리 나는 탭 모두 음소거"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "부스트 전환"
+  },
+  "resetVolumeTitle": {
+    "message": "볼륨 초기화"
+  },
+  "resetBassTitle": {
+    "message": "저음 초기화"
+  },
+  "resetBalanceTitle": {
+    "message": "밸런스 초기화"
+  },
+  "resetPitchTitle": {
+    "message": "피치 초기화"
+  },
+  "resetReverbTitle": {
+    "message": "리버브 초기화"
+  },
+  "toggleBassTitle": {
+    "message": "베이스 부스트 전환"
+  },
+  "toggleEqTitle": {
+    "message": "이퀄라이저 전환"
+  },
+  "toggleBalanceTitle": {
+    "message": "밸런스 전환"
+  },
+  "toggleSpeedTitle": {
+    "message": "재생 속도 전환"
+  },
+  "togglePitchTitle": {
+    "message": "피치 시프트 전환"
+  },
+  "toggleReverbTitle": {
+    "message": "콘서트홀 리버브 전환"
+  },
+  "toggleMonoTitle": {
+    "message": "모노 모드 전환"
+  },
+  "toggleCompressorTitle": {
+    "message": "왜곡 방지 전환"
+  },
+  "toggleShortcutTitle": {
+    "message": "이 단축키 전환"
+  },
+  "shortcutNotSet": {
+    "message": "설정 안 됨"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefox에서 about:addons를 열고 톱니바퀴 아이콘을 눌러 확장 프로그램 단축키 관리를 선택하세요."
+  },
+  "chromeShortcutsNote": {
+    "message": "브라우저에서 chrome://extensions/shortcuts를 열어 관리하세요."
+  },
+  "speedMuteWarning": {
+    "message": "4.0x 배속 초과 시 브라우저가 오디오를 음소거합니다."
+  },
+  "noNoisyTabs": {
+    "message": "소리가 나는 다른 탭 없음"
+  },
+  "reverbMixLabel": {
+    "message": "콘서트홀 믹스"
+  },
+  "importEqPrompt": {
+    "message": "10밴드 EQ JSON 배열(예: [0,0,...])을 붙여넣거나 .json 파일을 선택하세요:"
+  },
+  "chooseFileBtn": {
+    "message": ".json 파일 선택"
+  },
+  "errorPresetEmpty": {
+    "message": "유효한 프리셋 이름을 입력하세요 (최대 40자)."
+  },
+  "confirmOverwritePreset": {
+    "message": "같은 이름의 프리셋이 이미 있습니다. 덮어쓸까요?"
+  },
+  "eqBandAria": {
+    "message": "이퀄라이저 밴드 (dB)"
   }
 }

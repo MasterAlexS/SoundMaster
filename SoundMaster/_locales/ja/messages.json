@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "ファイルの解析エラー。"
+  },
+  "autoApplyLabel": {
+    "message": "このサイトに自動適用"
+  },
+  "autoApplyTitle": {
+    "message": "このドメインを開くときに保存済み設定を自動適用します"
+  },
+  "clearSitesBtn": {
+    "message": "保存済みサイトを削除"
+  },
+  "clearSitesDone": {
+    "message": "削除完了！"
+  },
+  "confirmClearSites": {
+    "message": "保存されたすべてのサイト設定を削除しますか？"
+  },
+  "bannerRestricted": {
+    "message": "ブラウザのシステムページではオーディオ制御を利用できません。"
+  },
+  "bannerReload": {
+    "message": "オーディオ制御を有効にするにはタブを再読み込みしてください。"
+  },
+  "bannerReloadBtn": {
+    "message": "再読み込み"
+  },
+  "bannerCors": {
+    "message": "このページの音声はCORS制限によりブロックされています。"
+  },
+  "bannerConflict": {
+    "message": "別のオーディオ拡張機能がこのメディアを制御しています。"
+  },
+  "quickPresetAria": {
+    "message": "音量を次に設定"
+  },
+  "volumeSliderAria": {
+    "message": "音量レベル"
+  },
+  "cmdVolUpDesc": {
+    "message": "音量を10%上げる"
+  },
+  "cmdVolDownDesc": {
+    "message": "音量を10%下げる"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "他の音声タブをミュート"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "ブーストを切り替え"
+  },
+  "resetVolumeTitle": {
+    "message": "音量をリセット"
+  },
+  "resetBassTitle": {
+    "message": "低音をリセット"
+  },
+  "resetBalanceTitle": {
+    "message": "バランスをリセット"
+  },
+  "resetPitchTitle": {
+    "message": "ピッチをリセット"
+  },
+  "resetReverbTitle": {
+    "message": "リバーブをリセット"
+  },
+  "toggleBassTitle": {
+    "message": "低音ブーストを切り替え"
+  },
+  "toggleEqTitle": {
+    "message": "イコライザーを切り替え"
+  },
+  "toggleBalanceTitle": {
+    "message": "バランスを切り替え"
+  },
+  "toggleSpeedTitle": {
+    "message": "再生速度を切り替え"
+  },
+  "togglePitchTitle": {
+    "message": "ピッチシフトを切り替え"
+  },
+  "toggleReverbTitle": {
+    "message": "リバーブを切り替え"
+  },
+  "toggleMonoTitle": {
+    "message": "モノラルモードを切り替え"
+  },
+  "toggleCompressorTitle": {
+    "message": "歪み防止を切り替え"
+  },
+  "toggleShortcutTitle": {
+    "message": "このショートカットを切り替え"
+  },
+  "shortcutNotSet": {
+    "message": "未設定"
+  },
+  "firefoxShortcutsNote": {
+    "message": "Firefoxでは about:addons を開き、歯車アイコンから「拡張機能のショートカットを管理」を選択してください。"
+  },
+  "chromeShortcutsNote": {
+    "message": "chrome://extensions/shortcuts を開いてショートカットを管理してください。"
+  },
+  "speedMuteWarning": {
+    "message": "4.0x を超えるとブラウザが音声をミュートします。"
+  },
+  "noNoisyTabs": {
+    "message": "音声のある他のタブはありません"
+  },
+  "reverbMixLabel": {
+    "message": "コンサートホール ミックス"
+  },
+  "importEqPrompt": {
+    "message": "10バンドEQのJSON配列（例: [0,0,...]）を貼り付けるか .json ファイルを選択："
+  },
+  "chooseFileBtn": {
+    "message": ".jsonファイルを選択"
+  },
+  "errorPresetEmpty": {
+    "message": "有効なプリセット名を入力してください（最大40文字）。"
+  },
+  "confirmOverwritePreset": {
+    "message": "同名のプリセットが存在します。上書きしますか？"
+  },
+  "eqBandAria": {
+    "message": "イコライザーバンド (dB)"
   }
 }

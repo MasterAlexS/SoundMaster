@@ -202,5 +202,128 @@
   },
   "errorParseEq": {
     "message": "שגיאה בפיענוח הקובץ."
+  },
+  "autoApplyLabel": {
+    "message": "החל אוטומטית באתר זה"
+  },
+  "autoApplyTitle": {
+    "message": "החלת הגדרות שמורות אוטומטית בדומיין זה"
+  },
+  "clearSitesBtn": {
+    "message": "נקה אתרים שמורים"
+  },
+  "clearSitesDone": {
+    "message": "נוקה!"
+  },
+  "confirmClearSites": {
+    "message": "לנקות את כל הגדרות האתרים השמורות?"
+  },
+  "bannerRestricted": {
+    "message": "בקרת שמע אינה זמינה בדפי מערכת."
+  },
+  "bannerReload": {
+    "message": "טען מחדש את הלשונית להפעלת בקרת השמע."
+  },
+  "bannerReloadBtn": {
+    "message": "טען מחדש"
+  },
+  "bannerCors": {
+    "message": "השמע חסום עקב הגבלות CORS."
+  },
+  "bannerConflict": {
+    "message": "תוסף שמע אחר כבר שולט במדיה זו."
+  },
+  "quickPresetAria": {
+    "message": "קבע עוצמה ל-"
+  },
+  "volumeSliderAria": {
+    "message": "עוצמת שמע"
+  },
+  "cmdVolUpDesc": {
+    "message": "הגבר עוצמה ב-10%"
+  },
+  "cmdVolDownDesc": {
+    "message": "הנמך עוצמה ב-10%"
+  },
+  "cmdPanicMuteDesc": {
+    "message": "השתק לשוניות רועשות אחרות"
+  },
+  "cmdToggleBoostDesc": {
+    "message": "הפעל/כבה הגברה"
+  },
+  "resetVolumeTitle": {
+    "message": "אפס עוצמה"
+  },
+  "resetBassTitle": {
+    "message": "אפס בס"
+  },
+  "resetBalanceTitle": {
+    "message": "אפס איזון"
+  },
+  "resetPitchTitle": {
+    "message": "אפס גובה צליל"
+  },
+  "resetReverbTitle": {
+    "message": "אפס הדהוד"
+  },
+  "toggleBassTitle": {
+    "message": "הפעל/כבה בס"
+  },
+  "toggleEqTitle": {
+    "message": "הפעל/כבה אקולייזר"
+  },
+  "toggleBalanceTitle": {
+    "message": "הפעל/כבה איזון"
+  },
+  "toggleSpeedTitle": {
+    "message": "הפעל/כבה מהירות"
+  },
+  "togglePitchTitle": {
+    "message": "הפעל/כבה גובה צליל"
+  },
+  "toggleReverbTitle": {
+    "message": "הפעל/כבה הדהוד"
+  },
+  "toggleMonoTitle": {
+    "message": "הפעל/כבה מונו"
+  },
+  "toggleCompressorTitle": {
+    "message": "הפעל/כבה מניעת עיוות"
+  },
+  "toggleShortcutTitle": {
+    "message": "הפעל/כבה קיצור דרך"
+  },
+  "shortcutNotSet": {
+    "message": "לא מוגדר"
+  },
+  "firefoxShortcutsNote": {
+    "message": "ב-Firefox פתח about:addons, לחץ על גלגל השיניים ובחר ניהול קיצורי דרך."
+  },
+  "chromeShortcutsNote": {
+    "message": "פתח chrome://extensions/shortcuts בדפדפן לניהול קיצורים."
+  },
+  "speedMuteWarning": {
+    "message": "הדפדפן משתיק שמע מעל מהירות 4.0x."
+  },
+  "noNoisyTabs": {
+    "message": "אין לשוניות רועשות אחרות"
+  },
+  "reverbMixLabel": {
+    "message": "מיקס אולם קונצרטים"
+  },
+  "importEqPrompt": {
+    "message": "הדבק מערך JSON של 10 ערוצים או בחר קובץ .json:"
+  },
+  "chooseFileBtn": {
+    "message": "בחר קובץ .json"
+  },
+  "errorPresetEmpty": {
+    "message": "הזן שם תקין (עד 40 תווים)."
+  },
+  "confirmOverwritePreset": {
+    "message": "כבר קיימת הגדרה בשם זה. להחליף?"
+  },
+  "eqBandAria": {
+    "message": "ערוץ אקולייזר (dB)"
   }
 }
